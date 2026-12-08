@@ -1,0 +1,149 @@
+{
+  "company_slug": "bruce-mayhew",
+  "extracted_at": "2026-12-02T20:25:04.410Z",
+  "url": "https://brucemayhewconsulting.com/",
+  "title": "Bruce Mayhew",
+  "site_name": "Bruce Mayhew",
+  "description": "Bruce Mayhew offers corporate training and executive coaching in Toronto Ontario, Kingston Ontario, Montréal Quebec and throughout Canada and the USA ...",
+  "logo": {
+    "file": null,
+    "png": null,
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "link",
+    "text": "BRUCE MAYHEW",
+    "source": "home link (CSS logo)"
+  },
+  "og_image": "https://brucemayhewconsulting.com/assets/images/main/_1200x630_crop_center-center_82_none/Bruce-Mayhew-JC5.jpg?mtime=1766696018",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "96x96",
+      "href": "https://brucemayhewconsulting.com/favicon/favicon-96x96.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://brucemayhewconsulting.com/favicon/favicon.svg"
+    },
+    {
+      "rel": "shortcut icon",
+      "sizes": "",
+      "href": "https://brucemayhewconsulting.com/favicon/favicon.ico"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://brucemayhewconsulting.com/favicon/apple-touch-icon.png"
+    }
+  ],
+  "palette": {
+    "background": "#faf8f4",
+    "text": "#2c2c2c",
+    "heading": "#2c2c2c",
+    "primary": "#ffc533",
+    "secondary": "#0000ee",
+    "button": "#ffc533",
+    "link": "#0000ee",
+    "darkSurface": null,
+    "allAccents": [
+      "#ffc533",
+      "#0000ee"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Satoshi",
+    "body": "Satoshi",
+    "stacks": {
+      "body": "Satoshi, system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+      "loaded": [
+        "Satoshi",
+        "Tiempos"
+      ],
+      "h1": "Satoshi, system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+      "h2": "Satoshi, system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+      "nav": "Satoshi, system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+      "button": null
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "I help leaders and teams improve how they support each other and work together."
+    ],
+    "h2": [
+      "Training programs that help your team talk with each other",
+      "I literally wrote the book on leadership",
+      "What my clients say",
+      "Hi. I’m Bruce Mayhew,",
+      "Three ways you can hire me",
+      "My latest articles on leadership",
+      "Let’s work together",
+      "Explore"
+    ],
+    "nav": [
+      "About",
+      "Training",
+      "Speaking",
+      "The Book",
+      "Articles",
+      "About Bruce",
+      "Mission, Vision, and Values",
+      "Contact",
+      "Leadership articles",
+      "The Book"
+    ],
+    "buttons": [
+      "Contact",
+      "Let’s get started",
+      "Get started",
+      "Book Bruce",
+      "Amazon",
+      "Indigo",
+      "Barnes & Noble",
+      "Contact"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffc533",
+      "weight": 818,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#2c2c2c",
+      "weight": 393,
+      "roles": [
+        "link",
+        "text",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#faf8f4",
+      "weight": 89,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0000ee",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#807e7d",
+      "weight": 1,
+      "roles": [
+        "text"
+      ]
+    }
+  ]
+}

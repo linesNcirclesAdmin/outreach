@@ -1,0 +1,195 @@
+{
+  "company_slug": "georgian-college",
+  "extracted_at": "2026-12-02T18:33:04.281Z",
+  "url": "https://www.georgiancollege.ca/",
+  "title": "Georgian College - Experience MORE.",
+  "site_name": "",
+  "description": "Georgian's leadership in co-op, student work experience and entrepreneurship education will accelerate your learning, your career and your future.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "svg",
+    "text": "",
+    "source": "inline svg"
+  },
+  "og_image": "https://www.georgiancollege.ca/",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://www.georgiancollege.ca/favicon-32x32.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "48x48",
+      "href": "https://www.georgiancollege.ca/icons/icon-48x48.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "72x72",
+      "href": "https://www.georgiancollege.ca/icons/icon-72x72.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "96x96",
+      "href": "https://www.georgiancollege.ca/icons/icon-96x96.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "144x144",
+      "href": "https://www.georgiancollege.ca/icons/icon-144x144.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "192x192",
+      "href": "https://www.georgiancollege.ca/icons/icon-192x192.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "256x256",
+      "href": "https://www.georgiancollege.ca/icons/icon-256x256.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "384x384",
+      "href": "https://www.georgiancollege.ca/icons/icon-384x384.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "512x512",
+      "href": "https://www.georgiancollege.ca/icons/icon-512x512.png?v=c3f081bbfa79eaa1da4c795bf4eef068"
+    }
+  ],
+  "palette": {
+    "background": "#f4f4f4",
+    "text": "#121212",
+    "heading": "#005f70",
+    "primary": "#004b87",
+    "secondary": "#0067ba",
+    "button": "#004b87",
+    "link": "#0067ba",
+    "darkSurface": "#080808",
+    "allAccents": [
+      "#004b87",
+      "#0067ba",
+      "#005f70"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": null,
+    "body": "Lato",
+    "stacks": {
+      "body": "Lato, sans-serif",
+      "loaded": [
+        "Lato"
+      ],
+      "h1": null,
+      "h2": null,
+      "nav": "Lato, sans-serif",
+      "button": "Lato, sans-serif"
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [],
+    "h2": [
+      "Get to Know Georgian",
+      "See how your interests take shape",
+      "Which career is right for you?",
+      "Your guide to Georgian College",
+      "Why Georgian College?",
+      "Areas of Interest",
+      "Bear Tracks Blog",
+      "Featured news"
+    ],
+    "nav": [
+      "Connect with a recruiter",
+      "Donate",
+      "Programs",
+      "Why Georgian",
+      "Admissions",
+      "Finance and fees",
+      "Student life",
+      "Community",
+      "About us"
+    ],
+    "buttons": [
+      "Info for",
+      "Login",
+      "Programs",
+      "Continuing Education",
+      "International students",
+      "Future students",
+      "RSVP to Get to Know Georgian",
+      "Explore Georgian’s Schools"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#004b87",
+      "weight": 5013,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 2547,
+      "roles": [
+        "link",
+        "background",
+        "heading",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "hex": "#f4f4f4",
+      "weight": 2119,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0067ba",
+      "weight": 540,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#005f70",
+      "weight": 420,
+      "roles": [
+        "heading"
+      ]
+    },
+    {
+      "hex": "#080808",
+      "weight": 266,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 248,
+      "roles": [
+        "link",
+        "text"
+      ]
+    },
+    {
+      "hex": "#121212",
+      "weight": 146,
+      "roles": [
+        "text"
+      ]
+    }
+  ]
+}

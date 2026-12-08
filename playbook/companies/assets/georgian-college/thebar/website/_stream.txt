@@ -1,0 +1,491 @@
+data: {"interaction_started":80}
+
+data: "[\n  {\n    \"message\": \""
+
+data: "Setting up brand styles and Lato typography...\",\n    \"project_name\": \"georgian_supervisor_training\",\n    \"version\":"
+
+data: " 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],"
+
+data: "\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Designing the corporate hero"
+
+data: " section and navigation...\",\n    \"project_name\": \"georgian_supervisor_training\",\n    \"version\":"
+
+data: " 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],"
+
+data: "\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Building the curriculum grid"
+
+data: " and process workflow...\",\n    \"project_name\": \"georgian_supervisor_training\",\n    \"version\": 1"
+
+data: ",\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    "
+
+data: "\"final_message\": \"\"\n  },\n  {\n    \"message\": \"Integrating competency results visualization...\",\n    \"project_name"
+
+data: "\": \"georgian_supervisor_training\",\n    \"version\": 1,\n    \"file_name"
+
+data: "\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Polishing the responsive layout and final touches...\",\n    \"project_name\": \""
+
+data: "georgian_supervisor_training\",\n    \"version\": 1,\n    \"file_name\": \""
+
+data: "index.html\",\n    \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n"
+
+data: "    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width"
+
+data: ", initial-scale=1.0\\\">\\n    <title>Frontline Supervisor Leadership | Georgian Corporate Training</title"
+
+data: ">\\n    <meta name=\\\"description\\\" content=\\\"Empower your team. Accelerate your organization with custom supervisor training"
+
+data: " solutions from Georgian College.\\\">\\n    <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <"
+
+data: "link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\">\\n    <link rel=\\\"preconnect\\\" href=\\\"https"
+
+data: "://fonts.gstatic.com\\\" crossorigin>\\n    <link href=\\\"https://fonts.googleapis.com/css"
+
+data: "2?family=Lato:wght@400;700&display=swap\\\" rel=\\\"stylesheet\\\">\\"
+
+data: "n    <script src=\\\"https://cdn.jsdelivr.net/npm/chart.js\\\"></script>\\n"
+
+data: "    <style>\\n        body {\\n            font-family: 'Lato', sans-serif;\\n            color: #1"
+
+data: "21212;\\n            background-color: #FFFFFF;\\n        }\\n        .bg-ge"
+
+data: "orgian-blue { background-color: #004B87; }\\n        .text-georgian-blue"
+
+data: " { color: #004B87; }\\n        .bg-georgian-secondary { background"
+
+data: "-color: #0067BA; }\\n        .text-georgian-secondary { color: #00"
+
+data: "67BA; }\\n        .text-georgian-teal { color: #005F70; }\\"
+
+data: "n        .bg-georgian-grey { background-color: #F4F4F4; }\\n        .border"
+
+data: "-georgian-blue { border-color: #004B87; }\\n        .rounded-ge"
+
+data: "orgian { border-radius: 8px; }\\n        .btn-primary {\\n            background-color"
+
+data: ": #004B87;\\n            color: white;\\n            padding: 0.75rem 1"
+
+data: ".5rem;\\n            border-radius: 8px;\\n            font-weight: 700"
+
+data: ";\\n            transition: all 0.2s;\\n        }\\n        .btn-outline {\\n            border:"
+
+data: " 2px solid #004B87;\\n            color: #004B87;\\n            padding"
+
+data: ": calc(0.75rem - 2px) 1.5rem;\\n            border-radius: 8px;\\"
+
+data: "n            font-weight: 700;\\n            transition: all 0.2s;\\n        "
+
+data: "}\\n        .hero-btn-white {\\n            background-color: #FFFFFF;\\n            color: #1212"
+
+data: "12;\\n            padding: 0.75rem 1.5rem;\\n            border-radius"
+
+data: ": 8px;\\n            font-weight: 700;\\n            transition: all 0."
+
+data: "2s;\\n        }\\n        .hero-btn-outline {\\n            border: 2px solid #"
+
+data: "FFFFFF;\\n            color: #FFFFFF;\\n            padding: calc(0.75rem - 2px"
+
+data: ") 1.5rem;\\n            border-radius: 8px;\\n            font-weight: "
+
+data: "700;\\n            transition: all 0.2s;\\n        }\\n        .card-border"
+
+data: " { border: 1px solid #E5E7EB; }\\n    </style>\\n</head>\\"
+
+data: "n<body>\\n\\n    <!-- Header -->\\n    <header class=\\\"sticky top-0 z-50 bg-white"
+
+data: " border-b border-gray-100\\\">\\n        <div class=\\\"max-w-7xl mx"
+
+data: "-auto px-6 h-20 flex items-center justify-between\\\">\\n            <img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/9556335f-6"
+
+data: "892-4e3d-9ba5-7d3b288a2283_"
+
+data: "logo.png\\\" alt=\\\"Georgian College Logo\\\" class=\\\"h-10 w-auto\\\">\\n            <nav class=\\\"hidden md:"
+
+data: "flex items-center space-x-8\\\">\\n                <a href=\\\"#programs\\\" class=\\\"text-georgian"
+
+data: "-secondary font-bold hover:opacity-80 transition\\\">Programs</a>\\n                <a href=\\\"#process\\\""
+
+data: " class=\\\"text-georgian-secondary font-bold hover:opacity-80 transition\\\">Process</a>\\n"
+
+data: "                <a href=\\\"#results\\\" class=\\\"text-georgian-secondary font-bold hover:opacity-"
+
+data: "80 transition\\\">Results</a>\\n                <a href=\\\"#contact\\\" class=\\\"text-georgian-"
+
+data: "secondary font-bold hover:opacity-80 transition\\\">Contact</a>\\n                <button class=\\\"btn-primary"
+
+data: " ml-4\\\">Book a needs analysis</button>\\n            </nav>\\n        </div>\\n    </header"
+
+data: ">\\n\\n    <!-- Hero Section -->\\n    <section class=\\\"bg-georgian-blue text-white"
+
+data: " py-20 px-6\\\">\\n        <div class=\\\"max-w-7xl mx-auto flex"
+
+data: " flex-col md:flex-row items-center gap-12\\\">\\n            <div class=\\\"md:"
+
+data: "w-1/2\\\">\\n                <h1 id=\\\"hero-title\\\" class=\\\"text-5xl md:text-6"
+
+data: "xl font-bold leading-tight mb-6\\\">Frontline Supervisor Leadership</h1>\\n                <p class=\\\"text-2"
+
+data: "xl mb-10 opacity-90\\\">Empower your team. Accelerate your organization.</p>\\n                <div"
+
+data: " class=\\\"flex flex-wrap gap-4\\\">\\n                    <button class=\\\"hero-btn-white\\\">Book a needs analysis</"
+
+data: "button>\\n                    <button class=\\\"hero-btn-outline\\\">See the curriculum</button>\\n                </div>\\"
+
+data: "n            </div>\\n            <div class=\\\"md:w-1/2 flex justify-center\\\">\\n                "
+
+data: "<svg width=\\\"320\\\" height=\\\"240\\\" viewBox=\\\"0 0 320 240\\\" fill"
+
+data: "=\\\"none\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"opacity-80"
+
+data: "\\\">\\n                    <path d=\\\"M20 200 H300\\\" stroke=\\\"white\\\" stroke-width=\\\""
+
+data: "4\\\" stroke-linecap=\\\"round\\\"/>\\n                    <rect x=\\\"60\\\" y=\\\"120\\\" width=\\\"40"
+
+data: "\\\" height=\\\"80\\\" fill=\\\"white\\\" opacity=\\\"0.2\\\"/>\\n                    <rect x=\\\"11"
+
+data: "0\\\" y=\\\"80\\\" width=\\\"40\\\" height=\\\"120\\\" fill=\\\"white\\\" opacity=\\\"0.4"
+
+data: "\\\"/>\\n                    <rect x=\\\"160\\\" y=\\\"40\\\" width=\\\"40\\\" height"
+
+data: "=\\\"160\\\" fill=\\\"white\\\" opacity=\\\"0.6\\\"/>\\n                    <path d=\\\"M"
+
+data: "40 180 L120 100 L200 140 L280 "
+
+data: "40\\\" stroke=\\\"white\\\" stroke-width=\\\"4\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round"
+
+data: "\\\"/>\\n                </svg>\\n            </div>\\n        </div>\\n    </section>\\n\\n"
+
+data: "    <!-- Problem Strip -->\\n    <section class=\\\"py-12 px-6 bg-white border-b border-gray-"
+
+data: "100\\\">\\n        <div class=\\\"max-w-7xl mx-auto grid grid-cols-"
+
+data: "1 md:grid-cols-3 gap-8\\\">\\n            <div class=\\\"p-8 bg-ge"
+
+data: "orgian-grey rounded-georgian card-border text-center\\\">\\n                <div class=\\\"text-4xl"
+
+data: " font-bold text-georgian-blue mb-2\\\">62%</div>\\n                <p class=\\\"text-gray"
+
+data: "-600\\\">of supervisors promoted with no formal training</p>\\n            </div>\\n            <div class"
+
+data: "=\\\"p-8 bg-georgian-grey rounded-georgian card-border text-center\\\">\\n"
+
+data: "                <div class=\\\"text-4xl font-bold text-georgian-blue mb-2\\\">2"
+
+data: ".4 of 5</div>\\n                <p class=\\\"text-gray-600\\\">average rating on"
+
+data: " giving feedback (baseline)</p>\\n            </div>\\n            <div class=\\\"p-8 bg-georgian-grey"
+
+data: " rounded-georgian card-border text-center\\\">\\n                <div class=\\\"text-4xl font-"
+
+data: "bold text-georgian-blue mb-2\\\">12 Weeks</div>\\n                <p class=\\\"text"
+
+data: "-gray-600\\\">to build the critical leadership skills</p>\\n            </div>\\n        </div>\\"
+
+data: "n    </section>\\n\\n    <!-- Curriculum Section -->\\n    <section id=\\\"programs\\\" class=\\\"py-24"
+
+data: " px-6 bg-georgian-grey\\\">\\n        <div class=\\\"max-w-7xl mx-auto\\\">\\n"
+
+data: "            <div class=\\\"mb-16\\\">\\n                <h2 class=\\\"text-3xl font-bold text-"
+
+data: "georgian-teal mb-4\\\">Core Curriculum</h2>\\n                <p class=\\\"text-lg max-w-2"
+
+data: "xl\\\">Custom, results-driven training solutions designed for frontline impact.</p>\\n            </div>\\n            <div class"
+
+data: "=\\\"grid grid-cols-1 md:grid-cols-3 gap-6\\\">\\n                <!-- Module Cards -->\\n                <div"
+
+data: " class=\\\"p-8 bg-white rounded-georgian card-border flex flex-col\\\">\\n                    <div class=\\\""
+
+data: "text-georgian-blue font-bold mb-4\\\">01</div>\\n                    <h3 class=\\\"text-"
+
+data: "xl font-bold mb-3\\\">Leading a Team</h3>\\n                    <p class=\\\"text-gray-600\\\">"
+
+data: "Establishing authority and setting group expectations.</p>\\n                </div>\\n                <div class=\\\"p-8 bg-georgian-grey"
+
+data: " border border-gray-200 rounded-georgian flex flex-col\\\">\\n                    <div class=\\\"text-"
+
+data: "georgian-blue font-bold mb-4\\\">02</div>\\n                    <h3 class=\\\"text"
+
+data: "-xl font-bold mb-3\\\">Giving Feedback</h3>\\n                    <p class=\\\"text-gray-6"
+
+data: "00\\\">Constructive techniques for performance correction.</p>\\n                </div>\\n                <div class=\\\"p-8 bg-white"
+
+data: " rounded-georgian card-border flex flex-col\\\">\\n                    <div class=\\\"text-georgian"
+
+data: "-blue font-bold mb-4\\\">03</div>\\n                    <h3 class=\\\"text-xl font"
+
+data: "-bold mb-3\\\">Shift Handovers</h3>\\n                    <p class=\\\"text-gray-600\\\">"
+
+data: "Optimizing communication between operational cycles.</p>\\n                </div>\\n                <div class=\\\"p-8 bg-"
+
+data: "georgian-grey border border-gray-200 rounded-georgian flex flex-col\\\">\\n"
+
+data: "                    <div class=\\\"text-georgian-blue font-bold mb-4\\\">04</div>\\n"
+
+data: "                    <h3 class=\\\"text-xl font-bold mb-3\\\">Coaching New Operators</h3>\\n                    "
+
+data: "<p class=\\\"text-gray-600\\\">Accelerating the time-to-competency for new hires.</p"
+
+data: ">\\n                </div>\\n                <div class=\\\"p-8 bg-white rounded-georgian card-"
+
+data: "border flex flex-col\\\">\\n                    <div class=\\\"text-georgian-blue font-bold mb-"
+
+data: "4\\\">05</div>\\n                    <h3 class=\\\"text-xl font-bold mb-3\\\">Safety"
+
+data: " Conversations</h3>\\n                    <p class=\\\"text-gray-600\\\">Driving a zero-incident culture through"
+
+data: " dialogue.</p>\\n                </div>\\n                <div class=\\\"p-8 bg-georgian-grey border"
+
+data: " border-gray-200 rounded-georgian flex flex-col\\\">\\n                    <div class=\\\"text"
+
+data: "-georgian-blue font-bold mb-4\\\">06</div>\\n                    <h3 class=\\\""
+
+data: "text-xl font-bold mb-3\\\">Measuring What You Lead</h3>\\n                    <p class=\\\"text-"
+
+data: "gray-600\\\">Using data to drive operational improvements.</p>\\n                </div>\\n            </div>\\n"
+
+data: "        </div>\\n    </section>\\n\\n    <!-- Process Section -->\\n    <section id=\\\"process"
+
+data: "\\\" class=\\\"py-24 px-6 bg-white\\\">\\n        <div class=\\\"max-w-"
+
+data: "7xl mx-auto\\\">\\n            <div class=\\\"mb-16 text-center\\\">\\n                <h"
+
+data: "2 class=\\\"text-3xl font-bold text-georgian-teal mb-4\\\">Our Process</h2>\\n                "
+
+data: "<p class=\\\"text-lg\\\">Consult and collaborate to build your custom path.</p>\\n            </div>\\n            <div"
+
+data: " class=\\\"grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-0\\\">\\n                <div class"
+
+data: "=\\\"flex flex-col items-center text-center p-4\\\">\\n                    <div class=\\\"w-16"
+
+data: " h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6"
+
+data: "\\\">\\n                        <img src=\\\"https://api.iconify.design/fa6-solid/handshake.svg?"
+
+data: "color=%23004b87\\\" class=\\\"w-8 h-8\\\" alt=\\\"Icon\\\">\\"
+
+data: "n                    </div>\\n                    <span class=\\\"font-bold text-sm\\\">Consult and collaborate</span>\\n                "
+
+: ping
+
+data: "</div>\\n                <div class=\\\"hidden md:flex items-center justify-center pt-8\\\">\\n                    <svg width=\\\""
+
+data: "40\\\" height=\\\"2\\\" viewBox=\\\"0 0 40 2\\\"><line x1=\\\"0"
+
+data: "\\\" y1=\\\"1\\\" x2=\\\"40\\\" y2=\\\"1\\\" stroke=\\\"#E5E7EB\\\" stroke-width"
+
+data: "=\\\"2\\\"/></svg>\\n                </div>\\n                <div class=\\\"flex flex-col items-center"
+
+data: " text-center p-4\\\">\\n                    <div class=\\\"w-16 h-16 rounded-full"
+
+data: " border-2 border-georgian-blue flex items-center justify-center mb-6\\\">\\n                        <"
+
+data: "img src=\\\"https://api.iconify.design/fa6-solid/magnifying-glass-chart.svg?color=%"
+
+data: "23004b87\\\" class=\\\"w-8 h-8\\\" alt=\\\"Icon\\\">\\n                    "
+
+data: "</div>\\n                    <span class=\\\"font-bold text-sm\\\">Needs analysis</span>\\n                </div>\\n"
+
+data: "                <div class=\\\"hidden md:flex items-center justify-center pt-8\\\">\\n                    <svg width"
+
+data: "=\\\"40\\\" height=\\\"2\\\" viewBox=\\\"0 0 40 2\\\"><line x1=\\\""
+
+data: "0\\\" y1=\\\"1\\\" x2=\\\"40\\\" y2=\\\"1\\\" stroke=\\\"#E5E"
+
+data: "7EB\\\" stroke-width=\\\"2\\\"/></svg>\\n                </div>\\n                <div class=\\\"flex"
+
+data: " flex-col items-center text-center p-4\\\">\\n                    <div class=\\\"w-16 h"
+
+data: "-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb"
+
+data: "-6\\\">\\n                        <img src=\\\"https://api.iconify.design/fa6-solid/pen"
+
+data: "-nib.svg?color=%23004b87\\\" class=\\\"w-8 h-8"
+
+data: "\\\" alt=\\\"Icon\\\">\\n                    </div>\\n                    <span class=\\\"font-bold text-sm\\\">Design curriculum"
+
+data: "</span>\\n                </div>\\n                <div class=\\\"hidden md:flex items-center justify-center pt-"
+
+data: "8\\\">\\n                    <svg width=\\\"40\\\" height=\\\"2\\\" viewBox=\\\"0 0 40 "
+
+data: "2\\\"><line x1=\\\"0\\\" y1=\\\"1\\\" x2=\\\"40\\\" y2=\\\"1"
+
+data: "\\\" stroke=\\\"#E5E7EB\\\" stroke-width=\\\"2\\\"/></svg>\\n                </div>\\"
+
+data: "n                <div class=\\\"flex flex-col items-center text-center p-4\\\">\\n                    <div"
+
+data: " class=\\\"w-16 h-16 rounded-full border-2 border-georgian-blue flex"
+
+data: " items-center justify-center mb-6\\\">\\n                        <img src=\\\"https://api.iconify.design"
+
+data: "/fa6-solid/chalkboard-user.svg?color=%23004b87\\\" class=\\\"w-"
+
+data: "8 h-8\\\" alt=\\\"Icon\\\">\\n                    </div>\\n                    <span class=\\\"font-bold text-"
+
+data: "sm\\\">Training delivery</span>\\n                </div>\\n                <div class=\\\"hidden md:flex items-center justify"
+
+data: "-center pt-8\\\">\\n                    <svg width=\\\"40\\\" height=\\\"2\\\" viewBox=\\\"0 0"
+
+data: " 40 2\\\"><line x1=\\\"0\\\" y1=\\\"1\\\" x2=\\\"40\\\""
+
+data: " y2=\\\"1\\\" stroke=\\\"#E5E7EB\\\" stroke-width=\\\"2\\\"/></svg>\\"
+
+data: "n                </div>\\n                <div class=\\\"flex flex-col items-center text-center p-4\\\">\\"
+
+data: "n                    <div class=\\\"w-16 h-16 rounded-full border-2 border-georg"
+
+data: "ian-blue flex items-center justify-center mb-6\\\">\\n                        <img src=\\\"https://api."
+
+data: "iconify.design/fa6-solid/check-to-slot.svg?color=%23004"
+
+data: "b87\\\" class=\\\"w-8 h-8\\\" alt=\\\"Icon\\\">\\n                    </div>\\n                    <"
+
+data: "span class=\\\"font-bold text-sm\\\">Evaluate and follow up</span>\\n                </div>\\n            </div>\\"
+
+data: "n        </div>\\n    </section>\\n\\n    <!-- Results Section -->\\n    <section id=\\\""
+
+data: "results\\\" class=\\\"py-24 px-6 bg-georgian-grey\\\">\\n        <div class"
+
+data: "=\\\"max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16\\\">\\n            "
+
+data: "<div class=\\\"md:w-1/2\\\">\\n                <h2 class=\\\"text-3xl font"
+
+data: "-bold text-georgian-teal mb-6\\\">Targeted Outcomes</h2>\\n                <p class=\\\"text"
+
+data: "-lg mb-6\\\">Our goal is a significant lift in supervisor competency. We measure results through pre-program bas"
+
+data: "elines and post-program evaluations.</p>\\n                <ul class=\\\"space-y-4\\\">\\n                    <li class=\\\""
+
+data: "flex items-center gap-3\\\">\\n                        <svg class=\\\"w-5 h-5 text-georgian"
+
+data: "-blue\\\" fill=\\\"currentColor\\\" viewBox=\\\"0 0 20 20\\\"><path d=\\\"M10"
+
+data: " 18a8 8 0 100-16 8 8 0 000 "
+
+data: "16zm3.707-9.293a1 1 0 00-"
+
+data: "1.414-1.414L9 10.586 7.7"
+
+data: "07 9.293a1 1 0 00-1.414 "
+
+data: "1.414l2 2a1 1 0 001.414 0"
+
+data: "l4-4z\\\"/></svg>\\n                        <span>Target: 85% of participants at target rating"
+
+data: " by June 2027.</span>\\n                    </li>\\n                    <li class=\\\"flex items-center gap-"
+
+data: "3\\\">\\n                        <svg class=\\\"w-5 h-5 text-georgian-blue\\\" fill=\\\""
+
+data: "currentColor\\\" viewBox=\\\"0 0 20 20\\\"><path d=\\\"M10 18"
+
+data: "a8 8 0 100-16 8 8 0 000 "
+
+data: "16zm3.707-9.293a1 1 0 00-"
+
+data: "1.414-1.414L9 10.586 7.7"
+
+data: "07 9.293a1 1 0 00-1.414 "
+
+data: "1.414l2 2a1 1 0 001.414 "
+
+data: "0l4-4z\\\"/></svg>\\n                        <span>Baseline competency: 2.6 out of 5."
+
+data: "</span>\\n                    </li>\\n                </ul>\\n            </div>\\n            <div class=\\\"md:w-"
+
+data: "1/2 bg-white p-8 rounded-georgian card-border w-full\\\">\\n                <"
+
+data: "div style=\\\"height: 320px\\\">\\n                    <canvas id=\\\"resultsChart\\\"></canvas>\\n                </div>\\n            "
+
+data: "</div>\\n        </div>\\n    </section>\\n\\n    <!-- Contact CTA -->\\n    <section"
+
+data: " id=\\\"contact\\\" class=\\\"py-24 px-6\\\">\\n        <div class=\\\"max-w-4xl mx"
+
+data: "-auto bg-georgian-blue text-white p-12 rounded-georgian text-center\\\">\\"
+
+data: "n            <h2 class=\\\"text-3xl font-bold mb-6\\\">Ready to accelerate your organization?</h2>\\n            <"
+
+data: "p class=\\\"text-xl mb-10 opacity-90\\\">Join Northern Ridge Manufacturing and other local leaders in investing in your frontline"
+
+data: ".</p>\\n            <button class=\\\"hero-btn-white\\\">Book a needs analysis</button>\\n        </div>\\"
+
+data: "n    </section>\\n\\n    <!-- Footer -->\\n    <footer class=\\\"py-12 px"
+
+data: "-6 bg-white border-t border-gray-100\\\">\\n        <div class=\\\"max-w-7xl mx"
+
+data: "-auto flex flex-col md:flex-row justify-between items-center gap-8\\\">\\n            <div class=\\\"flex flex"
+
+data: "-col items-center md:items-start\\\">\\n                <img src=\\\"http://localhost:301"
+
+data: "1/local-files/files/1/9556335f-6892-"
+
+data: "4e3d-9ba5-7d3b288a2283_logo."
+
+data: "png\\\" alt=\\\"Georgian Logo\\\" class=\\\"h-10 mb-4\\\">\\n                <p class=\\\"text-sm"
+
+data: " text-gray-500\\\">Georgian Corporate Training · Barrie, Ontario</p>\\n            </div>\\n            <div"
+
+data: " class=\\\"text-center md:text-right\\\">\\n                <p class=\\\"text-xs text-gray-"
+
+data: "400 mb-2\\\">Sample prepared with fictional data</p>\\n                <p class=\\\"text-sm"
+
+data: " text-gray-600\\\">&copy; 2026 Georgian College. All rights reserved.</p>\\"
+
+data: "n            </div>\\n        </div>\\n    </footer>\\n\\n    <script>\\n        function initChart"
+
+data: "() {\\n            if (typeof Chart === 'undefined') {\\n                setTimeout(initChart, 100"
+
+data: ");\\n                return;\\n            }\\n\\n            var ctx = document.getElementById('resultsChart').getContext('2"
+
+data: "d');\\n            new Chart(ctx, {\\n                type: 'bar',\\n                data: {\\n"
+
+data: "                    labels: ['Baseline (Average)', 'Target (85% Achievement)'],\\n                    datasets: [{\\n                        label"
+
+data: ": 'Competency Rating (Scale 1-5)',\\n                        data: [2.6, 4"
+
+data: ".25],\\n                        backgroundColor: ['#0067BA', '#004B87'],\\"
+
+data: "n                        borderRadius: 8,\\n                        barThickness: 60\\n                    }]\\n                },\\n                options: {\\n"
+
+data: "                    responsive: true,\\n                    maintainAspectRatio: false,\\n                    plugins: {\\n                        legend: {\\n                            "
+
+data: "display: false\\n                        },\\n                        tooltip: {\\n                            padding: 12,\\n                            backgroundColor: '#"
+
+data: "121212',\\n                            titleFont: { size: 14, family: 'Lato'"
+
+data: " },\\n                            bodyFont: { size: 14, family: 'Lato' }\\n                        }\\n"
+
+data: "                    },\\n                    scales: {\\n                        y: {\\n                            beginAtZero: true,\\n                            max:"
+
+data: " 5,\\n                            grid: {\\n                                borderDash: [5, 5],\\n                                color: '#E"
+
+data: "5E7EB'\\n                            }\\n                        },\\n                        x: {\\n                            grid: {\\n                                display: false\\n                            "
+
+data: "}\\n                        }\\n                    }\\n                }\\n            });\\n        }\\n\\n        document.addEventListener"
+
+data: "('DOMContentLoaded', initChart);\\n    </script>\\n</body>\\n</html>\",\n    \"edits\": [],\n    \"final_"
+
+data: "message\": \"I've completed the landing page for the 'Frontline Supervisor Leadership' program. \\n\\n"
+
+data: "Key features include:\\n- **Branded Design**: Adheres strictly to Georgian College's primary blue (#004B87"
+
+data: ") and teal palette with Lato typography.\\n- **Hero Section**: High-impact solid blue block with white-filled and"
+
+data: " outlined call-to-action buttons.\\n- **Problem Strip**: Clearly highlights the training gap (62% untrained"
+
+data: ") and the 12-week solution timeline.\\n- **Curriculum Grid**: A 3x2 professional"
+
+data: " grid detailing all 6 training modules.\\n- **Process Roadmap**: A visually clean 5-step horizontal flow using custom"
+
+data: " icons.\\n- **Interactive Chart**: A Chart.js bar chart visualizing the leap from a 2.6 baseline to"
+
+data: " a 4.25 competency target.\\n- **Official Assets**: Uses the provided Georgian logo at the specified dimensions"
+
+data: ".\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"21","prompt":"Create a one-page PROGRAM LANDING PAGE for 'Frontline Supervisor Leadership' for Georgian Corporate Training. \n\nBRANDING:\n- Font: 'Lato' (Google Fonts). \n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70, Near-black #121212, Light grey #F4F4F4, White #FFFFFF.\n- Logo: Use the image at http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (40px height).\n- Look: Clean, 8px rounded corners, simple flat icons, no shadows (1px borders only).\n\nSECTIONS:\n1. Header: White background, Georgian logo left, nav links (Programs, Process, Results, Contact), solid blue button 'Book a needs analysis'.\n2. Hero: Solid #004B87 block, white heading 'Frontline Supervisor Leadership', subline 'Empower your team. Accelerate your organization.' Buttons: 'See the curriculum' (white outline) and 'Book a needs analysis' (white filled, dark text).\n3. Problem Strip: White background with three stat cards: '62% of supervisors promoted with no formal training', '2.4 of 5 average rating on giving feedback', '12 weeks to build the skills'.\n4. Curriculum: 3x2 grid of 6 numbered module cards. Modules: Leading a team, Giving feedback, Shift handovers, Coaching new operators, Safety conversations, Measuring what you lead.\n5. Process: Five-step horizontal row with Georgian process icons: Consult and collaborate -> Needs analysis -> Design curriculum -> Training delivery -> Evaluate and follow up.\n6. Results: Bar chart using Chart.js showing baseline average 2.6 vs target 4.25 (85% at target).\n7. Footer: Georgian Corporate Training logo and 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":20,"datetime":"2026-12-02T18:34:31.353Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/6b785a4a-a5e1-40b7-ad80-65f702e98859_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page PROGRAM LANDING PAGE for 'Frontline Supervisor Leadership' for Georgian Corporate Training. \n\nBRANDING:\n- Font: 'Lato' (Google Fonts). \n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70, Near-black #121212, Light grey #F4F4F4, White #FFFFFF.\n- Logo: Use the image at http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (40px height).\n- Look: Clean, 8px rounded corners, simple flat icons, no shadows (1px borders only).\n\nSECTIONS:\n1. Header: White background, Georgian logo left, nav links (Programs, Process, Results, Contact), solid blue button 'Book a needs analysis'.\n2. Hero: Solid #004B87 block, white heading 'Frontline Supervisor Leadership', subline 'Empower your team. Accelerate your organization.' Buttons: 'See the curriculum' (white outline) and 'Book a needs analysis' (white filled, dark text).\n3. Problem Strip: White background with three stat cards: '62% of supervisors promoted with no formal training', '2.4 of 5 average rating on giving feedback', '12 weeks to build the skills'.\n4. Curriculum: 3x2 grid of 6 numbered module cards. Modules: Leading a team, Giving feedback, Shift handovers, Coaching new operators, Safety conversations, Measuring what you lead.\n5. Process: Five-step horizontal row with Georgian process icons: Consult and collaborate -> Needs analysis -> Design curriculum -> Training delivery -> Evaluate and follow up.\n6. Results: Bar chart using Chart.js showing baseline average 2.6 vs target 4.25 (85% at target).\n7. Footer: Georgian Corporate Training logo and 'Sample prepared with fictional data'.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready TRAINING NEEDS ANALYSIS SUMMARY (US Letter portrait) for Northern Ridge Manufacturing.\n\nBRANDING:\n- Font: 'Lato' (Google Fonts).\n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70.\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png.\n\nCONTENT PAGE 1:\n- Header: Logo left, 'NEEDS ANALYSIS · SUMMARY' (small caps) right, #004B87 rule.\n- Title: 'Frontline Supervisor Leadership' with subtitle 'Northern Ridge Manufacturing · Training needs analysis'.\n- Recommendation Box: Blue background, text 'Recommendation: a 6-module, 12-week program for 22 supervisors in three cohorts.'\n- Key Stats: 4 bordered boxes (22 supervisors, 62% promoted without training, 85% target by June 2027, CAD 48,000 total).\n- Gap Analysis: Horizontal bar chart of gap ratings: Giving feedback (2.4/5), Shift handovers (2.7/5), Coaching new operators (2.9/5).\n\nCONTENT PAGE 2:\n- Program Design: Table with modules, weeks, and outcomes.\n- Investment Table: Rows for Design (CAD 9,000), Delivery (CAD 31,000), Evaluation (CAD 8,000). Add a line for Ontario-funded grant (CAD 18,000) and net cost (CAD 30,000).\n- Measurement: Numbered list of evaluation methods (pre/post competency check, 90-day manager survey, shift handover error log).\n- Footer: Georgian Corporate Training and 'Sample prepared with fictional data'.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide PROPOSAL DECK (16:9) for Northern Ridge Manufacturing leadership team.\n\nBRANDING:\n- Font: 'Lato'. Colors: #004B87 (Primary), #121212 (Text), #5BB000 (Accent).\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (top-left on every slide).\n\nSLIDES:\n1. Cover: Solid #004B87 slide, white text 'Frontline Supervisor Leadership' and 'Proposal for Northern Ridge Manufacturing · February 2027'.\n2. The Gap: Large '62%' stat highlighting supervisors promoted without training.\n3. What We'll Build: Two-column list of the 6 modules (Leading a team, Giving feedback, etc.).\n4. How It Runs: SVG timeline of 12 weeks showing 3 cohorts.\n5. The Investment: Donut chart showing CAD 48,000 total cost breakdown and CAD 18,000 grant.\n6. Closing: 'Empower your team. Accelerate your organization.' text with #004B87 underline and fictional data disclaimer.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":20,"interactionId":80,"_toolMetadata":{"durationMs":24709,"modelVersion":"gemini-3-flash-preview","responseId":"tmQQa_yzGIicwbUPhI3DYA","promptTokenCount":8939,"candidatesTokenCount":6040,"totalTokenCount":14979,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":59,"type":"websites","project":"northern_ridge_leadership_program","version":2,"entry":"index.html","files":["index.html"],"chatId":21,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T18:34:56.159Z","updatedAt":"2026-12-02T18:34:56.159Z"}}
+
+event: end
+data: {}
+

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engagement Survey Report - Thamesford Precision Ltd.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        :root {
+            --navy: #0A2E40;
+            --amber: #FBAC18;
+            --teal: #2B8DB5;
+            --text: #33475B;
+            --light: #F3F6F8;
+            --border: #DCE3E8;
+        }
+        body { margin: 0; background: #e5e7eb; font-family: 'Montserrat', sans-serif; color: var(--text); }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { 
+            width: 215.9mm; 
+            height: 279.4mm; 
+            box-sizing: border-box; 
+            flex-shrink: 0; 
+            overflow: hidden; 
+            position: relative; 
+            background: #fff; 
+            padding: 15.24mm; 
+            box-shadow: 0 4px 16px rgba(0,0,0,.12); 
+            display: flex;
+            flex-direction: column;
+        }
+        .header-band {
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 80px;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15.24mm;
+        }
+        .amber-arc {
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 120px;
+            height: 120px;
+            background: var(--amber);
+            border-radius: 50%;
+            opacity: 1;
+            z-index: 0;
+        }
+        .logo-img { height: 48px; width: auto; z-index: 10; }
+        .header-text { color: white; font-weight: 700; font-size: 14px; letter-spacing: 0.05em; z-index: 10; }
+        
+        .stat-card {
+            background: var(--light);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+            flex: 1;
+        }
+        .stat-value { font-size: 36px; font-weight: 800; color: var(--navy); line-height: 1; }
+        .stat-label { font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--text); margin-top: 8px; }
+        .stat-trend { font-size: 14px; font-weight: 700; margin-left: 4px; }
+        .trend-up { color: #10B981; }
+        
+        .chart-container { position: relative; height: 400px; width: 100%; margin-top: 24px; }
+
+        table { width: 100%; border-collapse: collapse; }
+        th { text-align: left; background: var(--light); color: var(--navy); font-weight: 700; text-transform: uppercase; font-size: 11px; padding: 12px 16px; }
+        td { padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 14px; }
+
+        .footer { 
+            position: absolute; 
+            bottom: 15.24mm; 
+            left: 15.24mm; 
+            right: 15.24mm; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: flex-end;
+            border-top: 1px solid var(--border);
+            padding-top: 12px;
+            font-size: 10px;
+        }
+        .sample-tag { color: #94A3B8; font-style: italic; }
+        
+        .print-btn {
+            position: fixed; top: 20px; right: 20px; z-index: 100;
+            background: var(--amber); color: var(--navy); padding: 12px 24px; 
+            border-radius: 2px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn no-print" onclick="window.print()">Print Report</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <div class="header-band">
+                <img src="http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png" class="logo-img" alt="TAC Logo">
+                <div class="header-text">ENGAGEMENT SURVEY REPORT &middot; NOVEMBER 2026</div>
+                <div class="amber-arc"></div>
+            </div>
+
+            <div style="margin-top: 80px;">
+                <h1 class="text-[42px] font-[800] text-[#0A2E40] leading-tight mt-12">Thamesford Precision Ltd.</h1>
+                <p class="text-xl font-medium text-[#33475B] mt-2">Discovery survey results &middot; prepared by The Achievement Centre</p>
+            </div>
+
+            <div class="flex gap-6 mt-12">
+                <div class="stat-card">
+                    <div class="stat-value">68<span class="text-lg">/100</span><span class="stat-trend trend-up">+6</span></div>
+                    <div class="stat-label">Engagement Index</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">87%</div>
+                    <div class="stat-label">Response Rate <span class="lowercase font-normal opacity-70">(162 of 186)</span></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">+12</div>
+                    <div class="stat-label">eNPS <span class="lowercase font-normal opacity-70">(vs -3 in 2025)</span></div>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-2xl font-[800] text-[#0A2E40] border-b-2 border-[#FBAC18] pb-2 mb-8">Scores by Category</h2>
+                <div class="chart-container">
+                    <canvas id="categoryChart"></canvas>
+                </div>
+                <p class="text-xs text-[#33475B] mt-4 font-medium italic italic">* Benchmark healthy score: 70</p>
+            </div>
+
+            <div class="footer">
+                <div class="font-bold text-[#0A2E40]">The Achievement Centre &middot; Focused on Results</div>
+                <div class="sample-tag">Sample prepared with fictional data</div>
+            </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <div class="header-band">
+                <img src="http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png" class="logo-img" alt="TAC Logo">
+                <div class="header-text">ENGAGEMENT SURVEY REPORT &middot; NOVEMBER 2026</div>
+                <div class="amber-arc"></div>
+            </div>
+
+            <div style="margin-top: 80px;">
+                <h2 class="text-2xl font-[800] text-[#0A2E40] border-b-2 border-[#FBAC18] pb-2 mt-12">By Department</h2>
+                <table class="mt-4">
+                    <thead>
+                        <tr>
+                            <th>Department</th>
+                            <th>Engagement Index</th>
+                            <th>vs. Company Avg (68)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">Quality</td>
+                            <td>74</td>
+                            <td class="text-emerald-600 font-bold font-mono">+6 &uarr;</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Office & Sales</td>
+                            <td>72</td>
+                            <td class="text-emerald-600 font-bold font-mono">+4 &uarr;</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Assembly</td>
+                            <td>66</td>
+                            <td class="text-red-500 font-bold font-mono">-2 &darr;</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Machining</td>
+                            <td>64</td>
+                            <td class="text-red-500 font-bold font-mono">-4 &darr;</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Maintenance</td>
+                            <td>61</td>
+                            <td class="text-red-500 font-bold font-mono">-7 &darr;</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 mt-12">
+                <div>
+                    <h3 class="text-lg font-bold text-[#0A2E40] mb-4">What we heard: Strengths</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/check.svg?color=%232B8DB5" class="w-5 h-5 mt-0.5">
+                            <span class="text-sm">Employees know exactly what is expected of them in their roles.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/check.svg?color=%232B8DB5" class="w-5 h-5 mt-0.5">
+                            <span class="text-sm">Supervisors are highly trusted regarding safety standards.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-[#0A2E40] mb-4">What we heard: Gaps</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/flag.svg?color=%23FBAC18" class="w-5 h-5 mt-0.5">
+                            <span class="text-sm">Career paths and growth opportunities are unclear.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/flag.svg?color=%23FBAC18" class="w-5 h-5 mt-0.5">
+                            <span class="text-sm">Shift-to-shift communication often breaks down.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/flag.svg?color=%23FBAC18" class="w-5 h-5 mt-0.5">
+                            <span class="text-sm">Recognition for good performance is felt to be inconsistent.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 flex-grow">
+                <h2 class="text-2xl font-[800] text-[#0A2E40] border-b-2 border-[#FBAC18] pb-2">Recommended Actions</h2>
+                <div class="mt-6 space-y-4">
+                    <div class="p-4 rounded-lg bg-[#F3F6F8] flex items-center gap-6">
+                        <div class="bg-[#FBAC18] text-[#0A2E40] w-10 h-10 rounded flex items-center justify-center font-bold text-xl flex-shrink-0">1</div>
+                        <div class="flex-grow">
+                            <div class="font-bold">Leadership Essentials Program</div>
+                            <div class="text-xs text-[#33475B]">Training for all 14 supervisors (Jan-Mar 2027)</div>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-lg bg-[#F3F6F8] flex items-center gap-6">
+                        <div class="bg-[#FBAC18] text-[#0A2E40] w-10 h-10 rounded flex items-center justify-center font-bold text-xl flex-shrink-0">2</div>
+                        <div class="flex-grow">
+                            <div class="font-bold">Standardized Shift Handover Huddles</div>
+                            <div class="text-xs text-[#33475B]">10-minute daily operational bridge</div>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-lg bg-[#F3F6F8] flex items-center gap-6">
+                        <div class="bg-[#FBAC18] text-[#0A2E40] w-10 h-10 rounded flex items-center justify-center font-bold text-xl flex-shrink-0">3</div>
+                        <div class="flex-grow">
+                            <div class="font-bold">Quarterly Recognition Framework</div>
+                            <div class="text-xs text-[#33475B]">Standardize rewards and public acknowledgment</div>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-lg bg-[#F3F6F8] flex items-center gap-6">
+                        <div class="bg-[#FBAC18] text-[#0A2E40] w-10 h-10 rounded flex items-center justify-center font-bold text-xl flex-shrink-0">4</div>
+                        <div class="flex-grow">
+                            <div class="font-bold">Published Career Path Mapping</div>
+                            <div class="text-xs text-[#33475B]">Clear roadmaps for Machinists & Assemblers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="font-bold text-[#0A2E40]">The Achievement Centre &middot; Focused on Results</div>
+                <div class="sample-tag">Sample prepared with fictional data</div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function initCharts() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initCharts, 100);
+                return;
+            }
+
+            const ctx = document.getElementById('categoryChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        'Role clarity',
+                        'Leadership trust',
+                        'Wellbeing',
+                        'Recognition',
+                        'Communication',
+                        'Growth & development'
+                    ],
+                    datasets: [{
+                        data: [77, 71, 66, 61, 58, 54],
+                        backgroundColor: '#FBAC18',
+                        borderRadius: 4,
+                        barThickness: 24
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        annotation: {
+                            // We'll simulate the dashed line with a simple plugin or just use the scale
+                        }
+                    },
+                    scales: {
+                        x: {
+                            min: 0,
+                            max: 100,
+                            grid: {
+                                color: function(context) {
+                                    if (context.tick.value === 70) return '#0A2E40';
+                                    return '#E2E8F0';
+                                },
+                                lineWidth: function(context) {
+                                    if (context.tick.value === 70) return 2;
+                                    return 1;
+                                },
+                                borderDash: function(context) {
+                                    if (context.tick.value === 70) return [5, 5];
+                                    return [];
+                                }
+                            },
+                            ticks: {
+                                font: { family: 'Montserrat', weight: '700' }
+                            }
+                        },
+                        y: {
+                            ticks: {
+                                font: { family: 'Montserrat', weight: '700', size: 13 },
+                                color: '#0A2E40'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', initCharts);
+    </script>
+</body>
+</html>

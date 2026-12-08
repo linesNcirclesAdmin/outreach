@@ -1,0 +1,143 @@
+{
+  "company_slug": "the-achievement-centre-tac",
+  "extracted_at": "2026-12-01T13:48:18.459Z",
+  "url": "https://www.tacresults.com/",
+  "title": "The Achievement Centre | Executive Coaching & Leadership Development",
+  "site_name": "The Achievement Centre",
+  "description": "We help businesses focus on results through executive coaching, strategic planning, leadership development, and business growth. Learn more.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_wordmark.png",
+    "onsite": "logo_wordmark.png",
+    "kind": "svg",
+    "text": "The Achievement Centre",
+    "source": "https://www.tacresults.com/wp-content/themes/theme/images/logo-horizontal-reverse.svg (reverse/white version for dark backgrounds)",
+    "on_dark_background": true
+  },
+  "og_image": "https://www.tacresults.com/",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://www.tacresults.com/wp-content/uploads/2022/01/cropped-TAC_PrimaryLogo_Favicon-01-32x32.jpg"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://www.tacresults.com/wp-content/uploads/2022/01/cropped-TAC_PrimaryLogo_Favicon-01-192x192.jpg"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://www.tacresults.com/wp-content/uploads/2022/01/cropped-TAC_PrimaryLogo_Favicon-01-180x180.jpg"
+    }
+  ],
+  "palette": {
+    "background": "#0A2E40",
+    "text": "#0a2e40",
+    "heading": "#0a2e40",
+    "primary": "#fbac18",
+    "secondary": "#0a2e40",
+    "button": "#fbac18",
+    "link": "#0a2e40",
+    "darkSurface": "#0a2e40",
+    "allAccents": [
+      "#fbac18",
+      "#0a2e40",
+      "#0000ee"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "proxima-nova",
+    "body": "proxima-nova",
+    "stacks": {
+      "body": "proxima-nova, sans-serif",
+      "loaded": [
+        "proxima-nova"
+      ],
+      "h1": "proxima-nova, sans-serif",
+      "h2": "proxima-nova, sans-serif",
+      "nav": null,
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://use.typekit.net/"
+    ]
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Focused on Results"
+    ],
+    "h2": [
+      "Helping clients bridge the gap between knowing what to do and doing it",
+      "Join Us",
+      "Words from Our Clients",
+      "Are You Ready to Lock in Engagement and Get Results?"
+    ],
+    "nav": [
+      "Company",
+      "About Us",
+      "Our Team",
+      "Blog",
+      "News",
+      "Join Our Team",
+      "Contact Us",
+      "What We Do",
+      "Our Approach",
+      "Our Network"
+    ],
+    "buttons": [
+      "Our Programs",
+      "Discover Our Approach",
+      "Learn on Your Terms",
+      "Meet Our Team",
+      "Explore Our Programs",
+      "Learn More",
+      "Visit CFA Site",
+      "Subscribe"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#fbac18",
+      "weight": 2037,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#0a2e40",
+      "weight": 1661,
+      "roles": [
+        "background",
+        "text",
+        "link",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 296,
+      "roles": [
+        "text",
+        "link",
+        "background",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#0000ee",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "The Achievement Centre",
+  "grid_slides": "1,4,6"
+}

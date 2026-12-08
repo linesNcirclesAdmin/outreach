@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q1 Search Review - Northfield Heating and Cooling</title>
+  <meta name="description" content="A 6-slide quarterly search review for Q1 2027">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@700;800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #000615;
+      --orange: #F37721;
+      --blue: #2A518C;
+      --pink: #CC3366;
+      --grey: #F4F5F8;
+    }
+    body {
+      font-family: 'Instrument Sans', sans-serif;
+      background-color: #000;
+    }
+    h1, h2, h3 {
+      font-family: 'Albert Sans', sans-serif;
+    }
+    .slide {
+      width: 1280px;
+      height: 720px;
+      position: relative;
+      overflow: hidden;
+    }
+    .glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(243, 119, 33, 0.15) 0%, rgba(243, 119, 33, 0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .badge-logo {
+      background: white;
+      padding: 10px 15px;
+      border-radius: 12px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+    }
+    .pill-button {
+      background-color: var(--orange);
+      color: white;
+      padding: 12px 32px;
+      border-radius: 9999px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .sample-footer {
+      position: absolute;
+      bottom: 20px;
+      left: 60px;
+      font-size: 20px;
+      color: rgba(255,255,255,0.4);
+    }
+    .slide-logo {
+      position: absolute;
+      top: 40px;
+      right: 60px;
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide bg-[#000615] text-white flex flex-col justify-center px-24" id="slide-1">
+      <div class="glow -top-48 -left-48"></div>
+      <div class="badge-logo w-fit mb-12">
+        <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="h-[40px] w-auto">
+      </div>
+      <h1 class="text-[96px] font-extrabold leading-none mb-6">Q1 Search Review</h1>
+      <h2 class="text-5xl text-[#F37721] opacity-90">Northfield Heating and Cooling</h2>
+      <div class="sample-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 2: KEY HIGHLIGHT -->
+    <section class="slide bg-[#000615] text-white flex flex-col justify-center items-center text-center p-24" id="slide-2">
+      <div class="slide-logo badge-logo">
+        <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="h-[40px] w-auto">
+      </div>
+      <div class="glow opacity-40"></div>
+      <div class="text-[240px] font-black text-[#F37721] leading-none mb-4">61</div>
+      <p class="text-5xl font-medium tracking-tight">Qualified leads generated in March</p>
+      <div class="sample-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 3: ORGANIC VISITS -->
+    <section class="slide bg-white p-24 flex flex-col" id="slide-3">
+      <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="slide-logo h-[40px] w-auto">
+      <h2 class="text-6xl font-bold text-[#000615] mb-4">Organic Search Growth</h2>
+      <p class="text-3xl text-slate-500 mb-12">Steady month-over-month increases in total organic visits.</p>
+      <div class="flex-grow w-full relative">
+        <canvas id="visitsChart"></canvas>
+      </div>
+      <div class="sample-footer !text-slate-400">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 4: LEADS CHART -->
+    <section class="slide bg-white p-24 flex flex-col" id="slide-4">
+      <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="slide-logo h-[40px] w-auto">
+      <h2 class="text-6xl font-bold text-[#000615] mb-4">Monthly Lead Generation</h2>
+      <p class="text-3xl text-slate-500 mb-12">Q1 conversion volume by month.</p>
+      <div class="flex-grow w-full relative">
+        <canvas id="leadsChart"></canvas>
+      </div>
+      <div class="sample-footer !text-slate-400">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 5: NEXT STEPS -->
+    <section class="slide bg-white p-24 flex flex-col justify-center" id="slide-5">
+      <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="slide-logo h-[40px] w-auto">
+      <h2 class="text-7xl font-extrabold text-[#000615] mb-12">Strategic Plan for Q2</h2>
+      <div class="grid grid-cols-1 gap-8 max-w-4xl">
+        <div class="flex items-center gap-6">
+          <div class="w-12 h-12 rounded-full bg-[#F37721] flex items-center justify-center text-white text-2xl font-bold">1</div>
+          <p class="text-4xl text-slate-800">Launch Air Conditioning Landing Pages</p>
+        </div>
+        <div class="flex items-center gap-6">
+          <div class="w-12 h-12 rounded-full bg-[#F37721] flex items-center justify-center text-white text-2xl font-bold">2</div>
+          <p class="text-4xl text-slate-800">Deploy 2 Dedicated City-Targeted Service Pages</p>
+        </div>
+        <div class="flex items-center gap-6">
+          <div class="w-12 h-12 rounded-full bg-[#F37721] flex items-center justify-center text-white text-2xl font-bold">3</div>
+          <p class="text-4xl text-slate-800">New Review Request & Follow-up Automation</p>
+        </div>
+      </div>
+      <div class="sample-footer !text-slate-400">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 6: CLOSING -->
+    <section class="slide bg-[#000615] text-white flex flex-col justify-center items-center text-center p-24" id="slide-6">
+      <div class="glow opacity-30"></div>
+      <div class="badge-logo mb-16">
+        <img src="http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png" alt="Logo" class="h-[50px] w-auto">
+      </div>
+      <h2 class="text-7xl font-bold italic leading-tight max-w-5xl mb-12">
+        "Turn search visibility into <span class="text-[#F37721]">qualified leads and sales</span>"
+      </h2>
+      <div class="pill-button text-2xl">Let's Get Optimized</div>
+      <div class="sample-footer">Sample prepared with fictional data</div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') {
+        setTimeout(initCharts, 100);
+        return;
+      }
+
+      Chart.defaults.font.size = 24;
+      Chart.defaults.font.family = "'Instrument Sans', sans-serif";
+      Chart.defaults.color = "#64748b";
+
+      // Visits Chart
+      new Chart(document.getElementById('visitsChart'), {
+        type: 'line',
+        data: {
+          labels: ['January', 'February', 'March'],
+          datasets: [{
+            label: 'Organic Visits',
+            data: [2100, 2450, 2900],
+            borderColor: '#F37721',
+            backgroundColor: 'rgba(243, 119, 33, 0.1)',
+            fill: true,
+            tension: 0.3,
+            borderWidth: 6,
+            pointRadius: 8,
+            pointBackgroundColor: '#F37721'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { 
+              beginAtZero: true, 
+              grid: { color: '#f1f5f9' },
+              ticks: { padding: 10 }
+            },
+            x: { grid: { display: false }, ticks: { padding: 10 } }
+          }
+        }
+      });
+
+      // Leads Chart
+      new Chart(document.getElementById('leadsChart'), {
+        type: 'bar',
+        data: {
+          labels: ['January', 'February', 'March'],
+          datasets: [{
+            label: 'Qualified Leads',
+            data: [38, 47, 61],
+            backgroundColor: '#2A518C',
+            borderRadius: 8
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { 
+              beginAtZero: true, 
+              grid: { color: '#f1f5f9' },
+              ticks: { padding: 10 }
+            },
+            x: { grid: { display: false }, ticks: { padding: 10 } }
+          }
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', initCharts);
+  </script>
+</body>
+</html>

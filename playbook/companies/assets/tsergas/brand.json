@@ -1,0 +1,175 @@
+{
+  "company_slug": "tsergas",
+  "extracted_at": "2026-12-02T19:57:48.308Z",
+  "url": "https://tsergas.ca/",
+  "title": "TSERGAS Human Capital | Toronto’s Expert HR Consulting Firm",
+  "site_name": "TSERGAS Human Capital",
+  "description": "Looking for expert HR in Toronto or across North America? TSERGAS provides fractional and full-service HR solutions for businesses and non-profits. Transform your workforce today.",
+  "logo": {
+    "file": "logo.webp",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "",
+    "source": "https://tsergas.ca/wp-content/uploads/2026/09/Tsergas-logo-idea-2.png.webp"
+  },
+  "og_image": "https://tsergas.ca/wp-content/uploads/2021/01/tsergas_human_capital_home_mobile-v3.jpg",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://tsergas.ca/wp-content/uploads/2020/10/cropped-QUARTER-ICON-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://tsergas.ca/wp-content/uploads/2020/10/cropped-QUARTER-ICON-192x192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://tsergas.ca/wp-content/uploads/2020/10/cropped-QUARTER-ICON-180x180.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#68717d",
+    "heading": "#000000",
+    "primary": "#c8102e",
+    "secondary": null,
+    "button": "#c8102e",
+    "link": "#c8102e",
+    "darkSurface": "#000000",
+    "allAccents": [
+      "#c8102e"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Montserrat",
+    "stacks": {
+      "body": "Montserrat, Helvetica, Arial, Lucida, sans-serif",
+      "loaded": [
+        "Montserrat",
+        "Roboto",
+        "300plus_free_outline_icons_v2",
+        "ETmodules"
+      ],
+      "h1": "Montserrat, Helvetica, Arial, Lucida, sans-serif",
+      "h2": "Roboto, Helvetica, Arial, Lucida, sans-serif",
+      "nav": "Roboto, Helvetica, Arial, Lucida, sans-serif",
+      "button": "\"Lucida Grande\", \"Lucida Sans Unicode\", Tahoma, sans-serif, alata"
+    },
+    "sources": [
+      "https://fonts.googleapis.com/"
+    ]
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "HR CONSULTING SERVICES IN TORONTO AND HALIFAX FOR SMALL AND MID-SIZED BUSINESSES"
+    ],
+    "h2": [
+      "You Need HR Expertise. You May Not Need an HR Department.",
+      "HR Consulting Services Built Around Your Business",
+      "People problems rarely fit neatly into little boxes.",
+      "Flexible HR Support Without the Guesswork",
+      "Why Work With TSERGAS Human Capital?",
+      "Supporting Organizations Since 2014",
+      "HR Support Without the Runaround",
+      "Looking for HR Consulting in Halifax?"
+    ],
+    "nav": [
+      "Services",
+      "Rates",
+      "Testimonials",
+      "Blog",
+      "About",
+      "FAQ",
+      "Contact"
+    ],
+    "buttons": [
+      "Book a Consultation.",
+      "Talk to an HR Consultant",
+      "Explore Our HR Services",
+      "Talk to Our HR Team",
+      "View Our HR Consulting Rates",
+      "Tell Us What's Going On",
+      "Explore Halifax HR Consulting Services",
+      "Explore More HR Insights"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 7533,
+      "roles": [
+        "background",
+        "link",
+        "button",
+        "page"
+      ]
+    },
+    {
+      "hex": "#f5f6f8",
+      "weight": 2405,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#c8102e",
+      "weight": 946,
+      "roles": [
+        "link",
+        "background",
+        "button",
+        "border",
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 827,
+      "roles": [
+        "text",
+        "link",
+        "background",
+        "button",
+        "border",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#c9c9d1",
+      "weight": 182,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#68717d",
+      "weight": 142,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#66565e",
+      "weight": 6,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#e4e7eb",
+      "weight": 4,
+      "roles": [
+        "border"
+      ]
+    }
+  ]
+}

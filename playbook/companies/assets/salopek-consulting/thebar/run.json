@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "23",
+  "userPromptId": 22,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/cca1e3f5-35b0-4c92-897a-e16cf0fe4e73_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page SERVICE PAGE for 'Retained HR Support for Prairie Peak Logistics'.\n\nBRANDING:\n- Deep navy #003A57 for the hero block with white text.\n- White content sections with #4A4A4A text.\n- Bright blue #0AA3F3 for buttons and highlights.\n- Light grey #F4F6F8 for accent panels.\n- Corner radius: 6px.\n- Fonts: 'Lato' (700/900) for headings, 'Montserrat' (400) for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png', 40px tall. On navy backgrounds, place it on a small white rounded badge.\n- Voice: 'great workplaces are built, not born.'\n\nCONTENT:\n- Header: Logo left, nav (Services, Process, Pricing, Contact), blue button 'Book a free consultation'.\n- Hero: 'great workplaces are built, not born.' Subheading: 'Retained HR support for Prairie Peak Logistics'.\n- Stats Section: 3 cards showing 24% turnover today, 15% turnover target by end of 2027, and 52 days to fill a role.\n- Priorities Section: (1) Policy Manual Refresh, (2) Salary Band Development, (3) Performance Check-ins.\n- Timeline: A 4-month visual roadmap (Month 1: Policy; Months 2-3: Salary; Month 4: Performance).\n- Pricing: CAD 3,800/month for 20 hours of support.\n- Footer: Logo and small grey text 'Sample prepared with fictional data'.",
+            "project": "prairie_peak_hr_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page HR AUDIT SUMMARY for Prairie Peak Logistics.\n\nBRANDING:\n- US Letter, 0.6in margins.\n- Navy #003A57, Bright Blue #0AA3F3, Light Grey #F4F6F8.\n- Fonts: 'Lato' for headings, 'Montserrat' for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png' at the top left.\n\nCONTENT:\n- Page 1: Logo top left, 'HR AUDIT · SUMMARY' top right with a blue rule underneath. Title: 'Prairie Peak Logistics'. A prominent navy box showing 'Overall score 2.9 of 5'. A horizontal bar chart using Chart.js or SVG showing scores: HR policies 2.1; compensation structure 2.4; performance management 2.8; recruitment 3.1; health and safety 3.9.\n- Page 2: Three priority sections as numbered rows: (1) HR Policy Manual (22 policies, 9 out of date), (2) Salary Bands (14 job families), (3) Performance Check-ins (quarterly introduction). Include a short timeline table. \n- Footer: 'Sample prepared with fictional data'.",
+            "project": "prairie_peak_hr_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide COMPENSATION REVIEW presentation for Prairie Peak Logistics.\n\nBRANDING:\n- 16:9 ratio.\n- Navy #003A57, Bright Blue #0AA3F3, Mid Blue #0C9AC6.\n- Fonts: 'Lato' for headings, 'Montserrat' for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png' on every slide (on white backgrounds or white badges on navy).\n\nSLIDES:\n1. Cover (Navy): 'Compensation Review 2027' and 'Prairie Peak Logistics · Leadership team'.\n2. Turnover: Big '24%' text with 'Current voluntary turnover' and a single line explaining the impact.\n3. Pay Gaps: 'Where pay is behind'. Show 5 compact rows for: drivers, dispatch, warehouse leads, mechanics, customer service.\n4. Adjustment Budget: A bar chart of proposed CAD 118,000 budget: drivers $52k, dispatch $21k, warehouse leads $18k, mechanics $17k, customer service $10k.\n5. Timeline: 4-month roadmap for implementation.\n6. Closing: 'great workplaces are built, not born.' with the footer 'Sample prepared with fictional data'.",
+            "project": "prairie_peak_hr_project",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "prairie_peak_hr_project",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "compensation_review_deck.html"
+      ],
+      "creation": {
+        "id": 63,
+        "project": "prairie_peak_hr_project",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "hr_audit_summary.html"
+      ],
+      "creation": {
+        "id": 64,
+        "project": "prairie_peak_hr_project",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 65,
+        "project": "prairie_peak_hr_project",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 33
+}

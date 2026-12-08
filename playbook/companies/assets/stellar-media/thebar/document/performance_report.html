@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stellar Media | Performance Report - Pearl Coast Dental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=Kanit:wght@600;700&family=Playfair+Display:ital,wght@1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    @page { size: 210mm 297mm; margin: 0; }
+    :root {
+      --navy: #1D193B;
+      --plum: #3D2847;
+      --accent: #956BB3;
+      --lavender: #AE9FBB;
+      --gold: #F9CC5A;
+      --light: #F4F0F8;
+      --white: #FFFFFF;
+      --neg: #F08A8A;
+    }
+    body { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; background: #e5e7eb; color: var(--plum); }
+    .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+    .sheet { width: 210mm; height: 297mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
+    
+    /* Galaxy Background */
+    .bg-galaxy {
+      background-color: var(--navy);
+      background-image: 
+        radial-gradient(circle at 20% 30%, rgba(149, 107, 179, 0.3) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(149, 107, 179, 0.25) 0%, transparent 40%),
+        radial-gradient(1px 1px at 20px 30px, white, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 40px 70px, white, rgba(0,0,0,0)),
+        radial-gradient(1.5px 1.5px at 110px 150px, white, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 150px 200px, white, rgba(0,0,0,0)),
+        radial-gradient(1.5px 1.5px at 250px 350px, white, rgba(0,0,0,0));
+      background-size: 100% 100%, 100% 100%, 200px 200px, 150px 150px, 300px 300px, 250px 250px, 400px 400px;
+    }
+
+    .plum-card { background: rgba(61, 40, 71, 0.85); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; }
+    .text-frame { border: 1.5px solid white; padding: 4px 12px; display: inline-block; font-family: 'Kanit'; text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.85rem; }
+    
+    h1, h2, h3 { font-family: 'Kanit', sans-serif; text-transform: uppercase; letter-spacing: 0.12em; }
+    .arabic { font-family: 'Cairo', sans-serif; direction: rtl; }
+    .delta-pos { color: var(--gold); font-weight: 600; }
+    .delta-neg { color: var(--neg); font-weight: 600; }
+
+    @media print {
+      body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+      .sheet { box-shadow: none; margin: 0; break-after: page; }
+      .sheet:last-child { break-after: auto; }
+      .no-print { display: none !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    #print-button { position: fixed; bottom: 24px; right: 24px; z-index: 100; background: var(--gold); color: var(--navy); padding: 12px 24px; border-radius: 999px; font-family: 'Kanit'; font-weight: 600; text-transform: uppercase; box-shadow: 0 0 24px rgba(249,204,90,0.35); cursor: pointer; border: none; }
+    
+    .sparkle { width: 14px; height: 14px; display: inline-block; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F9CC5A' d='M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z'/%3E%3C/svg%3E"); background-repeat: no-repeat; }
+    .table-header { border-bottom: 2px solid var(--lavender); }
+  </style>
+</head>
+<body>
+  <button class="no-print" id="print-button">Print Report</button>
+
+  <main class="sheets">
+    <!-- PAGE 1 -->
+    <div class="sheet bg-galaxy p-[15mm] text-white flex flex-col">
+      <!-- Header -->
+      <header class="flex justify-between items-start mb-8">
+        <div class="flex items-center gap-4">
+          <img src="http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg" alt="Stellar Media" class="w-14 h-14 rounded-lg object-cover border border-white/20">
+          <div class="text-frame">Pearl Coast Dental Clinics</div>
+        </div>
+        <div class="text-right">
+          <h1 class="text-2xl leading-tight">Monthly Performance Report</h1>
+          <p class="text-lavender tracking-widest text-sm opacity-80">NOVEMBER 2026 • RETAINER #SM-PCD-11</p>
+        </div>
+      </header>
+
+      <!-- KPI Grid -->
+      <div class="grid grid-cols-3 gap-4 mb-8">
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">Media Spend</p>
+          <p class="text-xl font-bold">AED 84,500</p>
+          <p class="text-xs mt-1 delta-pos"><span class="sparkle mr-1"></span>+6% MoM</p>
+        </div>
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">Qualified Leads</p>
+          <p class="text-xl font-bold">1,962</p>
+          <p class="text-xs mt-1 delta-pos"><span class="sparkle mr-1"></span>+18% MoM</p>
+        </div>
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">Appointments</p>
+          <p class="text-xl font-bold">612</p>
+          <p class="text-xs mt-1 delta-pos"><span class="sparkle mr-1"></span>+22% MoM</p>
+        </div>
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">CAC</p>
+          <p class="text-xl font-bold">AED 138</p>
+          <p class="text-xs mt-1 delta-pos"><span class="sparkle mr-1"></span>-9% (Efficiency ↑)</p>
+        </div>
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">CLTV</p>
+          <p class="text-xl font-bold">AED 4,850</p>
+          <p class="text-xs mt-1 opacity-50">Stable</p>
+        </div>
+        <div class="plum-card p-5">
+          <p class="text-xs text-lavender uppercase tracking-widest mb-1">ROI</p>
+          <p class="text-xl font-bold">5.7x</p>
+          <p class="text-xs mt-1 delta-pos"><span class="sparkle mr-1"></span>+0.6x MoM</p>
+        </div>
+      </div>
+
+      <!-- Summary Section -->
+      <div class="grid grid-cols-2 gap-8 mb-8">
+        <div>
+          <h2 class="text-sm mb-4 flex items-center gap-2"><span class="sparkle"></span> Executive Summary</h2>
+          <p class="text-sm font-light leading-relaxed mb-3">• Qualified lead volume increased by 18%, driven by optimized search bidding and Arabic content.</p>
+          <p class="text-sm font-light leading-relaxed mb-3">• CAC decreased by 9% to AED 138, marking our most efficient month since the retainer launch.</p>
+          <p class="text-sm font-light leading-relaxed mb-3">• WhatsApp click-to-chat integration on Meta contributed to a 22% surge in booked appointments.</p>
+          <p class="text-sm font-light leading-relaxed">• Overall ROI reached 5.7x, generating substantial high-value patient growth across all three clinics.</p>
+        </div>
+        <div class="arabic text-right">
+          <h2 class="text-sm mb-4 flex justify-start items-center gap-2">الملخص التنفيذي <span class="sparkle"></span></h2>
+          <p class="text-sm font-light leading-relaxed mb-3">• زاد حجم العملاء المحتملين المؤهلين بنسبة 18%، مدفوعاً بتحسين المزايدة على البحث والمحتوى العربي.</p>
+          <p class="text-sm font-light leading-relaxed mb-3">• انخفضت تكلفة الاستحواذ بنسبة 9% لتصل إلى 138 درهماً، وهو الشهر الأكثر كفاءة حتى الآن.</p>
+          <p class="text-sm font-light leading-relaxed mb-3">• ساهم تفعيل الحجز عبر واتساب في ميتا بزيادة قدرها 22% في عدد المواعيد المحجوزة.</p>
+          <p class="text-sm font-light leading-relaxed">• وصل العائد الإجمالي للاستثمار إلى 5.7x، مما أدى لنمو كبير في عدد المرضى ذوي القيمة العالية.</p>
+        </div>
+      </div>
+
+      <!-- Chart Section -->
+      <div class="flex-grow flex flex-col">
+        <h2 class="text-sm mb-4">Weekly Lead Volume by Channel</h2>
+        <div class="plum-card p-6 flex-grow">
+          <canvas id="leadsChart"></canvas>
+        </div>
+      </div>
+
+      <footer class="mt-6 flex justify-between items-center text-[10px] opacity-60 italic">
+        <p>Stellar Media • Al Khalidiyah, Abu Dhabi • No Fluff. High impact. No money wasted.</p>
+        <p>Sample prepared with fictional data</p>
+      </footer>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="sheet bg-[#F4F0F8] p-[15mm] flex flex-col text-navy">
+      <!-- Mini Navy Header -->
+      <header class="bg-navy text-white -mx-[15mm] -mt-[15mm] p-6 mb-8 flex justify-between items-center">
+        <div class="flex items-center gap-4">
+          <img src="http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg" alt="Stellar Media" class="w-10 h-10 rounded-md object-cover">
+          <h3 class="text-sm tracking-widest">Detailed Analysis & Strategy</h3>
+        </div>
+        <div class="text-frame border-white/40 text-[10px]">November 2026</div>
+      </header>
+
+      <!-- Channel Table -->
+      <section class="mb-10">
+        <h2 class="text-sm mb-4 text-plum">Channel Performance</h2>
+        <table class="w-full text-xs">
+          <thead>
+            <tr class="table-header text-left">
+              <th class="py-3">Channel</th>
+              <th class="py-3 text-right">Spend (AED)</th>
+              <th class="py-3 text-right">Leads</th>
+              <th class="py-3 text-right">CPL (AED)</th>
+              <th class="py-3 text-right">Share</th>
+            </tr>
+          </thead>
+          <tbody class="font-light">
+            <tr class="border-b border-lavender/30">
+              <td class="py-3 font-semibold">Google Search</td>
+              <td class="py-3 text-right tabular-nums">38,200</td>
+              <td class="py-3 text-right tabular-nums">1,024</td>
+              <td class="py-3 text-right tabular-nums">37.30</td>
+              <td class="py-3 text-right tabular-nums">52%</td>
+            </tr>
+            <tr class="border-b border-lavender/30">
+              <td class="py-3 font-semibold">Meta (FB/IG)</td>
+              <td class="py-3 text-right tabular-nums">22,600</td>
+              <td class="py-3 text-right tabular-nums">498</td>
+              <td class="py-3 text-right tabular-nums">45.38</td>
+              <td class="py-3 text-right tabular-nums">25%</td>
+            </tr>
+            <tr class="border-b border-lavender/30">
+              <td class="py-3 font-semibold">TikTok</td>
+              <td class="py-3 text-right tabular-nums">14,900</td>
+              <td class="py-3 text-right tabular-nums">312</td>
+              <td class="py-3 text-right tabular-nums">47.76</td>
+              <td class="py-3 text-right tabular-nums">16%</td>
+            </tr>
+            <tr class="border-b border-lavender/30">
+              <td class="py-3 font-semibold">Snapchat</td>
+              <td class="py-3 text-right tabular-nums">8,800</td>
+              <td class="py-3 text-right tabular-nums">128</td>
+              <td class="py-3 text-right tabular-nums">68.75</td>
+              <td class="py-3 text-right tabular-nums">7%</td>
+            </tr>
+            <tr class="font-bold bg-lavender/10">
+              <td class="py-3">TOTAL</td>
+              <td class="py-3 text-right tabular-nums">84,500</td>
+              <td class="py-3 text-right tabular-nums">1,962</td>
+              <td class="py-3 text-right tabular-nums">43.07</td>
+              <td class="py-3 text-right">100%</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Decision Log -->
+      <section class="mb-10">
+        <h2 class="text-sm mb-4 text-plum italic font-['Playfair_Display']">Strategy-led, KPI-driven Decisions</h2>
+        <div class="space-y-4">
+          <div class="flex gap-4 p-4 bg-white/50 border border-lavender/20 rounded-lg">
+            <div class="text-xs font-bold text-accent min-w-[60px]">NOV 04</div>
+            <div>
+              <p class="text-xs font-semibold">Budget Redistribution</p>
+              <p class="text-[11px] font-light">Moved AED 3,000 from Snapchat to Google Search due to CPL being 60% above the target benchmark.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 p-4 bg-white/50 border border-lavender/20 rounded-lg">
+            <div class="text-xs font-bold text-accent min-w-[60px]">NOV 12</div>
+            <div>
+              <p class="text-xs font-semibold">Arabic Series Launch</p>
+              <p class="text-[11px] font-light">Launched TikTok "Smile in 60 seconds" series. Resulted in 14% CPL drop across the platform in 2 weeks.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 p-4 bg-white/50 border border-lavender/20 rounded-lg">
+            <div class="text-xs font-bold text-accent min-w-[60px]">NOV 19</div>
+            <div>
+              <p class="text-xs font-semibold">Conversational API</p>
+              <p class="text-[11px] font-light">Enabled WhatsApp click-to-chat on Meta. Direct appointments surged 22% vs. traditional form fills.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 p-4 bg-white/50 border border-lavender/20 rounded-lg">
+            <div class="text-xs font-bold text-accent min-w-[60px]">NOV 26</div>
+            <div>
+              <p class="text-xs font-semibold">Campaign Assets</p>
+              <p class="text-[11px] font-light">Winter Smile bilingual landing page live. Early tracking shows 8% lift in conversion rate.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Priorities -->
+      <section class="flex-grow">
+        <h2 class="text-sm mb-4 text-plum">December Priorities</h2>
+        <div class="grid grid-cols-3 gap-4">
+          <div class="bg-plum p-5 rounded-xl text-white">
+            <div class="text-2xl font-bold text-gold mb-2">01</div>
+            <p class="text-xs leading-tight">Scale Arabic TikTok series content to daily frequency.</p>
+            <p class="text-[10px] text-lavender mt-2 italic">Expected Impact: +15% Lead Vol</p>
+          </div>
+          <div class="bg-plum p-5 rounded-xl text-white">
+            <div class="text-2xl font-bold text-gold mb-2">02</div>
+            <p class="text-xs leading-tight">Deployment of Ramadan-ready creative bank across all platforms.</p>
+            <p class="text-[10px] text-lavender mt-2 italic">Brand Awareness Focus</p>
+          </div>
+          <div class="bg-plum p-5 rounded-xl text-white">
+            <div class="text-2xl font-bold text-gold mb-2">03</div>
+            <p class="text-xs leading-tight">Refine automated lead scoring to target AED 125 CAC.</p>
+            <p class="text-[10px] text-lavender mt-2 italic">Expected Impact: -10% CAC</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="pt-8 border-t border-lavender/30 flex justify-between items-end text-[10px]">
+        <div>
+          <p class="font-bold">Stellar Media</p>
+          <p>Al Khalidiyah, Abu Dhabi</p>
+          <p class="italic">No Fluff. High impact. No money wasted.</p>
+        </div>
+        <p class="opacity-40">Sample prepared with fictional data</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') {
+        setTimeout(initCharts, 100);
+        return;
+      }
+      
+      const ctx = document.getElementById('leadsChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['W45', 'W46', 'W47', 'W48'],
+          datasets: [
+            {
+              label: 'Google Search',
+              data: [230, 248, 262, 284],
+              backgroundColor: '#F9CC5A'
+            },
+            {
+              label: 'Meta',
+              data: [112, 118, 129, 139],
+              backgroundColor: '#956BB3'
+            },
+            {
+              label: 'TikTok',
+              data: [70, 74, 80, 88],
+              backgroundColor: '#AE9FBB'
+            },
+            {
+              label: 'Snapchat',
+              data: [30, 31, 32, 35],
+              backgroundColor: 'rgba(255, 255, 255, 0.7)'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                color: '#E9E4F0',
+                font: { family: 'Poppins', size: 10 }
+              }
+            }
+          },
+          scales: {
+            x: {
+              stacked: true,
+              grid: { display: false },
+              ticks: { color: '#E9E4F0' }
+            },
+            y: {
+              stacked: true,
+              grid: { color: 'rgba(255,255,255,0.1)' },
+              ticks: { color: '#E9E4F0' }
+            }
+          }
+        }
+      });
+    }
+    
+    window.onload = initCharts;
+    document.getElementById('print-button').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>

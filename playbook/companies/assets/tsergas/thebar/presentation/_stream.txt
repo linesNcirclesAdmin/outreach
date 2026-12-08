@@ -1,0 +1,295 @@
+data: {"interaction_started":110}
+
+data: "[\n  {\""
+
+data: "message\": \"Setting up the TSERGAS brand identity\", \"project_name\": \"tsergas_people_plan\", \"version\":"
+
+data: " 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\""
+
+data: "},\n  {\"message\": \"Designing the black cover and turnover slides\", \"project_name\": \"tsergas_people"
+
+data: "_plan\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [],"
+
+data: " \"final_message\": \"\"},\n  {\"message\": \"Building the HR Audit data visualization\", \"project_name\": \""
+
+data: "tsergas_people_plan\", \"version\": 1, \"file_name\": \"\", \"code\": \"\","
+
+data: " \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Developing the 6-month"
+
+data: " roadmap table\", \"project_name\": \"tsergas_people_plan\", \"version\": 1, \""
+
+data: "file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\""
+
+data: "message\": \"Finalizing the People Plan deck\", \"project_name\": \"tsergas_people_plan\", \""
+
+data: "version\": 1, \"file_name\": \"people_plan_deck.html\", \"code\": \"<!DOCTYPE html>\\"
+
+data: "n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <"
+
+data: "meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <"
+
+data: "title>People Plan 2027 - Maple Harbour Veterinary Group</title>\\n  <meta name=\\\"description"
+
+data: "\\\" content=\\\"A 6-slide HR strategy deck for Maple Harbour Veterinary Group by TSERGAS Human Capital.\\\">\\n  <script src"
+
+data: "=\\\"https://cdn.tailwindcss.com\\\"></script>\\n  <script src=\\\"https://orchestrator-server-cd"
+
+data: "8au.ondigitalocean.app/api/deck/v1/deck.js\\\"></script>\\"
+
+data: "n  <link href=\\\"https://fonts.googleapis.com/css2?family=Montserrat:wght@4"
+
+data: "00;700;800&display=swap\\\" rel=\\\"stylesheet\\\">\\n  <style>\\"
+
+data: "n    body {\\n      font-family: 'Montserrat', sans-serif;\\n      color: #00"
+
+data: "0000;\\n    }\\n    .text-crimson {\\n      color: #C8102E;\\"
+
+data: "n    }\\n    .bg-crimson {\\n      background-color: #C8102E"
+
+data: ";\\n    }\\n    .bg-light-grey {\\n      background-color: #F4F6"
+
+data: "F8;\\n    }\\n    .heading-bold {\\n      text-transform: uppercase;\\n      letter"
+
+data: "-spacing: 0.1em;\\n      font-weight: 800;\\n    }\\n    .slide {\\n"
+
+data: "      padding: 60px 80px;\\n      display: flex;\\n      flex-direction: column;\\"
+
+data: "n      justify-content: flex-start;\\n      position: relative;\\n    }\\n    .logo-"
+
+data: "container {\\n      height: 44px;\\n      width: auto;\\n      align-self: flex"
+
+data: "-start;\\n      margin-bottom: 40px;\\n    }\\n    .logo-badge {\\n      background"
+
+data: ": white;\\n      padding: 10px;\\n      border-radius: 6px;\\n      display:"
+
+data: " inline-flex;\\n      align-self: flex-start;\\n    }\\n    .footer-line {\\n      position"
+
+data: ": absolute;\\n      bottom: 30px;\\n      left: 80px;\\n      color: #6"
+
+data: "8717D;\\n      font-size: 20px;\\n    }\\n    .audit"
+
+data: "-bar {\\n      transition: width 1s ease-in-out;\\n    }\\n    table {\\"
+
+data: "n      border-collapse: separate;\\n      border-spacing: 0;\\n    }\\n    th, td {\\n      "
+
+data: "border-bottom: 1px solid #E5E7EB;\\n      padding: 20px "
+
+data: "0;\\n    }\\n  </style>\\n</head>\\n<body>\\n  <main class=\\\"deck"
+
+data: "\\\">\\n    <!-- Slide 1: Cover -->\\n    <section class=\\\"slide bg-black text-white"
+
+data: "\\\" id=\\\"slide-1\\\">\\n      <div class=\\\"logo-badge mb-32\\\">\\n        <img"
+
+data: " src=\\\"http://localhost:3011/local-files/files/1/693be9a4-62"
+
+data: "7a-43ad-be3f-26d87dbf8cad_logo.png\\\" class=\\\"h"
+
+data: "-[44px] w-auto\\\" alt=\\\"TSERGAS Logo\\\">\\n      </div>\\n      <h"
+
+data: "1 class=\\\"text-8xl heading-bold text-white mb-6\\\">People Plan<br>2027"
+
+data: "</h1>\\n      <p class=\\\"text-4xl text-crimson font-bold uppercase tracking-widest\\\">Maple Harbour Veterinary Group"
+
+data: "</p>\\n      <div class=\\\"footer-line text-white/50\\\">Sample prepared with fictional data</div>\\n    "
+
+data: "</section>\\n\\n    <!-- Slide 2: Turnover -->\\n    <section class=\\\"slide bg-"
+
+data: "white\\\" id=\\\"slide-2\\\">\\n      <img src=\\\"http://localhost:3011/local"
+
+data: "-files/files/1/693be9a4-627a-43ad-"
+
+data: "be3f-26d87dbf8cad_logo.png\\\" class=\\\"logo-container\\\""
+
+data: " alt=\\\"TSERGAS Logo\\\">\\n      <div class=\\\"flex-grow flex flex-col justify-center\\\">\\"
+
+data: "n        <h2 class=\\\"text-5xl heading-bold text-crimson mb-12\\\">Voluntary Turnover</h2>"
+
+data: "\\n        <div class=\\\"flex items-baseline gap-8\\\">\\n          <span class=\\\"text-[18"
+
+data: "0px] font-extrabold leading-none\\\">21%</span>\\n          <p class=\\\"text-4xl"
+
+data: " text-slate-500 max-w-md\\\">Recorded in 2026. Our mission is to reduce this to <"
+
+data: "span class=\\\"text-black font-bold\\\">12%</span> by the end of 2027.</p>\\n        "
+
+data: "</div>\\n      </div>\\n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n"
+
+data: "    </section>\\n\\n    <!-- Slide 3: Audit Chart -->\\n    <section class=\\\"slide"
+
+data: " bg-light-grey\\\" id=\\\"slide-3\\\">\\n      <img src=\\\"http://localhost:30"
+
+data: "11/local-files/files/1/693be9a4-627a-"
+
+data: "43ad-be3f-26d87dbf8cad_logo.png\\\" class=\\\"logo-"
+
+data: "container\\\" alt=\\\"TSERGAS Logo\\\">\\n      <h2 class=\\\"text-5xl heading-bold text"
+
+data: "-crimson mb-10\\\">HR Audit Scores</h2>\\n      <div class=\\\"flex-grow flex flex-col gap-6"
+
+data: "\\\">\\n        <!-- Chart Rows -->\\n        <div class=\\\"flex items-center\\\">\\n          <div class=\\\""
+
+data: "w-[280px] text-2xl font-bold uppercase\\\">Policies</div>\\n          <div class=\\\"flex-"
+
+data: "grow bg-white h-12 rounded-r-lg overflow-hidden\\\">\\n            <div class=\\\"bg-crim"
+
+data: "son h-full audit-bar\\\" style=\\\"width: 46%\\\"></div>\\n          </div>\\n          <div class=\\\""
+
+data: "w-24 text-right text-3xl font-bold ml-6\\\">2.3</div>\\n        "
+
+data: "</div>\\n        <div class=\\\"flex items-center\\\">\\n          <div class=\\\"w-[280"
+
+data: "px] text-2xl font-bold uppercase\\\">Documentation</div>\\n          <div class=\\\"flex-grow bg"
+
+data: "-white h-12 rounded-r-lg overflow-hidden\\\">\\n            <div class=\\\"bg-crim"
+
+data: "son h-full audit-bar\\\" style=\\\"width: 40%\\\"></div>\\n          </div>\\n"
+
+data: "          <div class=\\\"w-24 text-right text-3xl font-bold ml-6\\\">2"
+
+data: ".0</div>\\n        </div>\\n        <div class=\\\"flex items-center\\\">\\n          <div class"
+
+data: "=\\\"w-[280px] text-2xl font-bold uppercase text-slate-900\\\">"
+
+data: "Onboarding</div>\\n          <div class=\\\"flex-grow bg-white h-12 rounded-r-"
+
+data: "lg overflow-hidden\\\">\\n            <div class=\\\"bg-crimson h-full audit-bar\\\" style=\\\""
+
+data: "width: 58%\\\"></div>\\n          </div>\\n          <div class=\\\"w-24 text"
+
+data: "-right text-3xl font-bold ml-6\\\">2.9</div>\\n        </div>\\n        "
+
+data: "<div class=\\\"flex items-center\\\">\\n          <div class=\\\"w-[280px] text-"
+
+data: "2xl font-bold uppercase\\\">Performance</div>\\n          <div class=\\\"flex-grow bg-white h-1"
+
+data: "2 rounded-r-lg overflow-hidden\\\">\\n            <div class=\\\"bg-crimson h-full audit"
+
+data: "-bar\\\" style=\\\"width: 50%\\\"></div>\\n          </div>\\n          <div class=\\\"w-2"
+
+data: "4 text-right text-3xl font-bold ml-6\\\">2.5</div>\\n        </div>\\"
+
+data: "n        <div class=\\\"flex items-center\\\">\\n          <div class=\\\"w-[280px]"
+
+data: " text-2xl font-bold uppercase\\\">Health & Safety</div>\\n          <div class=\\\"flex-grow bg"
+
+data: "-white h-12 rounded-r-lg overflow-hidden\\\">\\n            <div class=\\\"bg-crim"
+
+data: "son h-full audit-bar\\\" style=\\\"width: 82%\\\"></div>\\n          </div>\\n"
+
+data: "          <div class=\\\"w-24 text-right text-3xl font-bold ml-6\\\">4"
+
+data: ".1</div>\\n        </div>\\n      </div>\\n      <div class=\\\"footer-line\\\">Sample prepared"
+
+data: " with fictional data • Scale 0–5.0</div>\\n    </section>\\n\\n    <!-- Slide 4: G"
+
+data: "aps -->\\n    <section class=\\\"slide bg-white\\\" id=\\\"slide-4\\\">\\n      <img"
+
+data: " src=\\\"http://localhost:3011/local-files/files/1/693be9"
+
+data: "a4-627a-43ad-be3f-26d87dbf8"
+
+data: "cad_logo.png\\\" class=\\\"logo-container\\\" alt=\\\"TSERGAS Logo\\\">\\n      <h2"
+
+data: " class=\\\"text-5xl heading-bold text-crimson mb-16\\\">Priority Gaps</h2>\\n      "
+
+data: "<div class=\\\"grid grid-cols-1 gap-12\\\">\\n        <div class=\\\"flex gap-1"
+
+data: "0 items-start\\\">\\n          <div class=\\\"bg-crimson text-white text-5xl font-ext"
+
+data: "rabold w-24 h-24 flex items-center justify-center shrink-0\\\">01</div>\\n          "
+
+data: "<div>\\n            <h3 class=\\\"text-3xl font-bold mb-2 uppercase\\\">Outdated Policies"
+
+data: "</h3>\\n            <p class=\\\"text-2xl text-slate-600\\\">7 of 18 core"
+
+data: " HR policies are out of date and do not meet current provincial standards.</p>\\n          </div>\\n        </div>\\"
+
+data: "n        <div class=\\\"flex gap-10 items-start\\\">\\n          <div class=\\\"bg-black"
+
+data: " text-white text-5xl font-extrabold w-24 h-24 flex items-center"
+
+data: " justify-center shrink-0\\\">02</div>\\n          <div>\\n            <h3 class=\\\"text-"
+
+data: "3xl font-bold mb-2 uppercase\\\">Missing Agreements</h3>\\n            <p class=\\\"text-2xl"
+
+data: " text-slate-600\\\">12 employee files are missing signed employment agreements, creating liability risks.</p>\\n          "
+
+data: "</div>\\n        </div>\\n        <div class=\\\"flex gap-10 items-start\\\">\\n          <"
+
+data: "div class=\\\"bg-slate-400 text-white text-5xl font-extrabold w-24 h-2"
+
+data: "4 flex items-center justify-center shrink-0\\\">03</div>\\n          <div>\\n            <h"
+
+data: "3 class=\\\"text-3xl font-bold mb-2 uppercase\\\">No Performance Process</h3>\\n            <p"
+
+data: " class=\\\"text-2xl text-slate-600\\\">There is currently no written process for feedback or formal performance"
+
+data: " check-ins.</p>\\n          </div>\\n        </div>\\n      </div>\\n      <div class=\\\""
+
+data: "footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 5"
+
+data: ": Roadmap -->\\n    <section class=\\\"slide bg-white\\\" id=\\\"slide-5\\\">\\n      <"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/693be"
+
+data: "9a4-627a-43ad-be3f-26d87dbf"
+
+data: "8cad_logo.png\\\" class=\\\"logo-container\\\" alt=\\\"TSERGAS Logo\\\">\\n      <h"
+
+data: "2 class=\\\"text-5xl heading-bold text-crimson mb-8\\\">6-Month Implementation Plan</h2>\\n      <table"
+
+data: " class=\\\"w-full text-left\\\">\\n        <thead>\\n          <tr class=\\\"text-slate-4"
+
+data: "00 uppercase tracking-widest text-xl\\\">\\n            <th class=\\\"w-1/4\\\">Timeline</th>\\"
+
+data: "n            <th class=\\\"w-3/4\\\">Key Milestones</th>\\n          </tr>\\n        </thead>"
+
+data: "\\n        <tbody class=\\\"text-2xl\\\">\\n          <tr>\\n            <td class=\\\"font-bold"
+
+data: "\\\">Month 1</td>\\n            <td>Full audit of all 18 policies and comprehensive updates.</td>\\n          </tr>"
+
+data: "\\n          <tr>\\n            <td class=\\\"font-bold\\\">Month 2</td>\\n            <td>Secure"
+
+data: " missing employee agreements and digitize files.</td>\\n          </tr>\\n          <tr>\\n            <td class=\\\"font-bold\\\">Month"
+
+data: " 3</td>\\n            <td>Design and launch formal performance check-in process.</td>\\n          </tr>\\n          <tr>"
+
+data: "\\n            <td class=\\\"font-bold\\\">Month 6</td>\\n            <td>Full strategy review and turnover"
+
+data: " metric assessment.</td>\\n          </tr>\\n        </tbody>\\n      </table>\\n      <div class=\\\"footer-line"
+
+data: "\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 6: Closing -->"
+
+data: "\\n    <section class=\\\"slide bg-black text-white flex flex-col items-center justify-center text"
+
+data: "-center\\\" id=\\\"slide-6\\\">\\n      <div class=\\\"logo-badge mb-16\\\">\\n        "
+
+data: "<img src=\\\"http://localhost:3011/local-files/files/1/693"
+
+data: "be9a4-627a-43ad-be3f-26d87db"
+
+data: "f8cad_logo.png\\\" class=\\\"h-[60px] w-auto\\\" alt=\\\"TSERG"
+
+data: "AS Logo\\\">\\n      </div>\\n      <h2 class=\\\"text-6xl font-bold mb-1"
+
+data: "2 max-w-4xl leading-tight\\\">\\n        People are complicated. <br>\\n        <span class=\\\""
+
+data: "text-crimson\\\">Your HR support doesn't have to be.</span>\\n      </h2>\\n      <"
+
+data: "div class=\\\"footer-line text-white/30 w-full text-center left-0\\\">Sample prepared with"
+
+data: " fictional data</div>\\n    </section>\\n  </main>\\n</body>\\n</html>\", \"edits\": [], \""
+
+data: "final_message\": \"I've created the 6-slide People Plan for Maple Harbour Veterinary Group. The deck features"
+
+data: " the TSERGAS brand identity, including the crimson and black palette, Montserrat typography, and the logo on every slide. It"
+
+data: " includes a custom-built audit score bar chart, turnover metrics, and a 6-month roadmap table.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"28","prompt":"Create a 6-slide PEOPLE PLAN presentation for Maple Harbour Veterinary Group (16:9 format).\n\n=== BRAND ===\n- TSERGAS Style: Montserrat, Crimson #C8102E, Black #000000.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' on every slide. On black slides, put logo on a white rounded badge.\n\n=== SLIDES ===\n1. Cover (Black): 'People Plan 2027' and 'Maple Harbour Veterinary Group'.\n2. Turnover: Giant '21%' turnover stat.\n3. Audit Chart: Bar chart of audit scores (Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance 2.5, H&S 4.1). Axis 0-5. Labels must be clear and not clipped.\n4. Gaps: List of the 3 key gaps identified.\n5. Roadmap: 6-month implementation plan table.\n6. Closing: Logo and the line \"People are complicated. Your HR support doesn't have to be.\"\n\n=== TECH ===\n- Fit fully inside 16:9, generous margins, logo proportions must be natural (align-self: flex-start).","model":"Cocktail","userPromptId":27,"datetime":"2026-12-02T19:59:24.521Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/7688c2bb-1901-4263-8e29-e7e69e5dbf27_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page FRACTIONAL HR SUPPORT website for Maple Harbour Veterinary Group using TSERGAS Human Capital branding. \n\n=== BRAND ===\n- Colors: Crimson #C8102E, Black #000000, Grey #68717D, Light Grey #F4F6F8, White #FFFFFF.\n- Font: Montserrat (Google Fonts).\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height, width auto, only on white background).\n- Style: Uppercase crimson headings with letter spacing, 6px rounded corners, black blocks for accents.\n- Voice: \"People are complicated. Your HR support doesn't have to be.\"\n\n=== CONTENT ===\n- Header: White bg, logo, nav (Support, Plan, Rates), 'Book a consultation' button (Crimson).\n- Hero: Light grey bg, voice line as main headline.\n- Stats Section: Three cards showing: 2.8 Audit Score, 21% Voluntary Turnover, 12% Target Turnover.\n- Sections: 'What is Included' (12 hours/mo fractional support), '6-Month Plan' (Month 1: Policies, Month 2: Files, Month 3: Performance, Month 6: Review), 'Rate Panel' (CAD 2,400/month).\n- Footer: Small grey line \"Sample prepared with fictional data\".\n\n=== TECH ===\n- Desktop-first 1440px, Tailwind CSS, responsive.","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page HR AUDIT SUMMARY document for Maple Harbour Veterinary Group. US Letter portrait, 0.6in margins.\n\n=== BRAND ===\n- TSERGAS Brand: Crimson #C8102E headings, Montserrat font, 6px corners.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height).\n\n=== PAGE 1 ===\n- Header: Logo left, 'HR AUDIT · SUMMARY' (Crimson, uppercase) right.\n- Content: Overall score box (2.8/5). \n- Chart: Horizontal bar chart of five scores: Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance management 2.5, Health and safety 4.1. Labels must be at least 170px wide. Axis 0 to 5.\n\n=== PAGE 2 ===\n- Content: Three Gaps: 7/18 policies out of date, 12 files missing agreements, no performance process. \n- Action Table: Month 1-6 plan.\n- Footer: \"Sample prepared with fictional data\".","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide PEOPLE PLAN presentation for Maple Harbour Veterinary Group (16:9 format).\n\n=== BRAND ===\n- TSERGAS Style: Montserrat, Crimson #C8102E, Black #000000.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' on every slide. On black slides, put logo on a white rounded badge.\n\n=== SLIDES ===\n1. Cover (Black): 'People Plan 2027' and 'Maple Harbour Veterinary Group'.\n2. Turnover: Giant '21%' turnover stat.\n3. Audit Chart: Bar chart of audit scores (Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance 2.5, H&S 4.1). Axis 0-5. Labels must be clear and not clipped.\n4. Gaps: List of the 3 key gaps identified.\n5. Roadmap: 6-month implementation plan table.\n6. Closing: Logo and the line \"People are complicated. Your HR support doesn't have to be.\"\n\n=== TECH ===\n- Fit fully inside 16:9, generous margins, logo proportions must be natural (align-self: flex-start).","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":27,"interactionId":110,"_toolMetadata":{"durationMs":12690,"modelVersion":"gemini-3-flash-preview","responseId":"m3gQa8iKJemswbUPq8XS0QI","promptTokenCount":7985,"candidatesTokenCount":3568,"totalTokenCount":11553,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":78,"type":"presentations","project":"maple_harbour_hr_launch","version":1,"entry":"people_plan_deck.html","files":["people_plan_deck.html"],"chatId":28,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T19:59:37.339Z","updatedAt":"2026-12-02T19:59:37.339Z"}}
+
+event: end
+data: {}
+

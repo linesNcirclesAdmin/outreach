@@ -1,0 +1,164 @@
+{
+  "company_slug": "growth-and-co",
+  "extracted_at": "2026-12-01T14:06:50.878Z",
+  "url": "https://www.growthandco.ca/",
+  "title": "Growth & Co. Fundraising solutions for nonprofit organizations",
+  "site_name": "Growth & Co. Education",
+  "description": "Growth & Co. provides fundraising training and coaching to nonprofit organizations using expert systems and processes. Learn more today! ",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Growth & Co.",
+    "source": "https://import.cdn.thinkific.com/355128%2Fcustom_site_themes%2Fid%2Fm6b7WB9rR8q3rglEEdw8_growthandco_logo.png?width=384&dpr=2"
+  },
+  "og_image": "https://import.cdn.thinkific.com/355128%2Fcustom_site_themes%2Fid%2FUuOjHP1tTVWktYhwm7Jo_ls%2820of72%29.jpg",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://www.growthandco.ca/favicon.ico"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://import.cdn.thinkific.com/355128%2Fcustom_site_themes%2Fid%2F3Dh95oTBT5iVjTddFCW5_growth%20and%20go%20icon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://import.cdn.thinkific.com/355128%2Fcustom_site_themes%2Fid%2F3Dh95oTBT5iVjTddFCW5_growth%20and%20go%20icon.png"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#030405",
+    "heading": "#030405",
+    "primary": "#8cc63f",
+    "secondary": null,
+    "button": "#8cc63f",
+    "link": "#030405",
+    "darkSurface": null,
+    "allAccents": [
+      "#8cc63f"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Lato",
+    "body": "Lora",
+    "stacks": {
+      "body": "Lora, sans-serif",
+      "loaded": [
+        "toga-icons",
+        "Lato",
+        "Lora",
+        "FontAwesome"
+      ],
+      "h1": "Lato, sans-serif",
+      "h2": "Lato, sans-serif",
+      "nav": "Lato, sans-serif",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/css?family=Lato:100,200,300,400,400i,500,600,700,800,900&display=swap",
+      "https://fonts.googleapis.com/css?family=Lora:100,200,300,400,400i,500,600,700,800,900&display=swap"
+    ]
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Fundraising training, coaching, and consulting."
+    ],
+    "h2": [
+      "Free Fundraiser Job Description",
+      "Our Services",
+      "Fundraising Foundations Course",
+      "Fundraising Intelligence Program",
+      "Custom Consulting",
+      "Looking for information about a specific fundraising topic?",
+      "Blog: Hiring a fundraiser for your nonprofit",
+      "Sign up for our newsletter"
+    ],
+    "nav": [
+      "Our Work",
+      "Our Clients",
+      "Blog",
+      "About",
+      "Contact",
+      "Sign In"
+    ],
+    "buttons": [
+      "Book a call",
+      "Sign up for our newsletter",
+      "Read more about Growing Chef's success",
+      "Sign Up Now",
+      "Learn more about the course",
+      "Learn more about the program",
+      "Get in touch",
+      "View more courses"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6284,
+      "roles": [
+        "background",
+        "link",
+        "page"
+      ]
+    },
+    {
+      "hex": "#f8f8f8",
+      "weight": 1321,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#8cc63f",
+      "weight": 817,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#e6f3d5",
+      "weight": 740,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#030405",
+      "weight": 677,
+      "roles": [
+        "link",
+        "text",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#404040",
+      "weight": 64,
+      "roles": [
+        "link",
+        "border"
+      ]
+    },
+    {
+      "hex": "#caccd6",
+      "weight": 6,
+      "roles": [
+        "border"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "Growth & Co.",
+  "grid_slides": "2,3,6"
+}

@@ -1,0 +1,138 @@
+{
+  "company_slug": "douglas-college",
+  "extracted_at": "2026-12-02T20:31:41.310Z",
+  "url": "https://www.douglascollege.ca/",
+  "title": "Douglas College",
+  "site_name": "",
+  "description": "As the largest college in British Columbia, Douglas College provides nearly 25,000 students annually with university-level academics and hands-on learning.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": true,
+    "kind": "svg",
+    "text": "",
+    "source": "inline svg"
+  },
+  "og_image": "https://www.douglascollege.ca/",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://www.douglascollege.ca/themes/douglas/favicon.ico"
+    }
+  ],
+  "palette": {
+    "background": "#e6e6e6",
+    "text": "#000000",
+    "heading": "#000000",
+    "primary": "#000000",
+    "secondary": "#c4d600",
+    "button": "#000000",
+    "link": "#000000",
+    "darkSurface": "#000000",
+    "allAccents": [
+      "#000000",
+      "#c4d600"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Montserrat",
+    "stacks": {
+      "body": "Montserrat, Arial, sans-serif",
+      "loaded": [
+        "Roboto Condensed",
+        "Montserrat"
+      ],
+      "h1": "Montserrat, Arial, sans-serif",
+      "h2": "\"Roboto Condensed\", Arial, sans-serif",
+      "nav": "Montserrat, Arial, sans-serif",
+      "button": "\"Roboto Condensed\", Arial, sans-serif"
+    },
+    "sources": []
+  },
+  "button_radius": "32px",
+  "copy": {
+    "h1": [
+      "Do what you love. Be good at it."
+    ],
+    "h2": [
+      "Build your Custom Viewbook",
+      "Attend an information session",
+      "Tour our campuses",
+      "Estimate tuition and fees",
+      "Psychology students publish study on teen behaviour",
+      "10 years of leading end-of-life education",
+      "Real stories. Real impact.",
+      "News and events"
+    ],
+    "nav": [
+      "Skip to main content",
+      "Skip to footer",
+      "Logins",
+      "International students",
+      "Future students",
+      "Current students",
+      "Alumni",
+      "Employees",
+      "Programs and courses",
+      "Admissions"
+    ],
+    "buttons": [
+      "Search"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#000000",
+      "weight": 1915,
+      "roles": [
+        "background",
+        "text",
+        "link",
+        "heading",
+        "border"
+      ]
+    },
+    {
+      "hex": "#e6e6e6",
+      "weight": 1306,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 1248,
+      "roles": [
+        "link",
+        "background",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#585858",
+      "weight": 187,
+      "roles": [
+        "text",
+        "link"
+      ]
+    },
+    {
+      "hex": "#0000ee",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#c4d600",
+      "weight": 50,
+      "roles": [
+        "background"
+      ]
+    }
+  ]
+}

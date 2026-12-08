@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workplace Communication for Team Leads - Kickoff</title>
+  <meta name="description" content="Program kickoff deck for Fraser Delta Foods and VCC Corporate Training.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Prompt:wght@600&family=Noto+Sans:wght@400;700&display=swap');
+    :root {
+      --vcc-deep-green: #043D2B;
+      --vcc-light-green: #ADF979;
+      --vcc-grey-blue: #3A4150;
+      --vcc-light-grey: #F7F8F8;
+    }
+    body { font-family: 'Noto Sans', sans-serif; color: var(--vcc-grey-blue); }
+    h1, h2, h3 { font-family: 'Prompt', sans-serif; text-transform: uppercase; }
+    .slide { background-color: white; overflow: hidden; padding: 60px; }
+    .bg-vcc-deep { background-color: var(--vcc-deep-green); }
+    .text-vcc-light { color: var(--vcc-light-green); }
+    .badge { background: white; padding: 20px; display: inline-block; }
+    .chart-bar-bg { background-color: var(--vcc-light-grey); height: 40px; position: relative; width: 100%; }
+    .chart-bar-fill { background-color: var(--vcc-deep-green); height: 100%; }
+    .module-card { border-left: 8px solid var(--vcc-light-green); background: var(--vcc-light-grey); padding: 20px; }
+    .footer-line { position: absolute; bottom: 20px; left: 60px; font-size: 20px; color: #9CA3AF; }
+    .logo-vcc { height: 48px; width: auto; align-self: flex-start; }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- Slide 1: Cover -->
+    <section class="slide bg-vcc-deep text-white flex flex-col justify-center items-center text-center" id="slide-1">
+      <div class="badge mb-12">
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <h1 class="text-7xl mb-6">Workplace Communication<br>for Team Leads</h1>
+      <p class="text-3xl text-vcc-light tracking-widest uppercase">Program Kickoff &bull; Fraser Delta Foods</p>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 2: Where we are today -->
+    <section class="slide flex flex-col" id="slide-2">
+      <div class="flex justify-between items-start mb-12">
+        <h2 class="text-6xl text-vcc-deep-green font-bold">Where we are today</h2>
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <p class="text-3xl mb-12">Pre-program self-ratings (out of 5.0)</p>
+      <div class="space-y-8">
+        <div class="flex items-center">
+          <div class="w-64 text-2xl font-bold">Clear Instructions</div>
+          <div class="flex-1 chart-bar-bg ml-4"><div class="chart-bar-fill" style="width: 54%"></div><span class="absolute right-[-60px] top-1 text-2xl font-bold">2.7</span></div>
+        </div>
+        <div class="flex items-center">
+          <div class="w-64 text-2xl font-bold">Handling Disagreement</div>
+          <div class="flex-1 chart-bar-bg ml-4"><div class="chart-bar-fill" style="width: 44%"></div><span class="absolute right-[-60px] top-1 text-2xl font-bold">2.2</span></div>
+        </div>
+        <div class="flex items-center">
+          <div class="w-64 text-2xl font-bold">Written Updates</div>
+          <div class="flex-1 chart-bar-bg ml-4"><div class="chart-bar-fill" style="width: 50%"></div><span class="absolute right-[-60px] top-1 text-2xl font-bold">2.5</span></div>
+        </div>
+        <div class="flex items-center">
+          <div class="w-64 text-2xl font-bold">Team Huddles</div>
+          <div class="flex-1 chart-bar-bg ml-4"><div class="chart-bar-fill" style="width: 60%"></div><span class="absolute right-[-60px] top-1 text-2xl font-bold">3.0</span></div>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 3: The Eight Modules -->
+    <section class="slide flex flex-col" id="slide-3">
+      <div class="flex justify-between items-start mb-8">
+        <h2 class="text-6xl text-vcc-deep-green font-bold">The Eight Modules</h2>
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <div class="grid grid-cols-4 gap-6">
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">01</span><p class="text-2xl">Clear instructions</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">02</span><p class="text-2xl">Listening</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">03</span><p class="text-2xl">Feedback</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">04</span><p class="text-2xl">Disagreement</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">05</span><p class="text-2xl">Written updates</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">06</span><p class="text-2xl">Team huddles</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">07</span><p class="text-2xl">Practice lab</p></div>
+        <div class="module-card"><span class="text-vcc-deep-green font-bold text-3xl">08</span><p class="text-2xl">Review & Next Steps</p></div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 4: How it runs -->
+    <section class="slide flex flex-col" id="slide-4">
+      <div class="flex justify-between items-start mb-12">
+        <h2 class="text-6xl text-vcc-deep-green font-bold">How it runs</h2>
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <div class="grid grid-cols-2 gap-12">
+        <div class="space-y-6">
+          <h3 class="text-4xl text-vcc-deep-green">Cohorts</h3>
+          <p class="text-3xl">18 Team Leads split into <strong>2 private cohorts of 9</strong>.</p>
+          <p class="text-3xl">Ensures personal feedback and small-group discussion.</p>
+        </div>
+        <div class="space-y-6">
+          <h3 class="text-4xl text-vcc-deep-green">Schedule</h3>
+          <ul class="text-3xl space-y-4 list-disc list-inside">
+            <li>Starts April 6, 2027</li>
+            <li>8 weeks total duration</li>
+            <li>3-hour weekly sessions</li>
+            <li>Blended: 5 On-site, 3 Virtual</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 5: What to bring & Next steps -->
+    <section class="slide flex flex-col" id="slide-5">
+      <div class="flex justify-between items-start mb-12">
+        <h2 class="text-6xl text-vcc-deep-green font-bold">Preparation</h2>
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <div class="bg-vcc-light-grey p-10 flex-1">
+        <div class="grid grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-3xl mb-6 text-vcc-deep-green font-bold">What to bring</h3>
+            <ul class="text-2xl space-y-4">
+              <li class="flex items-start gap-3"><div class="w-4 h-4 bg-vcc-light-green mt-2 flex-shrink-0"></div> A laptop or tablet for virtual sessions</li>
+              <li class="flex items-start gap-3"><div class="w-4 h-4 bg-vcc-light-green mt-2 flex-shrink-0"></div> Recent team communication samples</li>
+              <li class="flex items-start gap-3"><div class="w-4 h-4 bg-vcc-light-green mt-2 flex-shrink-0"></div> An open mind for role-play practice</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-3xl mb-6 text-vcc-deep-green font-bold">Next steps</h3>
+            <ul class="text-2xl space-y-4">
+              <li>1. Confirm your cohort assignment</li>
+              <li>2. Download the VCC Learner Guide</li>
+              <li>3. Mark your calendar for Week 1 (On-site)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 6: Closing -->
+    <section class="slide bg-vcc-deep text-white flex flex-col justify-center items-center text-center" id="slide-6">
+      <div class="badge mb-12">
+        <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" class="logo-vcc" alt="VCC Logo">
+      </div>
+      <p class="text-5xl italic leading-tight max-w-4xl">
+        &ldquo;Practical, accessible training aligned with real workplace challenges.&rdquo;
+      </p>
+      <div class="mt-12 h-2 w-48 bg-vcc-light-green"></div>
+      <p class="mt-12 text-3xl">VCC Corporate Training &bull; Fraser Delta Foods</p>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+  </main>
+</body>
+</html>

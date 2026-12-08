@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northern Ridge Proposal Deck</title>
+  <meta name="description" content="Frontline Supervisor Leadership proposal for Northern Ridge Manufacturing by Georgian College.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+    body {
+      font-family: 'Lato', sans-serif;
+      color: #121212;
+    }
+    .slide {
+      background-color: #F4F4F4;
+      position: relative;
+      overflow: hidden;
+    }
+    .text-primary { color: #004B87; }
+    .bg-primary { background-color: #004B87; }
+    .text-teal { color: #005F70; }
+    .text-accent { color: #5BB000; }
+    .logo-container {
+      position: absolute;
+      top: 40px;
+      left: 60px;
+      z-index: 10;
+    }
+    .footer-line {
+      position: absolute;
+      bottom: 20px;
+      right: 60px;
+      font-size: 20px;
+      color: #666;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid rgba(0,0,0,0.05);
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- Slide 1: Cover -->
+    <section class="slide bg-primary flex flex-col justify-center px-24" id="slide-1">
+      <div class="logo-container bg-white p-4 rounded-lg">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <h1 class="text-white text-8xl font-bold mb-8">Frontline Supervisor Leadership</h1>
+      <p class="text-white text-4xl opacity-90">Proposal for Northern Ridge Manufacturing</p>
+      <p class="text-white text-3xl mt-4 opacity-70 font-light">Leadership Team &middot; February 2027</p>
+    </section>
+
+    <!-- Slide 2: The Gap -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-2">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <div class="flex items-center gap-16">
+        <div class="text-primary font-bold" style="font-size: 180px; line-height: 1;">62%</div>
+        <div class="flex-1">
+          <h2 class="text-teal text-6xl font-bold mb-6">The Skill Gap</h2>
+          <p class="text-4xl text-gray-800 leading-tight mb-4">
+            Of your supervisors were promoted in the last two years <span class="font-bold">with no formal supervisor training.</span>
+          </p>
+          <p class="text-3xl text-gray-600 italic">Building the foundation for your frontline leaders today.</p>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 3: What We'll Build -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-3">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <h2 class="text-teal text-6xl font-bold mb-12 mt-16">Program Curriculum</h2>
+      <div class="grid grid-cols-2 gap-x-16 gap-y-8">
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">01</span>
+          <span class="text-3xl">Leading a Team</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">04</span>
+          <span class="text-3xl">Coaching New Operators</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">02</span>
+          <span class="text-3xl">Giving Feedback</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">05</span>
+          <span class="text-3xl">Safety Conversations</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">03</span>
+          <span class="text-3xl">Shift Handovers</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <span class="text-primary text-5xl font-bold">06</span>
+          <span class="text-3xl">Measuring What You Lead</span>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 4: How It Runs -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-4">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <h2 class="text-teal text-6xl font-bold mb-12 mt-16 text-center">12-Week Training Timeline</h2>
+      <div class="flex-1 flex items-center justify-center">
+        <svg width="1000" height="300" viewBox="0 0 1000 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="120" width="1000" height="8" rx="4" fill="#004B87" fill-opacity="0.2" />
+          <circle cx="50" cy="124" r="12" fill="#004B87" />
+          <text x="50" y="170" text-anchor="middle" fill="#121212" font-family="Lato" font-weight="bold" font-size="24">Week 1</text>
+          <text x="50" y="100" text-anchor="middle" fill="#004B87" font-family="Lato" font-weight="bold" font-size="20">START</text>
+          
+          <rect x="150" y="40" width="250" height="50" rx="8" fill="#004B87" />
+          <text x="275" y="72" text-anchor="middle" fill="white" font-family="Lato" font-size="18">Cohort 1: 8 Supervisors</text>
+          
+          <rect x="400" y="124" width="250" height="50" rx="8" fill="#0067BA" />
+          <text x="525" y="156" text-anchor="middle" fill="white" font-family="Lato" font-size="18">Cohort 2: 8 Supervisors</text>
+
+          <rect x="650" y="210" width="250" height="50" rx="8" fill="#005F70" />
+          <text x="775" y="242" text-anchor="middle" fill="white" font-family="Lato" font-size="18">Cohort 3: 6 Supervisors</text>
+          
+          <circle cx="950" cy="124" r="12" fill="#5BB000" />
+          <text x="950" y="170" text-anchor="middle" fill="#121212" font-family="Lato" font-weight="bold" font-size="24">Week 12</text>
+          <text x="950" y="100" text-anchor="middle" fill="#5BB000" font-family="Lato" font-weight="bold" font-size="20">FINISH</text>
+        </svg>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 5: The Investment -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-5">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <h2 class="text-teal text-6xl font-bold mb-8 mt-16">Investment & Funding</h2>
+      <div class="flex items-center gap-16">
+        <div class="w-1/2 h-[400px]">
+          <canvas id="investmentChart"></canvas>
+        </div>
+        <div class="w-1/2 space-y-6">
+          <div class="card p-8">
+            <div class="text-2xl text-gray-500">Total Program Cost</div>
+            <div class="text-6xl font-bold">CAD 48,000</div>
+          </div>
+          <div class="card p-8 border-l-8 border-accent">
+            <div class="text-2xl text-gray-500">Grant Offset (Fictional)</div>
+            <div class="text-5xl font-bold text-accent">- CAD 18,000</div>
+          </div>
+          <div class="text-3xl font-bold p-4 bg-primary text-white rounded-lg">
+            Net Investment: CAD 30,000
+          </div>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 6: Closing -->
+    <section class="slide p-24 flex flex-col justify-center items-center text-center" id="slide-6">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+      </div>
+      <div class="max-w-4xl">
+        <h2 class="text-7xl font-bold mb-4">
+          Empower your team. <br/>Accelerate your organization.
+        </h2>
+        <div class="h-4 w-64 bg-primary mx-auto mb-16 rounded-full"></div>
+        <p class="text-4xl text-gray-700 leading-relaxed">
+          Georgian Corporate Training: Your partner in custom, results-driven training solutions.
+        </p>
+        <div class="mt-12 flex gap-8 justify-center">
+          <div class="px-8 py-4 bg-primary text-white text-2xl font-bold rounded-lg">Consult and Collaborate</div>
+          <div class="px-8 py-4 border-2 border-primary text-primary text-2xl font-bold rounded-lg">Contact Barrie Team</div>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') {
+        setTimeout(initCharts, 100);
+        return;
+      }
+      
+      Chart.defaults.font.size = 20;
+      Chart.defaults.font.family = 'Lato';
+
+      const ctx = document.getElementById('investmentChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Delivery', 'Design', 'Evaluation'],
+          datasets: [{
+            data: [31000, 9000, 8000],
+            backgroundColor: ['#004B87', '#0067BA', '#005F70'],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { padding: 20 }
+            }
+          }
+        }
+      });
+    }
+    initCharts();
+  </script>
+</body>
+</html>

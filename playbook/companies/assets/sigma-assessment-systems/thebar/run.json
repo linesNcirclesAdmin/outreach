@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "12",
+  "userPromptId": 11,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/34cc06b2-1d63-49ac-80e7-9d71515603d8_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a professional one-page program website for SIGMA Assessment Systems client 'Lakeview Regional Health' regarding their 'Leading Through Change' leadership development cohort. \n\n- BRANDING: Use Navy #12355A (headings), Olive #9DA013 (emphasis), Lime #BABF10 (highlights), Soft Blue #78ADDD (accents), and Light Background #F4F7F2. Fonts: 'Montserrat' (headings) and 'Open Sans' (body). \n- LOGO: Use http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png (40-56px tall).\n- SECTIONS:\n  1. Header: White, logo left, navigation (Program, Modules, Schedule, Coaching), Navy pill button 'Register your leaders'.\n  2. Hero: Wide band with a soft green-and-blue leaf-and-water texture (CSS/SVG gradients) under a translucent dark panel. White uppercase Montserrat 'LEADING THROUGH CHANGE' and subtext 'A leadership development cohort for Lakeview Regional Health · April - June 2027'. Navy pill button.\n  3. Intro: Olive bold paragraph 'Science-based assessment, four practical modules and one-to-one coaching, to help your leaders guide teams through change.'\n  4. Modules: 4 white cards with olive numbers for: Understanding change, Leading people through uncertainty, Coaching for performance, Sustaining change.\n  5. Participant Benefits: 3 items with thin icons for Leadership assessment, 3 coaching sessions, and Personal development plan.\n  6. Footer: Logo, 'Develop your leaders. Strengthen your organization.', and 'Sample prepared with fictional data'.\n- QUALITY: Desktop-first (1440px), responsive, production quality, no placeholder photos (use SVG/CSS textures).",
+            "project": "lakeview_leadership_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page INDIVIDUAL LEADERSHIP ASSESSMENT FEEDBACK REPORT for Jordan Ellis at Lakeview Regional Health (November 2026). US Letter portrait, 0.6in margins.\n\n- BRANDING: SIGMA brand colors (Navy #12355A, Olive #9DA013, Soft Blue #78ADDD). Fonts: Montserrat headings, Open Sans body. \n- LOGO: http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png in the header.\n- PAGE 1:\n  - Header: Logo left, 'LEADERSHIP ASSESSMENT · FEEDBACK REPORT' right in navy caps, olive rule below.\n  - Info: 'Jordan Ellis', 'Director of Patient Care', 'Lakeview Regional Health'. Small box for '360 feedback: 14 raters (1 manager · 5 peers · 8 direct reports)'.\n  - Metrics: 'Overall leadership index: 73rd percentile' with a horizontal 0-100 scale marker.\n  - Chart: Horizontal bar chart of competency percentiles (high to low): Building relationships 88, Communication 84, Strategic thinking 78, Decision making 71, Driving results 69, Coaching others 62, Change leadership 57. Use olive for >=70 and soft blue for <70. Include a dashed line at 50th percentile labeled 'norm group average'.\n- PAGE 2:\n  - Columns: 'Your strengths' (building trust, clear communication) and 'Development priorities' (leading change, coaching).\n  - Development Plan: 3-step timeline (Jan-Mar 2027 coaching; Apr-Jun cohort; Jul follow-up).\n  - Footer: 'SIGMA Assessment Systems · Develop your leaders. Strengthen your organization.' and 'Sample prepared with fictional data'.",
+            "project": "lakeview_leadership_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide SUCCESSION PLANNING DEBRIEF presentation for the Lakeview Regional Health executive team (December 2026). 16:9 aspect ratio.\n\n- BRANDING: White slides, navy top bar. SIGMA colors (Navy #12355A, Olive #9DA013, Lime #BABF10, Soft Blue #78ADDD). Logo top-left on every slide (http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png).\n- SLIDES:\n  1. Cover: Green-and-blue leaf/water CSS texture band, white uppercase 'SUCCESSION PLANNING DEBRIEF', 'Lakeview Regional Health · Executive team · December 2026'.\n  2. The Big Picture: 4 large olive numbers: 24 critical roles, 48 leaders assessed, 11 high potential, 29% ready now (with navy labels).\n  3. Successor Readiness: Horizontal stacked bar or donut chart showing readiness: Ready now 29% (Olive), 1-2 years 38% (Lime), 3+ years 21% (Soft blue), No successor 12% (Grey).\n  4. Highest-risk Roles: 3 cards (Chief Nursing Officer, Director of Pharmacy, Director of Diagnostic Imaging) with risk labels and action steps.\n  5. Recommendations: 4 numbered points including developing 9 successors, external search for 3 roles, enrolling 18 leaders in cohort, and re-assessment.\n  6. Closing: 'Develop your leaders. Strengthen your organization.' in navy with an olive rule and small sample data disclaimer footer.",
+            "project": "lakeview_leadership_project",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "lakeview_leadership_project",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "succession_planning_debrief.html"
+      ],
+      "creation": {
+        "id": 30,
+        "project": "lakeview_leadership_project",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 31,
+        "project": "lakeview_leadership_project",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "leadership_assessment_report.html"
+      ],
+      "creation": {
+        "id": 32,
+        "project": "lakeview_leadership_project",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 39
+}

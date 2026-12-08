@@ -1,0 +1,363 @@
+data: {"interaction_started":45}
+
+data: "[\n  {\""
+
+data: "message\": \"Setting up the SIGMA brand theme and fonts\", \"project_name\": \"succession_debrief"
+
+data: "\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final"
+
+data: "_message\": \"\"},\n  {\"message\": \"Creating the succession cover slide with custom CSS textures\", \"project_"
+
+data: "name\": \"succession_debrief\", \"version\": 1, \"file_name\": \"\", \"code\":"
+
+data: " \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Visualizing talent metrics and"
+
+data: " readiness data\", \"project_name\": \"succession_debrief\", \"version\": 1, \"file_name\":"
+
+data: " \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Mapping"
+
+data: " critical risks and strategic recommendations\", \"project_name\": \"succession_debrief\", \"version\": 1, \"file"
+
+data: "_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message"
+
+data: "\": \"Finalizing the succession planning deck\", \"project_name\": \"succession_debrief\", \"version\": 1"
+
+data: ", \"file_name\": \"succession_planning_debrief.html\", \"code\": \"<!DOCTYPE html>\\"
+
+data: "n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <"
+
+data: "meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <"
+
+data: "title>Succession Planning Debrief - Lakeview Regional Health</title>\\n  <meta name=\\\"description\\\" content=\\\"Executive"
+
+data: " debrief on succession readiness and talent risk assessment.\\\">\\n  <script src=\\\"https://cdn.tailwindcss.com\\"
+
+data: "\"></script>\\n  <script src=\\\"https://cdn.jsdelivr.net/npm/chart.js\\\"></script>\\n  <"
+
+data: "script src=\\\"https://orchestrator-server-cd8au.ondigitalocean.app/api/"
+
+data: "deck/v1/deck.js\\\"></script>\\n  <link href=\\\"https://fonts.googleapis."
+
+data: "com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@"
+
+data: "400;600&display=swap\\\" rel=\\\"stylesheet\\\">\\n  <style>\\n    :"
+
+data: "root {\\n      --navy: #12355A;\\n      --olive: #9DA013;\\n      "
+
+data: "--lime: #BABF10;\\n      --soft-blue: #78ADDD;\\n      "
+
+data: "--bg-light: #F4F7F2;\\n      --text-body: #4A5"
+
+data: "560;\\n      --hairline: #DDE3D6;\\n    }\\n    body {"
+
+data: " font-family: 'Open Sans', sans-serif; color: var(--text-body); background: var(--bg-light);"
+
+data: " }\\n    h1, h2, h3 { font-family: 'Montserrat', sans-serif; text"
+
+data: "-transform: uppercase; }\\n    .slide { background: white; width: 1280px; height: 7"
+
+data: "20px; overflow: hidden; position: relative; }\\n    .navy-top-bar { height: 12"
+
+data: "px; background: var(--navy); width: 100%; position: absolute; top: 0;"
+
+data: " left: 0; }\\n    .logo-header { position: absolute; top: 32px; left: "
+
+data: "48px; height: 48px; }\\n    .footer-note { position: absolute; bottom"
+
+data: ": 20px; right: 48px; color: #94a3b8; font-"
+
+data: "size: 20px; }\\n    .texture-band {\\n      background: linear-gradient(1"
+
+data: "35deg, rgba(18,53,90,0.85) 0%, rgba(15"
+
+data: "7,160,19,0.8) 100%), \\n                  radial-gradient(circle"
+
+data: " at 20% 30%, rgba(120,173,221,0.4"
+
+data: ") 0%, transparent 50%),\\n                  radial-gradient(circle at 80% 70%,"
+
+data: " rgba(186,191,16,0.3) 0%, transparent 50%);\\n      background"
+
+data: "-blend-mode: overlay, normal, normal;\\n    }\\n  </style>\\n</head>\\n<body>\\"
+
+data: "n  <main class=\\\"deck\\\">\\n    <!-- Slide 1: Cover -->\\n    <section class=\\\""
+
+data: "slide flex flex-col items-center justify-center\\\" id=\\\"slide-1\\\">\\n      <div class=\\\""
+
+data: "navy-top-bar\\\"></div>\\n      <img src=\\\"http://localhost:3011/local-files/files/"
+
+data: "1/213b0169-b6fc-4542-a420"
+
+data: "-3e129f6a05bd_logo.png\\\" class=\\\"logo-header\\\" alt"
+
+data: "=\\\"SIGMA Logo\\\">\\n      <div class=\\\"w-full h-[400px] texture-band flex flex-col"
+
+data: " items-center justify-center text-white px-24 text-center mt-8\\\">\\n        <h1"
+
+data: " class=\\\"text-7xl font-800 mb-6 tracking-tight\\\">SUCCESSION PLANNING DEBRIEF</h1>\\n        "
+
+data: "<div class=\\\"w-32 h-1 bg-white mb-6\\\"></div>\\n        <p class=\\\"text-4"
+
+data: "xl font-600\\\">Lakeview Regional Health &middot; Executive Team</p>\\n        <p class=\\\""
+
+data: "text-3xl mt-2 opacity-90\\\">December 2026</p>\\n      </div>\\n      <"
+
+data: "div class=\\\"footer-note\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n    <!--"
+
+data: " Slide 2: The Big Picture -->\\n    <section class=\\\"slide p-24 pt-40"
+
+data: "\\\" id=\\\"slide-2\\\">\\n      <div class=\\\"navy-top-bar\\\"></div>\\n      <"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/213b"
+
+data: "0169-b6fc-4542-a420-3e129"
+
+data: "f6a05bd_logo.png\\\" class=\\\"logo-header\\\" alt=\\\"SIGMA Logo\\\">\\n"
+
+data: "      <h2 class=\\\"text-5xl font-800 text-[#12355A] mb-16"
+
+data: " border-l-8 border-[#9DA013] pl-6\\\">THE BIG PICTURE</h2>\\n      <"
+
+data: "div class=\\\"grid grid-cols-2 gap-16\\\">\\n        <div class=\\\"flex items-start"
+
+data: " gap-6\\\">\\n          <span class=\\\"text-8xl font-800 text-[#9DA01"
+
+data: "3]\\\">24</span>\\n          <p class=\\\"text-3xl font-600 text-[#"
+
+data: "12355A] mt-4\\\">CRITICAL<br>ROLES</p>\\n        </div>\\n"
+
+data: "        <div class=\\\"flex items-start gap-6\\\">\\n          <span class=\\\"text-8xl font"
+
+data: "-800 text-[#9DA013]\\\">48</span>\\n          <p class=\\\"text"
+
+data: "-3xl font-600 text-[#12355A] mt-4\\\">LEADERS"
+
+data: "<br>ASSESSED</p>\\n        </div>\\n        <div class=\\\"flex items-start gap"
+
+data: "-6\\\">\\n          <span class=\\\"text-8xl font-800 text-[#9DA01"
+
+data: "3]\\\">11</span>\\n          <p class=\\\"text-3xl font-600 text-[#"
+
+data: "12355A] mt-4\\\">HIGH<br>POTENTIAL</p>\\n        </div>\\n"
+
+data: "        <div class=\\\"flex items-start gap-6\\\">\\n          <span class=\\\"text-8xl font"
+
+data: "-800 text-[#9DA013]\\\">29%</span>\\n          <p class=\\\""
+
+data: "text-3xl font-600 text-[#12355A] mt-4\\\">READY<"
+
+data: "br>NOW</p>\\n        </div>\\n      </div>\\n      <div class=\\\"footer-note\\\">"
+
+data: "Sample prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 3: Successor Readiness"
+
+data: " -->\\n    <section class=\\\"slide p-24 pt-40\\\" id=\\\"slide-3\\\">\\"
+
+data: "n      <div class=\\\"navy-top-bar\\\"></div>\\n      <img src=\\\"http://localhost:"
+
+data: "3011/local-files/files/1/213b0169-b6"
+
+data: "fc-4542-a420-3e129f6a05bd_"
+
+data: "logo.png\\\" class=\\\"logo-header\\\" alt=\\\"SIGMA Logo\\\">\\n      <h2 class=\\\"text"
+
+data: "-5xl font-800 text-[#12355A] mb-12 border-l-8 border-[#"
+
+data: "9DA013] pl-6\\\">SUCCESSOR READINESS</h2>\\n      <div class=\\\"w-"
+
+data: "full h-[320px] relative\\\">\\n        <canvas id=\\\"readinessChart\\\"></canvas>\\n      </div>\\n      "
+
+data: "<div class=\\\"mt-12 grid grid-cols-4 gap-8 text-center\\\">\\n        <div>"
+
+data: "<div class=\\\"h-4 w-full bg-[#9DA013] mb-3\\\"></div><p class=\\\""
+
+data: "text-xl font-600\\\">Ready Now (29%)</p></div>\\n        <div><div class=\\\""
+
+data: "h-4 w-full bg-[#BABF10] mb-3\\\"></div><p class=\\\"text-"
+
+data: "xl font-600\\\">1-2 Years (38%)</p></div>\\n        <div><"
+
+data: "div class=\\\"h-4 w-full bg-[#78ADDD] mb-3\\\"></div><p class"
+
+data: "=\\\"text-xl font-600\\\">3+ Years (21%)</p></div>\\n        "
+
+data: "<div><div class=\\\"h-4 w-full bg-[#DDE3D6] mb-3\\\"></div>"
+
+data: "<p class=\\\"text-xl font-600\\\">No Successor (12%)</p></div>"
+
+data: "\\n      </div>\\n      <div class=\\\"footer-note\\\">Sample prepared with fictional data</div>\\n    "
+
+data: "</section>\\n\\n    <!-- Slide 4: Highest-risk Roles -->\\n    <section class=\\\"slide p-"
+
+data: "24 pt-40\\\" id=\\\"slide-4\\\">\\n      <div class=\\\"navy-top-bar"
+
+data: "\\\"></div>\\n      <img src=\\\"http://localhost:3011/local-files/files/"
+
+data: "1/213b0169-b6fc-4542-a420-3"
+
+data: "e129f6a05bd_logo.png\\\" class=\\\"logo-header\\\" alt=\\\"SIG"
+
+data: "MA Logo\\\">\\n      <h2 class=\\\"text-5xl font-800 text-[#123"
+
+data: "55A] mb-12 border-l-8 border-[#9DA013] pl-6"
+
+data: "\\\">HIGHEST-RISK ROLES</h2>\\n      <div class=\\\"grid grid-cols-3 gap"
+
+data: "-8\\\">\\n        <div class=\\\"p-8 bg-white border-2 border-[#DDE3D6] rounded"
+
+data: "-xl flex flex-col\\\">\\n          <span class=\\\"text-sm font-bold text-red-600 bg-"
+
+data: "red-50 px-3 py-1 rounded w-fit mb-4\\\">CRITICAL RISK</span>\\n          <h"
+
+data: "3 class=\\\"text-3xl font-800 text-[#12355A] mb-4"
+
+data: " h-24\\\">Chief Nursing Officer</h3>\\n          <div class=\\\"w-full h-px bg-[#"
+
+data: "DDE3D6] mb-6\\\"></div>\\n          <p class=\\\"text-2xl text-[#4A556"
+
+data: "0]\\\"><strong>Action:</strong> Prioritize for interim coverage plan and external candidate screening.</p>\\n        </div>\\n        <div class"
+
+data: "=\\\"p-8 bg-white border-2 border-[#DDE3D6] rounded-xl flex flex-"
+
+data: "col\\\">\\n          <span class=\\\"text-sm font-bold text-[#9DA013] bg-lime"
+
+data: "-50 px-3 py-1 rounded w-fit mb-4\\\">GAP IDENTIFIED</span>\\n          <"
+
+data: "h3 class=\\\"text-3xl font-800 text-[#12355A] mb-"
+
+data: "4 h-24\\\">Director of Pharmacy</h3>\\n          <div class=\\\"w-full h-px bg"
+
+data: "-[#DDE3D6] mb-6\\\"></div>\\n          <p class=\\\"text-2xl text"
+
+data: "-[#4A5560]\\\"><strong>Action:</strong> Targeted leadership coaching for internal high-potential successors.</p>\\n        "
+
+data: "</div>\\n        <div class=\\\"p-8 bg-white border-2 border-[#DDE3D6"
+
+data: "] rounded-xl flex flex-col\\\">\\n          <span class=\\\"text-sm font-bold text-[#9"
+
+data: "DA013] bg-lime-50 px-3 py-1 rounded w-fit mb-4"
+
+data: "\\\">GAP IDENTIFIED</span>\\n          <h3 class=\\\"text-3xl font-800 text-[#"
+
+data: "12355A] mb-4 h-24\\\">Director of Diagnostic Imaging</h3>\\n          <"
+
+data: "div class=\\\"w-full h-px bg-[#DDE3D6] mb-6\\\"></div>\\n"
+
+data: "          <p class=\\\"text-2xl text-[#4A5560]\\\"><strong>Action:</strong> Structured"
+
+data: " mentorship program and functional cross-training.</p>\\n        </div>\\n      </div>\\n      <div class=\\\"footer-note\\\">Sample"
+
+data: " prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 5: Recommendations -->\\n"
+
+data: "    <section class=\\\"slide p-24 pt-40\\\" id=\\\"slide-5\\\">\\n      <"
+
+data: "div class=\\\"navy-top-bar\\\"></div>\\n      <img src=\\\"http://localhost:301"
+
+data: "1/local-files/files/1/213b0169-b6fc-4"
+
+data: "542-a420-3e129f6a05bd_logo.png"
+
+data: "\\\" class=\\\"logo-header\\\" alt=\\\"SIGMA Logo\\\">\\n      <h2 class=\\\"text-5xl"
+
+data: " font-800 text-[#12355A] mb-12 border-l-8 border"
+
+data: "-[#9DA013] pl-6\\\">RECOMMENDATIONS</h2>\\n      <ul class=\\\"space-y-"
+
+data: "8\\\">\\n        <li class=\\\"flex items-start gap-8\\\">\\n          <span class=\\\"flex-"
+
+data: "shrink-0 w-16 h-16 bg-[#9DA013] text-white flex items-center"
+
+data: " justify-center text-4xl font-800 rounded-full\\\">1</span>\\n          <p class=\\\"text-3xl"
+
+data: " mt-2\\\">Intensive development for <strong>9 near-ready successors</strong> to bridge the 1-2 year gap.</"
+
+data: "p>\\n        </li>\\n        <li class=\\\"flex items-start gap-8\\\">\\n          <span"
+
+data: " class=\\\"flex-shrink-0 w-16 h-16 bg-[#12355A]"
+
+data: " text-white flex items-center justify-center text-4xl font-800 rounded-full\\\">2"
+
+data: "</span>\\n          <p class=\\\"text-3xl mt-2\\\">Initiate <strong>external search plans</strong> for the 3"
+
+data: " roles with no internal successors identified.</p>\\n        </li>\\n        <li class=\\\"flex items-start gap-8\\\">\\n"
+
+data: "          <span class=\\\"flex-shrink-0 w-16 h-16 bg-[#BABF10"
+
+data: "] text-white flex items-center justify-center text-4xl font-800 rounded-full\\\">"
+
+data: "3</span>\\n          <p class=\\\"text-3xl mt-2\\\">Enrol 18 high-priority"
+
+data: " leaders in the <strong>\\\"Leading Through Change\\\"</strong> development cohort.</p>\\n        </li>\\n        <li"
+
+data: " class=\\\"flex items-start gap-8\\\">\\n          <span class=\\\"flex-shrink-0 w-1"
+
+: ping
+
+data: "6 h-16 bg-[#78ADDD] text-white flex items-center justify-center text-"
+
+data: "4xl font-800 rounded-full\\\">4</span>\\n          <p class=\\\"text-3xl"
+
+data: " mt-2\\\">Schedule <strong>comprehensive re-assessment</strong> of talent pool in 12 months to track progress.</p>\\n        "
+
+data: "</li>\\n      </ul>\\n      <div class=\\\"footer-note\\\">Sample prepared with fictional data</div>\\n"
+
+data: "    </section>\\n\\n    <!-- Slide 6: Closing -->\\n    <section class=\\\"slide flex"
+
+data: " flex-col items-center justify-center text-center p-24\\\" id=\\\"slide-6\\\">\\n      <div class"
+
+data: "=\\\"navy-top-bar\\\"></div>\\n      <img src=\\\"http://localhost:3011/"
+
+data: "local-files/files/1/213b0169-b6fc-454"
+
+data: "2-a420-3e129f6a05bd_logo.png\\\" class"
+
+data: "=\\\"w-[400px] mb-20\\\" alt=\\\"SIGMA Logo\\\">\\n      <div class"
+
+data: "=\\\"w-48 h-1 bg-[#9DA013] mb-12\\\"></div>\\n      <h2"
+
+data: " class=\\\"text-6xl font-800 text-[#12355A] mb-6 leading-tight\\\">\\n        "
+
+data: "DEVELOP YOUR LEADERS.<br>\\n        STRENGTHEN YOUR ORGANIZATION.\\n      </h2>\\n      <p class=\\\""
+
+data: "text-3xl text-[#4A5560] font-600 italic\\\">Building a resilient future for"
+
+data: " Lakeview Regional Health</p>\\n      <div class=\\\"footer-note\\\">Sample prepared with fictional data</div>\\n    </section>\\"
+
+data: "n  </main>\\n\\n  <script>\\n    function initCharts() {\\n      if (typeof"
+
+data: " Chart === 'undefined') { setTimeout(initCharts, 100); return; }\\n      Chart.defaults"
+
+data: ".font.size = 24;\\n      Chart.defaults.font.family = \\\"'Open Sans', sans-"
+
+data: "serif\\\";\\n      \\n      const ctx = document.getElementById('readinessChart');\\n      if ("
+
+data: "ctx) {\\n        new Chart(ctx, {\\n          type: 'bar',\\n          data: {\\n            labels"
+
+data: ": ['Successor Pool Readiness'],\\n            datasets: [\\n              { label: 'Ready Now', data: [29],"
+
+data: " backgroundColor: '#9DA013' },\\n              { label: '1-2 Years', data:"
+
+data: " [38], backgroundColor: '#BABF10' },\\n              { label: '3+ Years',"
+
+data: " data: [21], backgroundColor: '#78ADDD' },\\n              { label: 'No Success"
+
+data: "or', data: [12], backgroundColor: '#DDE3D6' }\\n            ]\\n          },\\"
+
+data: "n          options: {\\n            indexAxis: 'y',\\n            responsive: true,\\n            maintainAspectRatio:"
+
+data: " false,\\n            plugins: {\\n              legend: { display: false },\\n              tooltip: { enabled: true }\\n            "
+
+data: "},\\n            scales: {\\n              x: { stacked: true, max: 100, ticks: { callback"
+
+data: ": v => v + '%' } },\\n              y: { stacked: true, display: false }\\n            }\\"
+
+data: "n          }\\n        });\\n      }\\n    }\\n    initCharts();\\n  </script>\\"
+
+data: "n</body>\\n</html>\", \"edits\": [], \"final_message\": \"\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"12","prompt":"Create a 6-slide SUCCESSION PLANNING DEBRIEF presentation for the Lakeview Regional Health executive team (December 2026). 16:9 aspect ratio.\n\n- BRANDING: White slides, navy top bar. SIGMA colors (Navy #12355A, Olive #9DA013, Lime #BABF10, Soft Blue #78ADDD). Logo top-left on every slide (http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png).\n- SLIDES:\n  1. Cover: Green-and-blue leaf/water CSS texture band, white uppercase 'SUCCESSION PLANNING DEBRIEF', 'Lakeview Regional Health · Executive team · December 2026'.\n  2. The Big Picture: 4 large olive numbers: 24 critical roles, 48 leaders assessed, 11 high potential, 29% ready now (with navy labels).\n  3. Successor Readiness: Horizontal stacked bar or donut chart showing readiness: Ready now 29% (Olive), 1-2 years 38% (Lime), 3+ years 21% (Soft blue), No successor 12% (Grey).\n  4. Highest-risk Roles: 3 cards (Chief Nursing Officer, Director of Pharmacy, Director of Diagnostic Imaging) with risk labels and action steps.\n  5. Recommendations: 4 numbered points including developing 9 successors, external search for 3 roles, enrolling 18 leaders in cohort, and re-assessment.\n  6. Closing: 'Develop your leaders. Strengthen your organization.' in navy with an olive rule and small sample data disclaimer footer.","model":"Cocktail","userPromptId":11,"datetime":"2026-12-01T13:57:18.130Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/34cc06b2-1d63-49ac-80e7-9d71515603d8_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a professional one-page program website for SIGMA Assessment Systems client 'Lakeview Regional Health' regarding their 'Leading Through Change' leadership development cohort. \n\n- BRANDING: Use Navy #12355A (headings), Olive #9DA013 (emphasis), Lime #BABF10 (highlights), Soft Blue #78ADDD (accents), and Light Background #F4F7F2. Fonts: 'Montserrat' (headings) and 'Open Sans' (body). \n- LOGO: Use http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png (40-56px tall).\n- SECTIONS:\n  1. Header: White, logo left, navigation (Program, Modules, Schedule, Coaching), Navy pill button 'Register your leaders'.\n  2. Hero: Wide band with a soft green-and-blue leaf-and-water texture (CSS/SVG gradients) under a translucent dark panel. White uppercase Montserrat 'LEADING THROUGH CHANGE' and subtext 'A leadership development cohort for Lakeview Regional Health · April - June 2027'. Navy pill button.\n  3. Intro: Olive bold paragraph 'Science-based assessment, four practical modules and one-to-one coaching, to help your leaders guide teams through change.'\n  4. Modules: 4 white cards with olive numbers for: Understanding change, Leading people through uncertainty, Coaching for performance, Sustaining change.\n  5. Participant Benefits: 3 items with thin icons for Leadership assessment, 3 coaching sessions, and Personal development plan.\n  6. Footer: Logo, 'Develop your leaders. Strengthen your organization.', and 'Sample prepared with fictional data'.\n- QUALITY: Desktop-first (1440px), responsive, production quality, no placeholder photos (use SVG/CSS textures).","project":"lakeview_leadership_project","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page INDIVIDUAL LEADERSHIP ASSESSMENT FEEDBACK REPORT for Jordan Ellis at Lakeview Regional Health (November 2026). US Letter portrait, 0.6in margins.\n\n- BRANDING: SIGMA brand colors (Navy #12355A, Olive #9DA013, Soft Blue #78ADDD). Fonts: Montserrat headings, Open Sans body. \n- LOGO: http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png in the header.\n- PAGE 1:\n  - Header: Logo left, 'LEADERSHIP ASSESSMENT · FEEDBACK REPORT' right in navy caps, olive rule below.\n  - Info: 'Jordan Ellis', 'Director of Patient Care', 'Lakeview Regional Health'. Small box for '360 feedback: 14 raters (1 manager · 5 peers · 8 direct reports)'.\n  - Metrics: 'Overall leadership index: 73rd percentile' with a horizontal 0-100 scale marker.\n  - Chart: Horizontal bar chart of competency percentiles (high to low): Building relationships 88, Communication 84, Strategic thinking 78, Decision making 71, Driving results 69, Coaching others 62, Change leadership 57. Use olive for >=70 and soft blue for <70. Include a dashed line at 50th percentile labeled 'norm group average'.\n- PAGE 2:\n  - Columns: 'Your strengths' (building trust, clear communication) and 'Development priorities' (leading change, coaching).\n  - Development Plan: 3-step timeline (Jan-Mar 2027 coaching; Apr-Jun cohort; Jul follow-up).\n  - Footer: 'SIGMA Assessment Systems · Develop your leaders. Strengthen your organization.' and 'Sample prepared with fictional data'.","project":"lakeview_leadership_project","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide SUCCESSION PLANNING DEBRIEF presentation for the Lakeview Regional Health executive team (December 2026). 16:9 aspect ratio.\n\n- BRANDING: White slides, navy top bar. SIGMA colors (Navy #12355A, Olive #9DA013, Lime #BABF10, Soft Blue #78ADDD). Logo top-left on every slide (http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png).\n- SLIDES:\n  1. Cover: Green-and-blue leaf/water CSS texture band, white uppercase 'SUCCESSION PLANNING DEBRIEF', 'Lakeview Regional Health · Executive team · December 2026'.\n  2. The Big Picture: 4 large olive numbers: 24 critical roles, 48 leaders assessed, 11 high potential, 29% ready now (with navy labels).\n  3. Successor Readiness: Horizontal stacked bar or donut chart showing readiness: Ready now 29% (Olive), 1-2 years 38% (Lime), 3+ years 21% (Soft blue), No successor 12% (Grey).\n  4. Highest-risk Roles: 3 cards (Chief Nursing Officer, Director of Pharmacy, Director of Diagnostic Imaging) with risk labels and action steps.\n  5. Recommendations: 4 numbered points including developing 9 successors, external search for 3 roles, enrolling 18 leaders in cohort, and re-assessment.\n  6. Closing: 'Develop your leaders. Strengthen your organization.' in navy with an olive rule and small sample data disclaimer footer.","project":"lakeview_leadership_project","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":11,"interactionId":45,"_toolMetadata":{"durationMs":17453,"modelVersion":"gemini-3-flash-preview","responseId":"PtIOa5nGGZqo5NoP6tq1gAk","promptTokenCount":9886,"candidatesTokenCount":4396,"totalTokenCount":14282,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":30,"type":"presentations","project":"lakeview_leadership_project","version":1,"entry":"succession_planning_debrief.html","files":["succession_planning_debrief.html"],"chatId":12,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T13:57:35.723Z","updatedAt":"2026-12-01T13:57:35.723Z"}}
+
+event: end
+data: {}
+

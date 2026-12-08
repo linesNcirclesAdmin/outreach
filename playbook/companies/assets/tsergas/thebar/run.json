@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "28",
+  "userPromptId": 27,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/7688c2bb-1901-4263-8e29-e7e69e5dbf27_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page FRACTIONAL HR SUPPORT website for Maple Harbour Veterinary Group using TSERGAS Human Capital branding. \n\n=== BRAND ===\n- Colors: Crimson #C8102E, Black #000000, Grey #68717D, Light Grey #F4F6F8, White #FFFFFF.\n- Font: Montserrat (Google Fonts).\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height, width auto, only on white background).\n- Style: Uppercase crimson headings with letter spacing, 6px rounded corners, black blocks for accents.\n- Voice: \"People are complicated. Your HR support doesn't have to be.\"\n\n=== CONTENT ===\n- Header: White bg, logo, nav (Support, Plan, Rates), 'Book a consultation' button (Crimson).\n- Hero: Light grey bg, voice line as main headline.\n- Stats Section: Three cards showing: 2.8 Audit Score, 21% Voluntary Turnover, 12% Target Turnover.\n- Sections: 'What is Included' (12 hours/mo fractional support), '6-Month Plan' (Month 1: Policies, Month 2: Files, Month 3: Performance, Month 6: Review), 'Rate Panel' (CAD 2,400/month).\n- Footer: Small grey line \"Sample prepared with fictional data\".\n\n=== TECH ===\n- Desktop-first 1440px, Tailwind CSS, responsive.",
+            "project": "maple_harbour_hr_launch",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page HR AUDIT SUMMARY document for Maple Harbour Veterinary Group. US Letter portrait, 0.6in margins.\n\n=== BRAND ===\n- TSERGAS Brand: Crimson #C8102E headings, Montserrat font, 6px corners.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height).\n\n=== PAGE 1 ===\n- Header: Logo left, 'HR AUDIT · SUMMARY' (Crimson, uppercase) right.\n- Content: Overall score box (2.8/5). \n- Chart: Horizontal bar chart of five scores: Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance management 2.5, Health and safety 4.1. Labels must be at least 170px wide. Axis 0 to 5.\n\n=== PAGE 2 ===\n- Content: Three Gaps: 7/18 policies out of date, 12 files missing agreements, no performance process. \n- Action Table: Month 1-6 plan.\n- Footer: \"Sample prepared with fictional data\".",
+            "project": "maple_harbour_hr_launch",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide PEOPLE PLAN presentation for Maple Harbour Veterinary Group (16:9 format).\n\n=== BRAND ===\n- TSERGAS Style: Montserrat, Crimson #C8102E, Black #000000.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' on every slide. On black slides, put logo on a white rounded badge.\n\n=== SLIDES ===\n1. Cover (Black): 'People Plan 2027' and 'Maple Harbour Veterinary Group'.\n2. Turnover: Giant '21%' turnover stat.\n3. Audit Chart: Bar chart of audit scores (Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance 2.5, H&S 4.1). Axis 0-5. Labels must be clear and not clipped.\n4. Gaps: List of the 3 key gaps identified.\n5. Roadmap: 6-month implementation plan table.\n6. Closing: Logo and the line \"People are complicated. Your HR support doesn't have to be.\"\n\n=== TECH ===\n- Fit fully inside 16:9, generous margins, logo proportions must be natural (align-self: flex-start).",
+            "project": "maple_harbour_hr_launch",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "maple_harbour_hr_launch",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "people_plan_deck.html"
+      ],
+      "creation": {
+        "id": 78,
+        "project": "maple_harbour_hr_launch",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "hr_audit_summary.html"
+      ],
+      "creation": {
+        "id": 79,
+        "project": "maple_harbour_hr_launch",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 80,
+        "project": "maple_harbour_hr_launch",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 30
+}

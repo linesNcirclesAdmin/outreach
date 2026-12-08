@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northshore Auto Group - Monthly Growth Review</title>
+  <meta name="description" content="November 2026 Performance Review for Northshore Auto Group by Digital Clicks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400&family=Inter+Tight:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    :root {
+      --bg-color: #EDEDED;
+      --card-bg: #FFFFFF;
+      --navy: #030126;
+      --grey: #575757;
+      --blue: #0741E0;
+      --border: #C1C1C1;
+    }
+    body { font-family: 'Inter Tight', sans-serif; background-color: var(--bg-color); }
+    h1, h2, h3 { font-family: 'Fraunces', serif; letter-spacing: -0.02em; color: var(--navy); }
+    .mono { font-family: 'Geist Mono', monospace; text-transform: uppercase; letter-spacing: 0.12em; }
+    .grain { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; opacity: 0.04; }
+    .slide { background-color: var(--bg-color); padding: 48px; position: relative; overflow: hidden; }
+    .card { background: var(--card-bg); border-radius: 12px; box-shadow: 0 4px 18px rgba(3,1,38,0.08); }
+    .blue-pill { background: #0741E0; color: white; border-radius: 9999px; font-weight: 500; font-size: 20px; padding: 4px 16px; }
+    .laurel-wrap { display: flex; align-items: center; gap: 8px; color: var(--blue); }
+    .gradient-btn { background: linear-gradient(180deg,#2E5BFF 0%,#0741E0 100%); box-shadow: 0 8px 20px rgba(7,65,224,0.35); color: white; border-radius: 6px; }
+    .footer-mark { position: absolute; bottom: 32px; right: 48px; color: var(--grey); font-size: 20px; opacity: 0.6; }
+    .logo-footer { position: absolute; bottom: 32px; left: 48px; height: 32px; }
+  </style>
+</head>
+<body>
+  <svg class="grain"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
+  
+  <main class="deck">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide flex flex-col justify-center items-start" id="slide-1">
+      <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="h-12 mb-16" alt="Digital Clicks">
+      <div class="laurel-wrap mb-4">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg>
+        <span class="mono text-2xl">Monthly Growth Review</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/></svg>
+      </div>
+      <h1 class="text-8xl leading-[1.1] mb-8 font-light">November 2026.<br>Northshore Auto Group.</h1>
+      <p class="text-3xl text-slate-500 mb-12">Prepared by Digital Clicks &middot; Dec 1, 2026</p>
+      <div class="gradient-btn px-8 py-4 text-2xl font-medium inline-flex items-center gap-4">
+        Engineered, not guessed
+        <span class="bg-blue-900/40 p-2 rounded">→</span>
+      </div>
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 2: KPI -->
+    <section class="slide flex flex-col" id="slide-2">
+      <h2 class="text-6xl mb-16">The month in four numbers</h2>
+      <div class="grid grid-cols-2 gap-8 grow">
+        <div class="card p-10 flex flex-col justify-between">
+          <div>
+            <span class="mono text-xl text-slate-400">Total Ad Spend</span>
+            <div class="flex items-center gap-4 mt-2">
+              <span class="text-7xl font-light text-[var(--navy)]">$76,900</span>
+              <span class="bg-slate-200 text-slate-600 px-4 py-1 rounded-full text-xl">+3%</span>
+            </div>
+          </div>
+          <p class="text-2xl text-[var(--grey)]">Budget utilization stable month-over-month.</p>
+        </div>
+        <div class="card p-10 flex flex-col justify-between">
+          <div>
+            <span class="mono text-xl text-slate-400">Qualified Leads</span>
+            <div class="flex items-center gap-4 mt-2">
+              <span class="text-7xl font-light text-[var(--navy)]">1,284</span>
+              <span class="blue-pill">+17%</span>
+            </div>
+          </div>
+          <p class="text-2xl text-[var(--grey)]">Significant scaling success in Search – New Inventory.</p>
+        </div>
+        <div class="card p-10 flex flex-col justify-between">
+          <div>
+            <span class="mono text-xl text-slate-400">Cost Per Lead</span>
+            <div class="flex items-center gap-4 mt-2">
+              <span class="text-7xl font-light text-[var(--navy)]">$59.89</span>
+              <span class="blue-pill">-12%</span>
+            </div>
+          </div>
+          <p class="text-2xl text-[var(--grey)]">Efficiency gains driven by keyword refinement.</p>
+        </div>
+        <div class="card p-10 flex flex-col justify-between">
+          <div>
+            <span class="mono text-xl text-slate-400">Vehicles Sold</span>
+            <div class="flex items-center gap-4 mt-2">
+              <span class="text-7xl font-light text-[var(--navy)]">96</span>
+              <span class="blue-pill">+21%</span>
+            </div>
+          </div>
+          <p class="text-2xl text-[var(--grey)]">Attributed sales hitting record high conversion rate.</p>
+        </div>
+      </div>
+      <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="logo-footer" alt="">
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 3: CHART -->
+    <section class="slide flex flex-col" id="slide-3">
+      <h2 class="text-6xl mb-12">Where the leads came from</h2>
+      <div class="grid grid-cols-3 gap-12 grow">
+        <div class="col-span-2 relative h-full">
+          <canvas id="leadsChart"></canvas>
+        </div>
+        <div class="flex flex-col gap-8 justify-center">
+          <div class="laurel-wrap">
+             <span class="mono text-xl">Takeaways</span>
+          </div>
+          <div class="space-y-6">
+            <div class="flex gap-4">
+              <span class="text-blue-600 text-3xl font-bold">01</span>
+              <p class="text-2xl">Search Inventory leads grew 45% since W45.</p>
+            </div>
+            <div class="flex gap-4">
+              <span class="text-blue-600 text-3xl font-bold">02</span>
+              <p class="text-2xl">Meta lead-forms remain a steady bottom-funnel driver.</p>
+            </div>
+            <div class="flex gap-4">
+              <span class="text-blue-600 text-3xl font-bold">03</span>
+              <p class="text-2xl">PMax volume intentionally lowered to prioritize CPL.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="logo-footer" alt="">
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 4: TIMELINE -->
+    <section class="slide flex flex-col" id="slide-4">
+      <h2 class="text-6xl mb-12">What we changed — and why</h2>
+      <div class="grid grid-cols-2 gap-8 grow">
+        <div class="card p-8">
+          <span class="mono text-blue-600 text-xl block mb-2">Nov 24</span>
+          <h3 class="text-3xl mb-4">Search Inventory Shift</h3>
+          <p class="text-2xl text-[var(--grey)]">Moved $600/day from Used PMax to New Inventory Search. PMax CPL was 70% above target.</p>
+        </div>
+        <div class="card p-8">
+          <span class="mono text-blue-600 text-xl block mb-2">Nov 26</span>
+          <h3 class="text-3xl mb-4">Intent Filtering</h3>
+          <p class="text-2xl text-[var(--grey)]">Paused 3 low-intent broad keywords in Search. Resulted in immediate 4% CPL drop.</p>
+        </div>
+        <div class="card p-8">
+          <span class="mono text-blue-600 text-xl block mb-2">Nov 27</span>
+          <h3 class="text-3xl mb-4">Black Friday Launch</h3>
+          <p class="text-2xl text-[var(--grey)]">Launched aggressive lease ad copy across all channels. High engagement recorded.</p>
+        </div>
+        <div class="card p-8">
+          <span class="mono text-blue-600 text-xl block mb-2">Nov 28</span>
+          <h3 class="text-3xl mb-4">PMax Negative Scrub</h3>
+          <p class="text-2xl text-[var(--grey)]">Added brand terms as negatives to PMax to ensure clean incremental lead credit.</p>
+        </div>
+      </div>
+      <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="logo-footer" alt="">
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 5: REALITY CHECK -->
+    <section class="slide flex flex-col" id="slide-5">
+      <div class="laurel-wrap mb-4">
+        <span class="mono text-2xl">Step 01 · The Reality Check</span>
+      </div>
+      <h2 class="text-6xl mb-16">Addressing the Used PMax Variance</h2>
+      <div class="grid grid-cols-2 gap-16 grow items-center">
+        <div class="border-r border-[var(--border)] pr-16">
+          <h3 class="text-4xl text-orange-700 mb-6">The Problem</h3>
+          <p class="text-3xl leading-relaxed mb-8">
+            Performance Max on used inventory is underperforming benchmarks. 
+            <span class="font-bold">CPL is $82.88</span> against our target of <span class="font-bold">$55.00</span>.
+          </p>
+          <div class="bg-orange-50 border border-orange-200 p-6 rounded-lg text-2xl text-orange-800">
+            Volume is high, but quality filters are too broad for current used stock levels.
+          </div>
+        </div>
+        <div>
+          <h3 class="text-4xl text-[var(--blue)] mb-6">The Action</h3>
+          <ul class="space-y-6 text-3xl">
+            <li class="flex gap-4"><span>→</span> Relayering Search themes.</li>
+            <li class="flex gap-4"><span>→</span> Tightening audience signals.</li>
+            <li class="flex gap-4"><span>→</span> Shifting budget to Search Brand.</li>
+          </ul>
+          <p class="mt-12 text-2xl italic text-[var(--grey)]">Expect correction within 14 days.</p>
+        </div>
+      </div>
+      <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="logo-footer" alt="">
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 6: PLAN -->
+    <section class="slide flex flex-col" id="slide-6">
+      <h2 class="text-7xl mb-16">December plan</h2>
+      <div class="space-y-8 grow">
+        <div class="card p-10 flex items-center gap-12 border-l-8 border-[var(--blue)]">
+          <span class="text-7xl font-bold text-slate-200">01</span>
+          <div>
+            <h3 class="text-4xl mb-2">Holiday Lease Promotion</h3>
+            <p class="text-2xl text-[var(--grey)]">Full funnel push for year-end inventory clearance. <span class="mono text-lg ml-4">Impact: High</span></p>
+          </div>
+        </div>
+        <div class="card p-10 flex items-center gap-12 border-l-8 border-[var(--blue)]">
+          <span class="text-7xl font-bold text-slate-200">02</span>
+          <div>
+            <h3 class="text-4xl mb-2">Lead-to-Sale Attribution Sync</h3>
+            <p class="text-2xl text-[var(--grey)]">Connecting CRM data to Meta for better retargeting logic. <span class="mono text-lg ml-4">Owner: Analytics</span></p>
+          </div>
+        </div>
+        <div class="card p-10 flex items-center gap-12 border-l-8 border-[var(--blue)]">
+          <span class="text-7xl font-bold text-slate-200">03</span>
+          <div>
+            <h3 class="text-4xl mb-2">PMax Restructuring</h3>
+            <p class="text-2xl text-[var(--grey)]">Splitting asset groups by specific vehicle category. <span class="mono text-lg ml-4">Goal: $55 CPL</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 flex justify-between items-end">
+        <h1 class="text-6xl">Math, not magic.</h1>
+        <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" class="h-10" alt="">
+      </div>
+      <div class="footer-mark">Sample prepared with fictional data</div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') { setTimeout(initCharts, 100); return; }
+      Chart.defaults.font.size = 20;
+      Chart.defaults.font.family = 'Inter Tight';
+      
+      new Chart(document.getElementById('leadsChart'), {
+        type: 'bar',
+        data: {
+          labels: ['W45', 'W46', 'W47', 'W48'],
+          datasets: [
+            {
+              label: 'Google Search',
+              data: [180, 201, 238, 262],
+              backgroundColor: '#0741E0'
+            },
+            {
+              label: 'Performance Max',
+              data: [62, 58, 55, 48],
+              backgroundColor: '#4B73FF'
+            },
+            {
+              label: 'Meta',
+              data: [41, 44, 49, 46],
+              backgroundColor: '#030126'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { stacked: true, grid: { display: false } },
+            y: { stacked: true, grid: { color: '#E5E5E5' } }
+          },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 20, padding: 30 }
+            }
+          }
+        }
+      });
+    }
+    window.onload = initCharts;
+  </script>
+</body>
+</html>

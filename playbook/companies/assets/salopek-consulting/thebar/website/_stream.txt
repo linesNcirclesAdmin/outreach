@@ -1,0 +1,423 @@
+data: {"interaction_started":89}
+
+data: "[\n  {"
+
+data: "\n    \"message\": \"Initializing Salopek & Associates brand guidelines...\",\n    \"project_name\": \"sal"
+
+data: "opek_prairie_peak\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code"
+
+data: "\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Designing the navy hero section and navigation...\",\n    \"project_name\": \"salopek_"
+
+data: "prairie_peak\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \""
+
+data: "code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {"
+
+data: "\n    \"message\": \"Visualizing the HR metrics and turnover stats...\",\n    \"project_name\": \"salopek_pra"
+
+data: "irie_peak\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code"
+
+data: "\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Building the 4-month strategic roadmap...\",\n    \"project_name\": \"salope"
+
+data: "k_prairie_peak\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Finalizing the Retained HR Support service page...\",\n    \"project_name\": \"salope"
+
+data: "k_prairie_peak\",\n    \"version\": 1,\n    \"file_name\": \"index"
+
+data: ".html\",\n    \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n"
+
+data: "    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width"
+
+data: ", initial-scale=1.0\\\">\\n    <title>Retained HR Support | Prairie Peak Logistics | Salopek & Associates</"
+
+data: "title>\\n    <meta name=\\\"description\\\" content=\\\"Professional retained HR support for Prairie Peak Logistics. Attract top talent, improve"
+
+data: " retention, and drive results.\\\">\\n    <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <"
+
+data: "link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\">\\n    <link rel=\\\"preconnect\\\" href"
+
+data: "=\\\"https://fonts.gstatic.com\\\" crossorigin>\\n    <link href=\\\"https://fonts.googleapis.com/css2"
+
+data: "?family=Lato:wght@700;900&family=Montserrat:wght@400&display=swap"
+
+data: "\\\" rel=\\\"stylesheet\\\">\\n    <script>\\n        tailwind.config = {\\n            theme: {\\n                extend"
+
+data: ": {\\n                    colors: {\\n                        navy: '#003A57',\\n                        brightBlue: '#0AA3"
+
+data: "F3',\\n                        midBlue: '#0C9AC6',\\n                        textGrey: '#4A4"
+
+data: "A4A',\\n                        lightGrey: '#F4F6F8',\\n                    },\\n                    fontFamily: {\\n                        heading"
+
+data: ": ['Lato', 'sans-serif'],\\n                        body: ['Montserrat', 'sans-serif'],\\n                    },\\n"
+
+data: "                    borderRadius: {\\n                        'custom': '6px',\\n                    }\\n                }\\n            }\\n        }\\n    </"
+
+data: "script>\\n    <style>\\n        body { font-family: 'Montserrat', sans-serif; color: #4A4A"
+
+data: "4A; }\\n        h1, h2, h3, h4 { font-family: 'Lato"
+
+data: "', sans-serif; font-weight: 700; }\\n        .nav-link:hover { color: #"
+
+data: "0AA3F3; transition: color 0.3s; }\\n        .timeline-step::before {\\"
+
+data: "n            content: '';\\n            position: absolute;\\n            left: 50%;\\n            top: -24px"
+
+data: ";\\n            width: 2px;\\n            height: 24px;\\n            background-color: #0AA"
+
+data: "3F3;\\n        }\\n        @media (min-width: 768px) {\\n            .timeline-step"
+
+data: "::before {\\n                left: -24px;\\n                top: 50%;\\n                width"
+
+data: ": 24px;\\n                height: 2px;\\n            }\\n        }\\n    </style"
+
+data: ">\\n</head>\\n<body class=\\\"bg-white\\\">\\n\\n    <!-- Header -->\\n    <header class=\\\""
+
+data: "bg-white border-b border-gray-100 sticky top-0 z-50\\\">\\n        <div"
+
+data: " class=\\\"max-w-7xl mx-auto px-6 py-4 flex items-center justify-between\\\">\\"
+
+data: "n            <div class=\\\"flex items-center\\\">\\n                <img src=\\\"http://localhost:3011/local-files"
+
+data: "/files/1/82f6567d-f6fa-4368-9"
+
+data: "25f-019a8d37eb4d_logo.png\\\" alt=\\\"Salope"
+
+data: "k & Associates\\\" style=\\\"height: 40px; width: auto;\\\">\\n            </div>\\n            <nav class=\\\"hidden"
+
+data: " md:flex space-x-8 items-center\\\">\\n                <a href=\\\"#services\\\" class=\\\"nav-link font"
+
+data: "-medium\\\">Services</a>\\n                <a href=\\\"#process\\\" class=\\\"nav-link font-medium\\\">"
+
+data: "Process</a>\\n                <a href=\\\"#pricing\\\" class=\\\"nav-link font-medium\\\">Pricing</a>\\"
+
+data: "n                <a href=\\\"#contact\\\" class=\\\"nav-link font-medium\\\">Contact</a>\\n                <"
+
+data: "a href=\\\"#\\\" class=\\\"bg-brightBlue text-white px-6 py-2 rounded-custom font-bold hover"
+
+data: ":opacity-90 transition-opacity\\\">Book a free consultation</a>\\n            </nav>\\n            <div"
+
+data: " class=\\\"md:hidden\\\">\\n                <img src=\\\"https://api.iconify.design/heroicons/"
+
+data: "bars-3.svg\\\" class=\\\"w-8 h-8 cursor-pointer\\\" />\\n            </div>\\n        </div>"
+
+data: "\\n    </header>\\n\\n    <!-- Hero Section -->\\n    <section class=\\\"bg-navy"
+
+data: " text-white py-20 px-6\\\">\\n        <div class=\\\"max-w-7xl mx-auto flex"
+
+data: " flex-col md:flex-row items-center gap-12\\\">\\n            <div class=\\\"md:w-3"
+
+data: "/5\\\">\\n                <div class=\\\"inline-block bg-white p-2 rounded-custom mb-6"
+
+data: "\\\">\\n                    <img src=\\\"http://localhost:3011/local-files/files/1/"
+
+data: "82f6567d-f6fa-4368-925f-0"
+
+data: "19a8d37eb4d_logo.png\\\" alt=\\\"Logo\\\" style=\\\"height: "
+
+data: "30px; width: auto;\\\">\\n                </div>\\n                <h1 class=\\\"text-4xl md:text-6"
+
+data: "xl font-black mb-4 leading-tight\\\">great workplaces are built, not born.</h1>\\n                <p class=\\\"text-"
+
+data: "xl md:text-2xl font-light mb-8 opacity-90\\\">Retained HR support for Prairie Peak Logistics</p"
+
+data: ">\\n                <div class=\\\"flex flex-wrap gap-4\\\">\\n                    <button class=\\\"bg-brightBlue text-white"
+
+data: " px-8 py-4 rounded-custom font-bold hover:opacity-90 transition-opacity\\\">Explore Our"
+
+data: " Solutions</button>\\n                    <button class=\\\"border-2 border-white text-white px-8 py-"
+
+data: "4 rounded-custom font-bold hover:bg-white hover:text-navy transition-all\\\">View HR Audit Summary"
+
+data: "</button>\\n                </div>\\n            </div>\\n            <div class=\\\"md:w-2/5"
+
+data: " flex justify-center\\\">\\n                <div class=\\\"relative\\\">\\n                    <div class=\\\"absolute -inset-4 bg-"
+
+data: "brightBlue/20 rounded-full blur-3xl\\\"></div>\\n                    <div class=\\\"bg-white/"
+
+data: "10 backdrop-blur-md p-8 rounded-custom border border-white/20 relative\\\">\\n                        <p class=\\\""
+
+data: "italic text-lg mb-4\\\">\\\"Attract top talent, improve retention, and drive results.\\\"</p>\\n                        <div"
+
+data: " class=\\\"flex items-center gap-3\\\">\\n                            <div class=\\\"w-10 h-10 rounded"
+
+data: "-full bg-brightBlue\\\"></div>\\n                            <div>\\n                                <p class=\\\"font-bold\\\">The Salopek Promise"
+
+data: "</p>\\n                                <p class=\\\"text-sm opacity-75\\\">HR Experts in Calgary</p>\\n"
+
+data: "                            </div>\\n                        </div>\\n                    </div>\\n                </div>\\n            </div>\\n        </div>\\n"
+
+data: "    </section>\\n\\n    <!-- Stats Section -->\\n    <section class=\\\"py-20 px-6\\\">\\"
+
+data: "n        <div class=\\\"max-w-7xl mx-auto\\\">\\n            <div class=\\\"grid md"
+
+data: ":grid-cols-3 gap-8\\\">\\n                <div class=\\\"bg-lightGrey p-10 rounded-custom text"
+
+data: "-center transition-transform hover:-translate-y-2\\\">\\n                    <p class=\\\"text-5xl font-black text-navy"
+
+data: " mb-2\\\">24%</p>\\n                    <p class=\\\"font-bold text-textGrey\\\">Voluntary turnover"
+
+data: " today</p>\\n                    <p class=\\\"text-sm mt-4 text-textGrey/60\\\">High-"
+
+data: "impact attrition requiring immediate strategic intervention.</p>\\n                </div>\\n                <div class=\\\"bg-brightBlue p"
+
+data: "-10 rounded-custom text-center text-white transition-transform hover:-translate-y-2\\\">\\n                    <p class=\\\""
+
+data: "text-5xl font-black mb-2\\\">15%</p>\\n                    <p class=\\\"font-bold"
+
+data: "\\\">Turnover target (2027)</p>\\n                    <p class=\\\"text-sm mt-4 opacity-90"
+
+data: "\\\">Focused objective through improved engagement and pay alignment.</p>\\n                </div>\\n                <div class=\\\"bg-lightGrey p"
+
+data: "-10 rounded-custom text-center transition-transform hover:-translate-y-2\\\">\\n                    <p class=\\\"text-"
+
+data: "5xl font-black text-navy mb-2\\\">52</p>\\n                    <p class=\\\"font"
+
+data: "-bold text-textGrey\\\">Days to fill a role</p>\\n                    <p class=\\\"text-sm"
+
+data: " mt-4 text-textGrey/60\\\">Current average recruitment cycle time across job families.</p>\\n                "
+
+data: "</div>\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Priorities Section -->\\"
+
+data: "n    <section id=\\\"services\\\" class=\\\"py-20 px-6 bg-white\\\">\\n        <div class"
+
+: ping
+
+data: "=\\\"max-w-7xl mx-auto\\\">\\n            <div class=\\\"mb-16\\\">\\n                <h2 class"
+
+data: "=\\\"text-3xl font-black text-navy mb-4\\\">Critical HR Priorities</h2>\\n                <div class=\\\"w-2"
+
+data: "4 h-1 bg-brightBlue\\\"></div>\\n            </div>\\n            <div class=\\\"grid md:grid-"
+
+data: "cols-3 gap-12\\\">\\n                <div class=\\\"group\\\">\\n                    <div class=\\\"mb-6 text"
+
+data: "-brightBlue\\\">\\n                         <img src=\\\"https://api.iconify.design/heroicons/document-text"
+
+data: ".svg\\\" class=\\\"w-12 h-12\\\" />\\n                    </div>\\n                    <h3"
+
+data: " class=\\\"text-xl font-black text-navy mb-3\\\">01. Policy Manual Refresh</h3>\\n"
+
+data: "                    <p class=\\\"text-textGrey mb-4\\\">Updating 22 core policies to ensure 100% compliance."
+
+data: " Currently, 9 key policies are out of date for Prairie Peak's 85-employee fleet operation.</p>\\n                </div>"
+
+data: "\\n                <div class=\\\"group\\\">\\n                    <div class=\\\"mb-6 text-brightBlue\\\">\\n"
+
+data: "                         <img src=\\\"https://api.iconify.design/heroicons/currency-dollar.svg\\\" class=\\\"w"
+
+data: "-12 h-12\\\" />\\n                    </div>\\n                    <h3 class=\\\"text-xl"
+
+data: " font-black text-navy mb-3\\\">02. Salary Band Development</h3>\\n                    <p class=\\\""
+
+data: "text-textGrey mb-4\\\">Constructing equitable salary bands for 14 job families to resolve midpoint gaps in"
+
+data: " driving, dispatch, and warehouse lead roles.</p>\\n                </div>\\n                <div class=\\\"group\\\">\\n                    "
+
+data: "<div class=\\\"mb-6 text-brightBlue\\\">\\n                         <img src=\\\"https://api.iconify"
+
+data: ".design/heroicons/chart-bar.svg\\\" class=\\\"w-12 h-12\\\" />\\n                    </div>"
+
+data: "\\n                    <h3 class=\\\"text-xl font-black text-navy mb-3\\\">03."
+
+data: " Performance Check-ins</h3>\\n                    <p class=\\\"text-textGrey mb-4\\\">Introducing a quarterly performance framework"
+
+data: " to replace static annual reviews, driving real-time feedback and better operational results.</p>\\n                </div>\\n            </div>\\"
+
+data: "n        </div>\\n    </section>\\n\\n    <!-- Timeline Section -->\\n    <section id=\\\""
+
+data: "process\\\" class=\\\"py-20 px-6 bg-lightGrey\\\">\\n        <div class=\\\"max-"
+
+data: "w-7xl mx-auto\\\">\\n            <div class=\\\"text-center mb-16\\\">\\n                "
+
+data: "<h2 class=\\\"text-3xl font-black text-navy mb-4\\\">Implementation Roadmap</h2>\\n"
+
+data: "                <p class=\\\"text-textGrey\\\">A structured 4-month approach to elevating your HR standards.</p>\\n            </div>\\"
+
+data: "n            \\n            <div class=\\\"flex flex-col md:flex-row gap-8\\\">\\n                <div class"
+
+data: "=\\\"flex-1 bg-white p-8 rounded-custom shadow-sm border-l-4 border-bright"
+
+data: "Blue\\\">\\n                    <p class=\\\"text-brightBlue font-black text-sm uppercase tracking-wider mb-2\\\">Month "
+
+data: "1</p>\\n                    <h4 class=\\\"text-lg font-black text-navy mb-2\\\">HR Policy Manual</h4>"
+
+data: "\\n                    <p class=\\\"text-sm text-textGrey\\\">Audit and refresh of all 22 policies"
+
+data: " to meet Alberta employment standards and safety requirements.</p>\\n                </div>\\n                <div class=\\\"flex-1 bg"
+
+data: "-white p-8 rounded-custom shadow-sm border-l-4 border-navy\\\">\\n                    <p"
+
+data: " class=\\\"text-navy font-black text-sm uppercase tracking-wider mb-2\\\">Months 2 - 3</p>\\n"
+
+data: "                    <h4 class=\\\"text-lg font-black text-navy mb-2\\\">Salary Banding</h4>\\n                    <p"
+
+data: " class=\\\"text-sm text-textGrey\\\">Market analysis for 14 job families. Alignment of budget to ensure retention"
+
+data: " of critical drivers and dispatchers.</p>\\n                </div>\\n                <div class=\\\"flex-1 bg-white p"
+
+data: "-8 rounded-custom shadow-sm border-l-4 border-midBlue\\\">\\n                    <p class=\\\""
+
+data: "text-midBlue font-black text-sm uppercase tracking-wider mb-2\\\">Month 4</p>\\"
+
+data: "n                    <h4 class=\\\"text-lg font-black text-navy mb-2\\\">Performance Launch</h4>\\n                    <p"
+
+data: " class=\\\"text-sm text-textGrey\\\">Rollout of the quarterly check-in system and leadership training for Prairie"
+
+data: " Peak supervisors.</p>\\n                </div>\\n            </div>\\n        </div>\\n    </section>\\n\\"
+
+data: "n    <!-- Pricing Section -->\\n    <section id=\\\"pricing\\\" class=\\\"py-24 px-6 bg"
+
+data: "-white\\\">\\n        <div class=\\\"max-w-4xl mx-auto\\\">\\n            <div class=\\\""
+
+data: "bg-navy text-white rounded-custom overflow-hidden flex flex-col md:flex-row\\\">\\n                <"
+
+data: "div class=\\\"p-12 md:w-3/5\\\">\\n                    <h2 class=\\\"text-3xl"
+
+data: " font-black mb-6\\\">Retained HR Support</h2>\\n                    <ul class=\\\"space-y-4\\\">\\"
+
+data: "n                        <li class=\\\"flex items-start gap-3\\\">\\n                            <img src=\\\"https://api.icon"
+
+data: "ify.design/heroicons/check-circle.svg\\\" class=\\\"w-6 h-6 text-bright"
+
+data: "Blue shrink-0\\\" />\\n                            <span>Dedicated HR Consultant on call</span>\\n                        </li>\\n                        <li class=\\\""
+
+data: "flex items-start gap-3\\\">\\n                            <img src=\\\"https://api.iconify.design/hero"
+
+data: "icons/check-circle.svg\\\" class=\\\"w-6 h-6 text-brightBlue shrink-0\\\""
+
+data: " />\\n                            <span>Monthly Policy & Compliance updates</span>\\n                        </li>\\n                        <li class=\\\"flex items-start gap"
+
+data: "-3\\\">\\n                            <img src=\\\"https://api.iconify.design/heroicons/check-circle"
+
+data: ".svg\\\" class=\\\"w-6 h-6 text-brightBlue shrink-0\\\" />\\n                            <span>"
+
+data: "Quarterly Strategic Leadership reviews</span>\\n                        </li>\\n                        <li class=\\\"flex items-start gap-3\\\">\\n                            <img"
+
+data: " src=\\\"https://api.iconify.design/heroicons/check-circle.svg\\\" class=\\\"w-"
+
+data: "6 h-6 text-brightBlue shrink-0\\\" />\\n                            <span>85-employee coverage for Prairie"
+
+data: " Peak</span>\\n                        </li>\\n                    </ul>\\n                </div>\\n                <div class=\\\"bg-bright"
+
+data: "Blue p-12 md:w-2/5 flex flex-col justify-center text-center md:text-left"
+
+data: "\\\">\\n                    <p class=\\\"text-navy uppercase font-black tracking-widest text-sm mb-2\\\">Fixed Monthly"
+
+data: "</p>\\n                    <div class=\\\"flex items-baseline justify-center md:justify-start gap-2 mb"
+
+data: "-6\\\">\\n                        <span class=\\\"text-4xl font-black\\\">CAD 3,800</span>"
+
+data: "\\n                        <span class=\\\"text-navy font-bold\\\">/ month</span>\\n                    </div>\\n                    <p"
+
+data: " class=\\\"text-sm mb-8 opacity-90 font-medium italic\\\">Includes 20 hours of expert"
+
+data: " HR support per month.</p>\\n                    <button class=\\\"w-full bg-navy text-white py-4 rounded-custom font"
+
+data: "-black hover:bg-navy/80 transition-all\\\">Partner with Salopek</button>\\n                </div>\\"
+
+data: "n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Contact Section -->\\n    "
+
+data: "<section id=\\\"contact\\\" class=\\\"py-20 px-6 bg-lightGrey\\\">\\n        <div"
+
+data: " class=\\\"max-w-7xl mx-auto grid md:grid-cols-2 gap-16\\\">\\"
+
+data: "n            <div>\\n                <h2 class=\\\"text-3xl font-black text-navy mb-6"
+
+data: "\\\">Ready to Build a Better Workplace?</h2>\\n                <p class=\\\"text-textGrey text-lg mb-8\\\">"
+
+data: "Our Calgary-based team is ready to support Prairie Peak Logistics in reducing turnover and streamlining HR operations.</p>\\n                <"
+
+data: "div class=\\\"space-y-6\\\">\\n                    <div class=\\\"flex items-center gap-4\\\">\\n                        <div"
+
+data: " class=\\\"w-12 h-12 bg-white rounded-full flex items-center justify-center\\\">\\"
+
+data: "n                             <img src=\\\"https://api.iconify.design/heroicons/phone.svg\\\" class=\\\"w"
+
+data: "-6 h-6 text-navy\\\" />\\n                        </div>\\n                        <span class=\\\"font-bold\\\">403"
+
+data: ".240.2023</span>\\n                    </div>\\n                    <div class=\\\"flex items-center gap"
+
+data: "-4\\\">\\n                        <div class=\\\"w-12 h-12 bg-white rounded-full flex"
+
+data: " items-center justify-center\\\">\\n                             <img src=\\\"https://api.iconify.design/heroicons"
+
+data: "/envelope.svg\\\" class=\\\"w-6 h-6 text-navy\\\" />\\n                        </div>\\n"
+
+data: "                        <span class=\\\"font-bold\\\">info@salopekconsulting.com</span>\\n                    </div>\\n                </div>\\"
+
+data: "n            </div>\\n            <form class=\\\"bg-white p-8 rounded-custom shadow-sm space-y-4"
+
+data: "\\\">\\n                <div class=\\\"grid grid-cols-2 gap-4\\\">\\n                    <div class=\\\"space-y-"
+
+data: "1\\\">\\n                        <label class=\\\"text-xs font-black uppercase text-textGrey/60\\\">First Name</label"
+
+data: ">\\n                        <input type=\\\"text\\\" class=\\\"w-full border-b border-gray-200 py"
+
+data: "-2 focus:border-brightBlue outline-none\\\" placeholder=\\\"John\\\">\\n                    </div>\\n                    <div class=\\\"space"
+
+data: "-y-1\\\">\\n                        <label class=\\\"text-xs font-black uppercase text-textGrey/6"
+
+data: "0\\\">Last Name</label>\\n                        <input type=\\\"text\\\" class=\\\"w-full border-b border"
+
+data: "-gray-200 py-2 focus:border-brightBlue outline-none\\\" placeholder=\\\"Doe\\\">\\n"
+
+data: "                    </div>\\n                </div>\\n                <div class=\\\"space-y-1\\\">\\n                    <label class"
+
+data: "=\\\"text-xs font-black uppercase text-textGrey/60\\\">Corporate Email</label>\\n                    <input type=\\\"email\\\""
+
+data: " class=\\\"w-full border-b border-gray-200 py-2 focus:border-brightBlue"
+
+data: " outline-none\\\" placeholder=\\\"j.doe@prairiepeak.ca\\\">\\n                </div>\\n                <div class=\\\"space-y"
+
+data: "-1\\\">\\n                    <label class=\\\"text-xs font-black uppercase text-textGrey/60\\\">"
+
+data: "Message</label>\\n                    <textarea rows=\\\"4\\\" class=\\\"w-full border-b border-gray-"
+
+data: "200 py-2 focus:border-brightBlue outline-none resize-none\\\" placeholder=\\\"How can we help"
+
+data: " today?\\\"></textarea>\\n                </div>\\n                <button type=\\\"button\\\" class=\\\"w-full bg-brightBlue text-"
+
+data: "white py-4 rounded-custom font-black mt-4 hover:bg-brightBlue/90\\\">Submit Request"
+
+data: "</button>\\n            </form>\\n        </div>\\n    </section>\\n\\n    <!-- Footer -->"
+
+data: "\\n    <footer class=\\\"py-12 px-6 bg-white border-t border-gray-1"
+
+data: "00\\\">\\n        <div class=\\\"max-w-7xl mx-auto flex flex-col items-"
+
+data: "center gap-6\\\">\\n            <img src=\\\"http://localhost:3011/local-files/files/1/"
+
+data: "82f6567d-f6fa-4368-925f-0"
+
+data: "19a8d37eb4d_logo.png\\\" alt=\\\"Salopek & Associates\\\" style"
+
+data: "=\\\"height: 35px;\\\">\\n            <p class=\\\"text-xs text-textGrey/40\\\">Sample"
+
+data: " prepared with fictional data</p>\\n            <div class=\\\"flex gap-6\\\">\\n                <img src=\\\""
+
+data: "https://api.iconify.design/fa6-brands/linkedin.svg\\\" class=\\\"w-5 h"
+
+data: "-5 opacity-40 hover:opacity-100 cursor-pointer\\\" />\\n                <img src=\\\"https"
+
+data: "://api.iconify.design/fa6-brands/facebook.svg\\\" class=\\\"w-5 h-"
+
+data: "5 opacity-40 hover:opacity-100 cursor-pointer\\\" />\\n                <img src=\\\""
+
+data: "https://api.iconify.design/fa6-brands/instagram.svg\\\" class=\\\"w-5 h-5 opacity"
+
+data: "-40 hover:opacity-100 cursor-pointer\\\" />\\n            </div>\\n            <p"
+
+data: " class=\\\"text-xs text-textGrey/60\\\">&copy; 2026 Salopek &"
+
+data: " Associates. All rights reserved.</p>\\n        </div>\\n    </footer>\\n\\n</body>\\n</html>\","
+
+data: "\n    \"edits\": [],\n    \"final_message\": \"I've created a modern, professional service page for Prairie"
+
+data: " Peak Logistics using the Salopek & Associates brand guidelines. The page features a navy hero section, turnover statistics, priority"
+
+data: " project cards, a 4-month implementation roadmap, and a clear pricing panel for the retained HR support package.\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"23","prompt":"Create a one-page SERVICE PAGE for 'Retained HR Support for Prairie Peak Logistics'.\n\nBRANDING:\n- Deep navy #003A57 for the hero block with white text.\n- White content sections with #4A4A4A text.\n- Bright blue #0AA3F3 for buttons and highlights.\n- Light grey #F4F6F8 for accent panels.\n- Corner radius: 6px.\n- Fonts: 'Lato' (700/900) for headings, 'Montserrat' (400) for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png', 40px tall. On navy backgrounds, place it on a small white rounded badge.\n- Voice: 'great workplaces are built, not born.'\n\nCONTENT:\n- Header: Logo left, nav (Services, Process, Pricing, Contact), blue button 'Book a free consultation'.\n- Hero: 'great workplaces are built, not born.' Subheading: 'Retained HR support for Prairie Peak Logistics'.\n- Stats Section: 3 cards showing 24% turnover today, 15% turnover target by end of 2027, and 52 days to fill a role.\n- Priorities Section: (1) Policy Manual Refresh, (2) Salary Band Development, (3) Performance Check-ins.\n- Timeline: A 4-month visual roadmap (Month 1: Policy; Months 2-3: Salary; Month 4: Performance).\n- Pricing: CAD 3,800/month for 20 hours of support.\n- Footer: Logo and small grey text 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":22,"datetime":"2026-12-02T19:13:58.307Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/cca1e3f5-35b0-4c92-897a-e16cf0fe4e73_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page SERVICE PAGE for 'Retained HR Support for Prairie Peak Logistics'.\n\nBRANDING:\n- Deep navy #003A57 for the hero block with white text.\n- White content sections with #4A4A4A text.\n- Bright blue #0AA3F3 for buttons and highlights.\n- Light grey #F4F6F8 for accent panels.\n- Corner radius: 6px.\n- Fonts: 'Lato' (700/900) for headings, 'Montserrat' (400) for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png', 40px tall. On navy backgrounds, place it on a small white rounded badge.\n- Voice: 'great workplaces are built, not born.'\n\nCONTENT:\n- Header: Logo left, nav (Services, Process, Pricing, Contact), blue button 'Book a free consultation'.\n- Hero: 'great workplaces are built, not born.' Subheading: 'Retained HR support for Prairie Peak Logistics'.\n- Stats Section: 3 cards showing 24% turnover today, 15% turnover target by end of 2027, and 52 days to fill a role.\n- Priorities Section: (1) Policy Manual Refresh, (2) Salary Band Development, (3) Performance Check-ins.\n- Timeline: A 4-month visual roadmap (Month 1: Policy; Months 2-3: Salary; Month 4: Performance).\n- Pricing: CAD 3,800/month for 20 hours of support.\n- Footer: Logo and small grey text 'Sample prepared with fictional data'.","project":"prairie_peak_hr_project","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page HR AUDIT SUMMARY for Prairie Peak Logistics.\n\nBRANDING:\n- US Letter, 0.6in margins.\n- Navy #003A57, Bright Blue #0AA3F3, Light Grey #F4F6F8.\n- Fonts: 'Lato' for headings, 'Montserrat' for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png' at the top left.\n\nCONTENT:\n- Page 1: Logo top left, 'HR AUDIT · SUMMARY' top right with a blue rule underneath. Title: 'Prairie Peak Logistics'. A prominent navy box showing 'Overall score 2.9 of 5'. A horizontal bar chart using Chart.js or SVG showing scores: HR policies 2.1; compensation structure 2.4; performance management 2.8; recruitment 3.1; health and safety 3.9.\n- Page 2: Three priority sections as numbered rows: (1) HR Policy Manual (22 policies, 9 out of date), (2) Salary Bands (14 job families), (3) Performance Check-ins (quarterly introduction). Include a short timeline table. \n- Footer: 'Sample prepared with fictional data'.","project":"prairie_peak_hr_project","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide COMPENSATION REVIEW presentation for Prairie Peak Logistics.\n\nBRANDING:\n- 16:9 ratio.\n- Navy #003A57, Bright Blue #0AA3F3, Mid Blue #0C9AC6.\n- Fonts: 'Lato' for headings, 'Montserrat' for body.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/82f6567d-f6fa-4368-925f-019a8d37eb4d_logo.png' on every slide (on white backgrounds or white badges on navy).\n\nSLIDES:\n1. Cover (Navy): 'Compensation Review 2027' and 'Prairie Peak Logistics · Leadership team'.\n2. Turnover: Big '24%' text with 'Current voluntary turnover' and a single line explaining the impact.\n3. Pay Gaps: 'Where pay is behind'. Show 5 compact rows for: drivers, dispatch, warehouse leads, mechanics, customer service.\n4. Adjustment Budget: A bar chart of proposed CAD 118,000 budget: drivers $52k, dispatch $21k, warehouse leads $18k, mechanics $17k, customer service $10k.\n5. Timeline: 4-month roadmap for implementation.\n6. Closing: 'great workplaces are built, not born.' with the footer 'Sample prepared with fictional data'.","project":"prairie_peak_hr_project","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":22,"interactionId":89,"_toolMetadata":{"durationMs":25407,"modelVersion":"gemini-3-flash-preview","responseId":"9W0Qa_XoDtytuMYPz6yHyQU","promptTokenCount":7932,"candidatesTokenCount":5365,"totalTokenCount":13297,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":65,"type":"websites","project":"prairie_peak_hr_project","version":1,"entry":"index.html","files":["index.html"],"chatId":23,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T19:14:23.836Z","updatedAt":"2026-12-02T19:14:23.836Z"}}
+
+event: end
+data: {}
+

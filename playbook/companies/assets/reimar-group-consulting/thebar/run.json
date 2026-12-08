@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "19",
+  "userPromptId": 18,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/81819ba7-fb98-4007-b05d-788fd46934fe_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page LAUNCH PAGE for 'Bridge Street Bakery', a social enterprise by Harbour Bridge Community Services. \n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans' (700/800 for headlines, 400 for body).\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Light Grey #F4F4F4. Gradient accent: #E8531F to #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' (36-48px tall). On crimson sections, place it on a white rounded badge.\n- Icons: Simple thin-line icons (SVG).\n- Visuals: One inline SVG illustration of a bakery storefront in crimson, amber, and black.\n\nSECTIONS:\n1. Header: White background, client wordmark 'Bridge Street Bakery' (Open Sans 800, black, with a small crimson bread icon), nav (Menu, Our Mission, Wholesale, Visit), crimson button 'Visit us'.\n2. Hero: Split layout. Left: SVG bakery storefront illustration. Right: Solid crimson block (#AE1B23) with white text: 'Every loaf builds a future.' and 'Opening spring 2027 on Bridge Street. Each purchase funds paid training for youth facing barriers to work.' Buttons: Outlined white (2px border, 8px corners) 'See the menu' and white-filled variant 'Our mission'.\n3. Impact Row: Two cards. Card 1 (Crimson): '12 paid training positions every year'. Card 2 (White with 2px black border): '70% of trainees employed within 6 months'.\n4. Wholesale: White section, black text, crimson button 'Become a wholesale partner'.\n5. Footer: 'Strategy by Reimar Group' with logo, and small grey text 'Sample prepared with fictional data'.",
+            "project": "bridge_street_bakery_launch",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page FEASIBILITY STUDY SUMMARY for 'Bridge Street Bakery'. US Letter portrait, print-ready, 0.6in margins.\n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans'.\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF. \n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png'.\n- No stock photos. Use inline SVG for charts.\n\nCONTENT:\nPage 1:\n- Header: Logo left, 'FEASIBILITY STUDY · SUMMARY' in small black caps right, crimson rule below.\n- Title: 'Bridge Street Bakery' (Open Sans 800) with 'Harbour Bridge Community Services · Social enterprise feasibility' subtitle.\n- Verdict: Large crimson box, white text: 'Verdict: Feasible with conditions'.\n- Key Numbers: 4 black-bordered boxes: Start-up cost CAD 285,000 · Break-even month 20 · Year-3 revenue CAD 610,000 · 12 trainees a year.\n- Funding: 'Start-up funding' donut chart (Grants 140k, Loan 95k, Bonds 50k) using crimson, dark crimson, amber.\n\nPage 2:\n- Revenue: 'Revenue forecast' bar chart (Year 1: 410k, Year 2: 520k, Year 3: 610k) with labels.\n- Market: 3 points (2,800 weekday foot traffic, 3 wholesale prospects, nearest competitor 900m).\n- Conditions: 3 numbered rows with crimson badges: 1. Secure anchor wholesale contract, 2. Hire experienced manager, 3. Keep rent under 9%.\n- Footer: 'Reimar Group · Your Training and Strategy Partner.' and 'Sample prepared with fictional data'.",
+            "project": "bridge_street_bakery_launch",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide presentation for 'Harbour Bridge Community Services' regarding their FINANCIAL SUSTAINABILITY PLAN. 16:9 format.\n\nBRANDING (Reimar Group style):\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Orange #E8531F, Amber #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' top-left on every slide (on a white badge if slide is crimson).\n- Charts: Use Chart.js or inline SVG.\n\nSLIDES:\n1. Cover: Solid crimson slide, white text 'Financial Sustainability Plan 2027–2029', 'Harbour Bridge Community Services · Board of Directors · January 2027'.\n2. Risk Assessment: Title 'If you lost your main funder...', large '62%' in crimson. Subtext: 'of our revenue comes from one government funder today' and brief line on risk.\n3. Revenue Target: Title 'Where we're headed'. Donut chart of 2029 mix: Government 45%, SE 22%, Donors 18%, Foundations 10%, Events 5%. Use brand colors.\n4. Social Enterprise: Title 'Bridge Street Bakery'. 3 cards (alternating crimson and white/black border): CAD 610,000 Year-3 revenue, break-even month 20, CAD 48,000 surplus to programs.\n5. Timeline: Title 'Our roadmap'. 2027: Launch bakery; 2028: New partners/monthly giving; 2029: Main funder at 45%.\n6. Closing: 'Your Training and Strategy Partner.' in black with crimson underline. Footer: 'Sample prepared with fictional data'.",
+            "project": "bridge_street_bakery_launch",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "bridge_street_bakery_launch",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "financial_sustainability_plan.html"
+      ],
+      "creation": {
+        "id": 51,
+        "project": "bridge_street_bakery_launch",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "feasibility_summary.html"
+      ],
+      "creation": {
+        "id": 52,
+        "project": "bridge_street_bakery_launch",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 53,
+        "project": "bridge_street_bakery_launch",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 40
+}

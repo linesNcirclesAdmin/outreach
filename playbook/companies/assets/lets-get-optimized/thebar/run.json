@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "26",
+  "userPromptId": 25,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/912df6cd-c52c-4ede-98b7-dffb8e58136b_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page CLIENT RESULTS PAGE for Northfield Heating and Cooling. \n- BRAND: Navy #000615 hero with orange #F37721 glow, orange pill buttons, white content sections. Fonts: 'Albert Sans' (headings), 'Instrument Sans' (body).\n- LOGO: Use 'http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png' (40px tall). Place on white rounded badge in navy sections.\n- SECTIONS: \n  1. White header: Logo, nav (Results, Work, Plan), Button 'Get a free SEO audit'.\n  2. Navy hero: 'From search visibility to booked jobs' for Northfield.\n  3. Stats: 74 qualified leads, 29 booked jobs, 18 page-one keywords (grid of cards).\n  4. Chart: Chart.js line chart showing Organic Visits (Jan: 2100, Feb: 2450, Mar: 2900, Apr: 3350) and Qualified Leads (Jan: 38, Feb: 47, Mar: 61, Apr: 74).\n  5. Lists: 'Work Done in April' (6 pages rewritten, 14 fixes, 22 reviews) and 'Plan for May' (AC landing page, city pages, reviews).\n  6. Footer: 'Sample prepared with fictional data'.\n- Style: Desktop-first 1440px, responsive, production quality.",
+            "project": "northfield_seo_campaign",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready MONTHLY SEO AND LEADS REPORT for April 2027. \n- FORMAT: US Letter, 0.6in margins. \n- BRAND: Navy #000615, Orange #F37721, Blue #2A518C. Fonts: 'Albert Sans' and 'Instrument Sans'.\n- LOGO: 'http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png'.\n- PAGE 1: Header (logo left, 'MONTHLY REPORT · APRIL 2027' right). KPI section: 3,350 visits, 74 leads, 29 booked jobs, CAD 42 cost per lead. Bar chart (Chart.js) of leads Jan-Apr (38, 47, 61, 74).\n- PAGE 2: Lead sources donut chart (Organic: 41, Local: 24, AI: 9). Work done list. May plan list. Small grey footer line 'Sample prepared with fictional data'.",
+            "project": "northfield_seo_campaign",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide QUARTERLY SEARCH REVIEW deck for Q1 2027. \n- FORMAT: 16:9 aspect ratio. Logo on every slide ('http://localhost:3011/local-files/files/1/ec612f82-4a73-4767-a6c0-c386ea4cd985_logo.png').\n- SLIDE 1: Cover (Navy background, orange glow). Title: 'Q1 Search Review'. Subtitle: 'Northfield Heating and Cooling'.\n- SLIDE 2: Big numeric highlight '61' - Qualified leads in March.\n- SLIDE 3: Line chart: Organic visits Jan-Mar (2100, 2450, 2900).\n- SLIDE 4: Bar chart: Leads Jan-Mar (38, 47, 61).\n- SLIDE 5: Next steps (AC landing page, city pages, reviews).\n- SLIDE 6: Closing: 'Turn search visibility into qualified leads and sales'.\n- BRAND: Navy #000615, Orange #F37721 accents. Heading font: 'Albert Sans'.",
+            "project": "northfield_seo_campaign",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "northfield_seo_campaign",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "quarterly_review_slides.html"
+      ],
+      "creation": {
+        "id": 72,
+        "project": "northfield_seo_campaign",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "monthly_seo_report.html"
+      ],
+      "creation": {
+        "id": 73,
+        "project": "northfield_seo_campaign",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 74,
+        "project": "northfield_seo_campaign",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 44
+}

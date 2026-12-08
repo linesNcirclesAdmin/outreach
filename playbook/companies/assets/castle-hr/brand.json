@@ -1,0 +1,166 @@
+{
+  "company_slug": "castle-hr",
+  "extracted_at": "2026-12-02T20:02:57.816Z",
+  "url": "https://www.castle-hr.com/",
+  "title": "Outsource HR Before People Problems Slow Your Growth",
+  "site_name": "",
+  "description": "Outsource HR before people problems become six-figure mistakes. Get a senior HR expert who protects your business, strengthens managers and helps you grow.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "",
+    "source": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6a7b339008dc902c1dfd39e4_castle-hr.png"
+  },
+  "og_image": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6a7e05485582d6a13d72c9ef_roadmap.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c674c1905ba640ddd25_Castle%20HR%20-%20Favicon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c674c1905ba640ddd25_Castle%20HR%20-%20Favicon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "48x48",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c675296eadb7374dbe9_Castle%20HR%20-%20Favicon.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c67f8098486af6a963d_Castle%20HR%20-%20Favicon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c67360de88c86b4758f_Castle%20HR%20-%20Favicon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "512x512",
+      "href": "https://cdn.prod.website-files.com/6a7b233ba62599fc46882b49/6aa17c674be8652dd6c7205a_Castle%20HR%20-%20Favicon.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#5f5f5f",
+    "heading": "#5f5f5f",
+    "primary": "#0061b5",
+    "secondary": "#e45126",
+    "button": "#0061b5",
+    "link": "#e45126",
+    "darkSurface": null,
+    "allAccents": [
+      "#0061b5",
+      "#e45126"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Merriweather",
+    "body": "Lato",
+    "stacks": {
+      "body": "Lato, sans-serif",
+      "loaded": [
+        "Lato",
+        "Merriweather"
+      ],
+      "h1": "Merriweather, serif",
+      "h2": "Merriweather, serif",
+      "nav": "Lato, sans-serif",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,400,400italic,700,700italic,900,900italic%7CMerriweather:300,300italic,400,400italic,700,700italic,900,900italic"
+    ]
+  },
+  "button_radius": null,
+  "copy": {
+    "h1": [
+      "Outsource HR before people problems destroy your bottom line."
+    ],
+    "h2": [
+      "What Is The Truth About Fractional HR and Why Founders Have Faith In It?",
+      "Most HR Consultancy Services Focus on Basic HR. If You Want to Scale, You Need A Strategic HR Partner.",
+      "The HR Consultancy Services That Actually Increase Employee Lifetime Value",
+      "How to Make a Hilariously High-Performance Team with The Modern HR Roadmap",
+      "How to Make a Hilariously High-Performance Team with The Modern HR Roadmap",
+      "Here are The 3 Popular Questions Everyone Asks",
+      "Ready to get people problems off your plate for good?"
+    ],
+    "nav": [
+      "How We Work",
+      "Talk to an HR Expert"
+    ],
+    "buttons": [
+      "Talk to an HR Expert",
+      "Talk to an HR Expert",
+      "Take The Quiz",
+      "Talk to an HR Expert",
+      "See Case Study",
+      "See Case Study",
+      "See Case Study",
+      "Talk to an HR Expert"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 7432,
+      "roles": [
+        "background",
+        "link",
+        "page"
+      ]
+    },
+    {
+      "hex": "#e6eff8",
+      "weight": 956,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#f5f5f5",
+      "weight": 891,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0061b5",
+      "weight": 821,
+      "roles": [
+        "background",
+        "button",
+        "border"
+      ]
+    },
+    {
+      "hex": "#e45126",
+      "weight": 444,
+      "roles": [
+        "background",
+        "button",
+        "border",
+        "link"
+      ]
+    },
+    {
+      "hex": "#5f5f5f",
+      "weight": 406,
+      "roles": [
+        "link",
+        "heading",
+        "text"
+      ]
+    }
+  ]
+}

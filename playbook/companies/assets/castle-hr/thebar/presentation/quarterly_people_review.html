@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quarterly People Review - Brightwater Software</title>
+  <meta name="description" content="A professional quarterly review of people systems and turnover for Brightwater Software by Castle HR.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    :root {
+      --castle-blue: #0061B5;
+      --castle-orange: #E45126;
+      --castle-light-orange: #F2A27F;
+      --castle-grey: #5F5F5F;
+      --castle-bg: #F5F5F5;
+    }
+    body {
+      font-family: 'Lato', sans-serif;
+      color: var(--castle-grey);
+    }
+    h1, h2, h3 {
+      font-family: 'Merriweather', serif;
+      color: var(--castle-blue);
+    }
+    .slide {
+      background-color: white;
+      padding: 60px 80px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .footer-line {
+      position: absolute;
+      bottom: 30px;
+      left: 80px;
+      font-size: 20px;
+      color: #A0A0A0;
+    }
+    .logo-container {
+      position: absolute;
+      top: 40px;
+      right: 40px;
+    }
+    .badge-white {
+      background: white;
+      padding: 8px 12px;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bar-container {
+      display: flex;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .bar-label {
+      width: 200px;
+      font-size: 24px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .bar-track {
+      flex-grow: 1;
+      height: 48px;
+      background: #E5E7EB;
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+    }
+    .bar-fill {
+      height: 100%;
+      background-color: var(--castle-blue);
+      border-radius: 6px;
+    }
+    .bar-value {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-weight: bold;
+      color: white;
+      font-size: 24px;
+    }
+    .stat-card {
+      background: var(--castle-bg);
+      border-radius: 6px;
+      padding: 32px;
+      text-align: center;
+    }
+  </style>
+<style>.bar-value{color:#333 !important;mix-blend-mode:normal !important}</style></head>
+<body>
+  <main class="deck">
+    <!-- Slide 1: Cover -->
+    <section class="slide flex items-center justify-center text-center" id="slide-1">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+      </div>
+      <div class="max-w-4xl">
+        <h1 class="text-8xl mb-6">Quarterly People Review</h1>
+        <p class="text-4xl text-gray-500 font-bold uppercase tracking-widest">Brightwater Software</p>
+        <div class="mt-12 w-32 h-2 bg-orange-600 mx-auto rounded-full"></div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 2: Turnover -->
+    <section class="slide flex flex-col justify-center" id="slide-2">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+      </div>
+      <h2 class="text-6xl mb-16">Retention Status</h2>
+      <div class="flex items-center gap-20">
+        <div class="flex-1">
+          <p class="text-3xl uppercase font-bold tracking-tight mb-2">Voluntary Turnover</p>
+          <div class="text-[160px] leading-none font-bold text-[#E45126]">19%</div>
+          <p class="text-3xl text-gray-500 mt-4">Recorded for the previous fiscal year</p>
+        </div>
+        <div class="w-px h-64 bg-gray-200"></div>
+        <div class="flex-1">
+          <p class="text-3xl uppercase font-bold tracking-tight mb-2 text-blue-800">2027 Target</p>
+          <div class="text-[120px] leading-none font-bold text-[#0061B5]">10%</div>
+          <p class="text-3xl text-gray-500 mt-4">Reducing attrition through better onboarding and manager coaching.</p>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 3: Five Scores Chart -->
+    <section class="slide" id="slide-3">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+      </div>
+      <h2 class="text-6xl mb-12">People Systems Maturity</h2>
+      <div class="flex flex-col gap-2 mt-2">
+        <div class="bar-container">
+          <div class="bar-label">Hiring</div>
+          <div class="bar-track"><div class="bar-fill" style="width: 48%;"></div><span class="bar-value">2.4</span></div>
+        </div>
+        <div class="bar-container">
+          <div class="bar-label">Onboarding</div>
+          <div class="bar-track"><div class="bar-fill" style="width: 42%;"></div><span class="bar-value">2.1</span></div>
+        </div>
+        <div class="bar-container">
+          <div class="bar-label">Coaching</div>
+          <div class="bar-track"><div class="bar-fill" style="width: 40%;"></div><span class="bar-value">2.0</span></div>
+        </div>
+        <div class="bar-container">
+          <div class="bar-label">Performance</div>
+          <div class="bar-track"><div class="bar-fill" style="width: 52%;"></div><span class="bar-value">2.6</span></div>
+        </div>
+        <div class="bar-container">
+          <div class="bar-label">Policies</div>
+          <div class="bar-track"><div class="bar-fill" style="width: 68%;"></div><span class="bar-value">3.4</span></div>
+        </div>
+      </div>
+      <p class="mt-2 mb-8 text-xl text-gray-500">Scores out of 5. Priority focus on Coaching and Onboarding for 2027.</p>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 4: Today vs Target Table -->
+    <section class="slide flex flex-col justify-center" id="slide-4">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+      </div>
+      <h2 class="text-6xl mb-12">KPI Targets</h2>
+      <table class="w-full text-left">
+        <thead>
+          <tr class="border-b-4 border-blue-800">
+            <th class="py-6 text-3xl font-bold">Metric</th>
+            <th class="py-6 text-3xl font-bold text-gray-400">Current (Today)</th>
+            <th class="py-6 text-3xl font-bold text-orange-600">Target (2027)</th>
+          </tr>
+        </thead>
+        <tbody class="text-4xl">
+          <tr class="border-b border-gray-200">
+            <td class="py-10">Average Time to Hire</td>
+            <td class="py-10 text-gray-400">58 Days</td>
+            <td class="py-10 font-bold text-blue-900">35 Days</td>
+          </tr>
+          <tr>
+            <td class="py-10">Managers with 1-on-1s</td>
+            <td class="py-10 text-gray-400">3 of 7</td>
+            <td class="py-10 font-bold text-blue-900">7 of 7</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 5: Roadmap -->
+    <section class="slide" id="slide-5">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+      </div>
+      <h2 class="text-6xl mb-12">2027 People Roadmap</h2>
+      <div class="grid grid-cols-2 gap-8">
+        <div class="p-8 bg-[#F5F5F5] rounded-lg border-l-8 border-[#0061B5]">
+          <h3 class="text-3xl mb-2 text-blue-800">Q1: Foundation</h3>
+          <p class="text-2xl">Hiring scorecards & standardized onboarding plan.</p>
+        </div>
+        <div class="p-8 bg-[#F5F5F5] rounded-lg border-l-8 border-[#E45126]">
+          <h3 class="text-3xl mb-2 text-orange-600">Q2: Leadership</h3>
+          <p class="text-2xl">Manager coaching program rollout.</p>
+        </div>
+        <div class="p-8 bg-[#F5F5F5] rounded-lg border-l-8 border-[#0061B5]">
+          <h3 class="text-3xl mb-2 text-blue-800">Q3: Performance</h3>
+          <p class="text-2xl">Full performance review cycle implementation.</p>
+        </div>
+        <div class="p-8 bg-[#F5F5F5] rounded-lg border-l-8 border-[#E45126]">
+          <h3 class="text-3xl mb-2 text-orange-600">Q4: Reward</h3>
+          <p class="text-2xl">Compensation bands & leveling framework.</p>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 6: Closing -->
+    <section class="slide flex items-center justify-center text-center bg-[#0061B5]" id="slide-6">
+      <div class="logo-container">
+        <div class="badge-white">
+          <img src="http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png" style="height: 36px; width: auto;" alt="Castle HR Logo">
+        </div>
+      </div>
+      <div class="max-w-4xl text-white">
+        <h2 class="text-7xl text-white mb-8">Senior Expert, Not a Junior Hire.</h2>
+        <p class="text-4xl text-blue-100 italic font-serif">Building people systems that scale with Brightwater.</p>
+        <div class="mt-16">
+          <button class="px-12 py-5 bg-[#E45126] text-white text-3xl font-bold rounded-[6px]">Let's build together</button>
+        </div>
+      </div>
+      <div class="footer-line text-white/50">Sample prepared with fictional data</div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case for Support - Room to Grow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        :root {
+            --lime-green: #8CC63F;
+            --near-black: #030405;
+            --dark-green: #5A8A1F;
+            --border-grey: #DDDDDD;
+            --light-green-tint: #F2F8E9;
+            --body-text: #333333;
+        }
+        body { margin: 0; background: #e5e7eb; font-family: 'Lora', serif; color: var(--body-text); }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { 
+            width: 215.9mm; 
+            height: 279.4mm; 
+            box-sizing: border-box; 
+            flex-shrink: 0; 
+            overflow: hidden; 
+            position: relative; 
+            background: #fff; 
+            padding: 17.78mm; /* 0.7in */
+            box-shadow: 0 4px 16px rgba(0,0,0,.12); 
+            display: flex;
+            flex-direction: column;
+        }
+        h1, h2, h3, .lato { font-family: 'Lato', sans-serif; font-weight: 900; color: var(--near-black); }
+        .small-caps { font-variant: all-small-caps; letter-spacing: 1px; }
+        .impact-number { color: var(--lime-green); font-size: 3rem; line-height: 1; margin-bottom: 0.25rem; font-family: 'Lato', sans-serif; font-weight: 900; }
+        .footer-line { font-size: 9pt; color: #999; border-top: 1px solid var(--border-grey); padding-top: 8px; margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        th { background-color: var(--light-green-tint); font-family: 'Lato', sans-serif; text-align: left; padding: 10px; border-bottom: 2px solid var(--lime-green); }
+        td { padding: 10px; border-bottom: 1px solid var(--border-grey); }
+        .progress-container { width: 100%; height: 24px; background: var(--light-green-tint); border-radius: 3px; overflow: hidden; margin: 12px 0; }
+        .progress-fill { height: 100%; background: var(--lime-green); }
+        .cta-box { border: 2px solid var(--lime-green); padding: 24px; border-radius: 3px; background: #fff; }
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <header class="flex justify-between items-baseline border-b-2 border-[#8CC63F] pb-2 mb-8">
+                <div class="lato text-xl">Maplewood Community Food Hub</div>
+                <div class="lato small-caps text-sm">Case for Support &middot; Room to Grow</div>
+            </header>
+
+            <section class="mb-10">
+                <h1 class="text-6xl mb-2">Room to Grow.</h1>
+                <p class="text-xl italic text-gray-600">Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.</p>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-2xl mb-4">The Need</h2>
+                <div class="grid grid-cols-2 gap-8 text-sm leading-relaxed">
+                    <p>Maplewood is facing an unprecedented surge in demand. Since last year, the number of families relying on our food bank has climbed by 20%. Our current facilities were never designed for this volume, leaving our staff and volunteers working in cramped, inefficient spaces that limit how much fresh food we can accept and distribute.</p>
+                    <p>Worse, we are forced to turn away thousands of kilograms of fresh produce and protein every month simply because we lack industrial cold storage. In a community where hunger is real, this waste is a tragedy. We don't just need more food; we need the infrastructure to keep it fresh and the space to teach our neighbours how to turn it into healthy meals.</p>
+                </div>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-2xl mb-6">Our Impact Today</h2>
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="border border-[#DDDDDD] p-6 text-center">
+                        <div class="impact-number">14,600</div>
+                        <div class="lato text-xs uppercase tracking-wider">Food hampers a year</div>
+                    </div>
+                    <div class="border border-[#DDDDDD] p-6 text-center">
+                        <div class="impact-number">3,200</div>
+                        <div class="lato text-xs uppercase tracking-wider">People served monthly</div>
+                    </div>
+                    <div class="border border-[#DDDDDD] p-6 text-center">
+                        <div class="impact-number">96</div>
+                        <div class="lato text-xs uppercase tracking-wider">Cooking classes held</div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-2xl mb-4">With Your Help: The Expansion</h2>
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Current State</th>
+                            <th>With "Room to Grow"</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">Cold Storage</td>
+                            <td>Limited reach-in coolers</td>
+                            <td>Double capacity; +180,000kg food rescued/year</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Community Kitchen</td>
+                            <td>Shared, cramped space</td>
+                            <td>3x more classes; custom teaching stations</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Youth Opportunity</td>
+                            <td>Occasional volunteer roles</td>
+                            <td>Paid kitchen training program for 40 youth/year</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <footer class="footer-line">
+                <div class="flex items-center gap-2">
+                    <span>Prepared with Growth & Co. &middot; Fundraising Intelligence</span>
+                    <img src="http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png" alt="Logo" class="h-6">
+                </div>
+                <div>Sample prepared with fictional data</div>
+            </footer>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <header class="flex justify-between items-baseline border-b-2 border-[#8CC63F] pb-2 mb-8">
+                <div class="lato text-xl">Maplewood Community Food Hub</div>
+                <div class="lato small-caps text-sm text-gray-500">Campaign Status &middot; 2027</div>
+            </header>
+
+            <section class="mb-10">
+                <h2 class="text-2xl mb-2">Campaign Progress</h2>
+                <div class="flex justify-between items-end mb-1">
+                    <div class="lato text-3xl text-[#8CC63F]">CAD 780,000 <span class="text-gray-400 text-lg">raised</span></div>
+                    <div class="lato text-lg">Goal: CAD 1,200,000</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-fill" style="width: 65%;"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-4 mt-4">
+                    <div class="text-center bg-[#F2F8E9] p-3 rounded">
+                        <div class="lato font-bold text-xl">65%</div>
+                        <div class="text-xs uppercase">Of Goal Met</div>
+                    </div>
+                    <div class="text-center bg-[#F2F8E9] p-3 rounded">
+                        <div class="lato font-bold text-xl">412</div>
+                        <div class="text-xs uppercase">Total Donors</div>
+                    </div>
+                    <div class="text-center bg-[#F2F8E9] p-3 rounded">
+                        <div class="lato font-bold text-xl">100%</div>
+                        <div class="text-xs uppercase">Board Participation</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-2xl mb-4">Investment Opportunities</h2>
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>Opportunity</th>
+                            <th class="text-right">Investment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Naming of the New Community Kitchen</td>
+                            <td class="text-right font-bold">$250,000</td>
+                        </tr>
+                        <tr>
+                            <td>Industrial Cold Storage Warehouse</td>
+                            <td class="text-right font-bold">$100,000</td>
+                        </tr>
+                        <tr>
+                            <td>Teaching Station (4 available)</td>
+                            <td class="text-right font-bold">$25,000</td>
+                        </tr>
+                        <tr>
+                            <td>Community Harvest Table</td>
+                            <td class="text-right font-bold">$5,000</td>
+                        </tr>
+                        <tr>
+                            <td>Brick on the Room to Grow Giving Wall</td>
+                            <td class="text-right font-bold">$500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-2xl mb-4">Why Give Now?</h2>
+                <div class="space-y-4">
+                    <div class="flex gap-4">
+                        <img src="https://api.iconify.design/fa6-solid/check.svg?color=%238CC63F" class="w-5 h-5 mt-1">
+                        <p class="text-sm"><strong>Immediate Impact:</strong> Every month we wait is another 15,000kg of food that could have been rescued and distributed to families in need.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <img src="https://api.iconify.design/fa6-solid/check.svg?color=%238CC63F" class="w-5 h-5 mt-1">
+                        <p class="text-sm"><strong>Proven Success:</strong> With 65% already raised and 100% board support, your gift is the final push needed to break ground by Fall 2027.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <img src="https://api.iconify.design/fa6-solid/check.svg?color=%238CC63F" class="w-5 h-5 mt-1">
+                        <p class="text-sm"><strong>Future Resilience:</strong> This is a one-time capital investment that creates a permanent solution for food security in Maplewood for the next 25 years.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="cta-box text-center mt-4">
+                <h3 class="text-2xl mb-2 uppercase">Make a gift that keeps on feeding.</h3>
+                <p class="text-sm mb-4">Contact Sarah Miller, Campaign Lead, at sarah@maplewoodfoodhub.ca or call 519-555-0123 to discuss your impact.</p>
+                <div class="inline-block bg-[#8CC63F] text-white lato text-sm px-8 py-3 rounded-[3px] uppercase tracking-widest">Donate to Room to Grow</div>
+            </div>
+
+            <footer class="footer-line">
+                <div class="flex items-center gap-2">
+                    <span>Prepared with Growth & Co. &middot; Fundraising Intelligence</span>
+                    <img src="http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png" alt="Logo" class="h-6">
+                </div>
+                <div>Sample prepared with fictional data</div>
+            </footer>
+        </div>
+    </main>
+
+    <button class="no-print fixed bottom-8 right-8 bg-[#030405] text-white px-6 py-3 rounded-full shadow-lg hover:bg-[#5A8A1F] transition-colors lato uppercase text-sm tracking-widest" id="print-button">
+        Print Document
+    </button>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+    </script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+data: {"interaction_started":36}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting the brand style and typography...\", \"project_name\": \"maple_ridge_governance\", \"version\": 1,"
+
+data: " \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  "
+
+data: "{\"message\": \"Designing the governance score visualization...\", \"project_name\": \"maple_ridge_governance\", \"version\":"
+
+data: " 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\""
+
+data: "},\n  {\"message\": \"Charting policy register data...\", \"project_name\": \"maple_ridge_governance\", \"version\":"
+
+data: " 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\""
+
+data: "},\n  {\"message\": \"Building the 12-month action plan...\", \"project_name\": \"maple_ridge_"
+
+data: "governance\", \"version\": 1, \"file_name\": \"governance_review_deck.html\", \"code\": \"<"
+
+data: "!DOCTYPE html><html lang=\\\"en\\\"><head><meta charset=\\\"UTF-8\\\"><meta name=\\\"viewport"
+
+data: "\\\" content=\\\"width=device-width, initial-scale=1.0\\\"><title>Governance Review - Maple Ridge Community Housing</title"
+
+data: "><meta name=\\\"description\\\" content=\\\"Annual governance review findings by Governance 360\\\"><script src=\\\"https"
+
+data: "://cdn.tailwindcss.com\\\"></script><script src=\\\"https://cdn.jsdelivr.net/npm/chart."
+
+data: "js\\\"></script><script src=\\\"https://orchestrator-server-cd8au.ondigitalocean"
+
+data: ".app/api/deck/v1/deck.js\\\"></script><style>@import url('https://fonts"
+
+data: ".googleapis.com/css2?family=Inter:wght@400;600;70"
+
+data: "0&display=swap');body{font-family:'Inter',sans-serif;color:#6B7280;"
+
+data: "background-color:#FAFBFC}.slide{background-color:#FAFBFC;padding:60px;position:relative"
+
+data: ";overflow:hidden}.navy{color:#243651}.terracotta{color:#C76A"
+
+data: "3D}.bg-navy{background-color:#243651}.bg-terracotta{"
+
+data: "background-color:#C76A3D}.border-light{border-color:#E5E7EB}.headline"
+
+data: "{font-weight:700;color:#243651;line-height:1.1;"
+
+data: "letter-spacing:-0.02em}.label{font-size:24px;font-weight:60"
+
+data: "0;letter-spacing:0.12em;text-transform:uppercase;color:#2436"
+
+data: "51}.label::before{content:'● ';color:#C76A3D;margin-right:"
+
+data: "8px}.card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:12px;"
+
+data: "box-shadow:0 4px 6px -1px rgba(0,0,0,0.0"
+
+data: "5)}</style></head><body><main class=\\\"deck\\\"><section class=\\\"slide flex flex-col justify-center"
+
+data: "\\\" id=\\\"slide-1\\\"><img src=\\\"http://localhost:3011/local-files/"
+
+data: "files/1/af073cf8-22ab-4df0-930c-"
+
+data: "117467fd9e03_logo.png\\\" class=\\\"absolute top-12 left-12 h"
+
+data: "-10 w-auto\\\"><div class=\\\"mt-20\\\"><div class=\\\"label mb-8\\\">"
+
+data: "PREPARED BY GOVERNANCE 360</div><h1 class=\\\"headline text-8xl mb-"
+
+data: "6\\\">Annual governance review. <br><span class=\\\"italic terracotta\\\">Navigating 2027.</span></h1><"
+
+data: "p class=\\\"text-4xl navy font-medium\\\">Maple Ridge Community Housing</p><p class=\\\"text-3xl mt"
+
+data: "-4\\\">Board meeting · December 10, 2026</p></div></section><section"
+
+data: " class=\\\"slide\\\" id=\\\"slide-2\\\"><img src=\\\"http://localhost:3011/local-files/files"
+
+data: "/1/af073cf8-22ab-4df0-930c-1"
+
+data: "17467fd9e03_logo.png\\\" class=\\\"absolute top-12 left-"
+
+data: "12 h-10 w-auto\\\"><div class=\\\"h-full flex flex-col justify-center"
+
+data: " items-center text-center\\\"><div class=\\\"label mb-12\\\">OVERALL SCORE</div><div class"
+
+data: "=\\\"relative w-[500px] h-[250px] mb-8\\\"><canvas id=\\\"gauge"
+
+data: "Chart\\\"></canvas><div class=\\\"absolute inset-0 flex flex-col items-center justify-end pb-4"
+
+data: "\\\"><span class=\\\"text-9xl font-bold navy\\\">67</span><span class=\\\"text-4xl"
+
+data: " font-semibold navy\\\">/ 100</span></div></div><h2 class=\\\"text-5xl font-bold navy mb"
+
+data: "-4\\\">Tier: Developing</h2><p class=\\\"text-3xl terracotta italic font-semibold\\\">Target: Strong"
+
+data: " (80) by Dec 2027</p></div></section><section class=\\\"slide\\\" id=\\\"slide"
+
+data: "-3\\\"><img src=\\\"http://localhost:3011/local-files/files/1/"
+
+data: "af073cf8-22ab-4df0-930c-1174"
+
+data: "67fd9e03_logo.png\\\" class=\\\"absolute top-12 left-12 h"
+
+data: "-10 w-auto\\\"><div class=\\\"mt-16\\\"><div class=\\\"label mb-8\\\">SCO"
+
+data: "RES BY AREA</div><div class=\\\"w-full h-[450px]\\\"><canvas id=\\\"barChart\\"
+
+data: "\"></canvas></div><div class=\\\"mt-6 flex justify-end px-10\\\"><span class=\\\"text"
+
+data: "-2xl font-semibold terracotta border-r-4 border-terracotta pr-4 border-dashed\\\">Target:"
+
+data: " 80</span></div></div></section><section class=\\\"slide\\\" id=\\\"slide-4\\\"><img src=\\\"http://localhost:"
+
+data: "3011/local-files/files/1/af073cf8-22ab-"
+
+data: "4df0-930c-117467fd9e03_logo.png"
+
+data: "\\\" class=\\\"absolute top-12 left-12 h-10 w-auto\\\"><div class=\\\""
+
+data: "mt-16 grid grid-cols-2 gap-12 items-center\\\"><div class=\\\"flex flex-col items"
+
+data: "-center\\\"><div class=\\\"label mb-8 w-full\\\">POLICY REGISTER</div><div class=\\\"w-[35"
+
+data: "0px] h-[350px] relative\\\"><canvas id=\\\"donutChart\\\"></canvas><div class=\\\"absolute inset-"
+
+data: "0 flex flex-col items-center justify-center\\\"><span class=\\\"text-7xl font-bold navy"
+
+data: "\\\">39%</span><span class=\\\"text-2xl font-semibold navy\\\">OVERDUE</span></div></div><"
+
+data: "p class=\\\"text-4xl navy font-bold mt-8\\\">9 of 23 policies overdue</p></div>"
+
+data: "<div class=\\\"space-y-8\\\"><div class=\\\"label\\\">MISSING POLICIES</div><div class=\\\"space"
+
+data: "-y-6\\\"><div class=\\\"flex items-start gap-4 text-3xl navy\\\"><span class=\\\"ter"
+
+data: "racotta text-4xl\\\">●</span><p>Conflict of Interest Refresh</p></div><div class=\\\"flex items-"
+
+data: "start gap-4 text-3xl navy\\\"><span class=\\\"terracotta text-4xl\\\">●</span>"
+
+data: "<p>Cybersecurity & AI Use</p></div><div class=\\\"flex items-start gap-4 text"
+
+data: "-3xl navy\\\"><span class=\\\"terracotta text-4xl\\\">●</span><p>Whistle"
+
+data: "blower Policy</p></div></div></div></div></section><section class=\\\"slide\\\" id=\\\"slide-5\\\"><img src"
+
+data: "=\\\"http://localhost:3011/local-files/files/1/af073cf8"
+
+data: "-22ab-4df0-930c-117467fd9e0"
+
+data: "3_logo.png\\\" class=\\\"absolute top-12 left-12 h-10 w-auto"
+
+data: "\\\"><div class=\\\"mt-16\\\"><div class=\\\"label mb-10\\\">TOP RECOMMENDATIONS</div>"
+
+data: "<div class=\\\"grid grid-cols-2 gap-8\\\"><div class=\\\"card p-8 border-t-["
+
+data: "6px]\\\" style=\\\"border-image: linear-gradient(90deg,#C76A3D,#243"
+
+data: "651) 1\\\"><span class=\\\"text-5xl font-bold terracotta block mb-4\\\">01"
+
+data: "</span><p class=\\\"text-3xl navy font-bold mb-2\\\">Board Skills Matrix</p><p"
+
+data: " class=\\\"text-2xl\\\">Adopt a formal matrix and structured onboarding program.</p></div><div class=\\\"card p-8 border"
+
+data: "-t-[6px]\\\" style=\\\"border-image: linear-gradient(90deg,#C76"
+
+data: "A3D,#243651) 1\\\"><span class=\\\"text-5xl font-"
+
+data: "bold terracotta block mb-4\\\">02</span><p class=\\\"text-3xl navy font-bold mb-"
+
+data: "2\\\">Bylaw Refresh</p><p class=\\\"text-2xl\\\">Modernise bylaws and the conflict-"
+
+data: "of-interest policy.</p></div><div class=\\\"card p-8 border-t-[6px]\\\""
+
+data: " style=\\\"border-image: linear-gradient(90deg,#C76A3D,#243"
+
+data: "651) 1\\\"><span class=\\\"text-5xl font-bold terracotta block mb-4\\\">"
+
+data: "03</span><p class=\\\"text-3xl navy font-bold mb-2\\\">Risk Register</p><"
+
+data: "p class=\\\"text-2xl\\\">Create a register reviewed quarterly by Property & Risk.</p></div><div class"
+
+data: "=\\\"card p-8 border-t-[6px]\\\" style=\\\"border-image: linear-gradient(9"
+
+data: "0deg,#C76A3D,#243651) 1\\\"><span class=\\\""
+
+data: "text-5xl font-bold terracotta block mb-4\\\">04</span><p class=\\\"text-3xl navy font-bold mb"
+
+: ping
+
+data: "-2\\\">AI & Data Policy</p><p class=\\\"text-2xl\\\">Establish clear guidelines for staff and directors.</"
+
+data: "p></div></div></div></section><section class=\\\"slide flex flex-col justify-center\\\" id=\\\"slide-6"
+
+data: "\\\"><img src=\\\"http://localhost:3011/local-files/files/1/af0"
+
+data: "73cf8-22ab-4df0-930c-117467"
+
+data: "fd9e03_logo.png\\\" class=\\\"absolute top-12 left-12 h-1"
+
+data: "0 w-auto\\\"><div class=\\\"mt-10\\\"><h1 class=\\\"headline text-7xl mb-12\\\">"
+
+data: "Practical, not theoretical. <br><span class=\\\"italic terracotta\\\">Decision-ready by 2027."
+
+data: "</span></h1><div class=\\\"grid grid-cols-3 gap-8 mb-20\\\"><div class=\\\""
+
+data: "border-l-4 border-terracotta pl-6\\\"><div class=\\\"label text-xl\\\">PH"
+
+data: "ASE 1: Q1</div><p class=\\\"text-3xl navy font-bold\\\">Foundations</p></div>"
+
+data: "<div class=\\\"border-l-4 border-terracotta pl-6\\\"><div class=\\\"label text"
+
+data: "-xl\\\">PHASE 2: Q2-Q3</div><p class=\\\"text-3xl navy font"
+
+data: "-bold\\\">Policies & Risk</p></div><div class=\\\"border-l-4 border-terracotta"
+
+data: " pl-6\\\"><div class=\\\"label text-xl\\\">PHASE 3: Q4</div><p class"
+
+data: "=\\\"text-3xl navy font-bold\\\">Review</p></div></div><footer class=\\\"absolute bottom-1"
+
+data: "2 left-12 right-12 flex justify-between items-end\\\"><p class=\\\"text-2xl navy"
+
+data: " font-semibold\\\">Strong governance today. <span class=\\\"terracotta italic\\\">Navigating tomorrow.</span></p><"
+
+data: "p class=\\\"text-xl text-gray-400\\\">Sample prepared with fictional data</p></footer></div></section></main><"
+
+data: "script>function initCharts(){if(typeof Chart==='undefined'){setTimeout(initCharts,100);return}"
+
+data: "Chart.defaults.font.size=24;Chart.defaults.font.family=\\\"'Inter', sans-serif\\\";Chart.defaults"
+
+data: ".color='#6B7280';new Chart(document.getElementById('gaugeChart'),{type:'doughnut',data"
+
+data: ":{datasets:[{data:[67,33],backgroundColor:['#C76A3D','#E5E7EB'],"
+
+data: "borderWidth:0,circumference:180,rotation:270}]},options:{responsive:true,maintainAspectRatio:"
+
+data: "false,plugins:{legend:{display:false},tooltip:{enabled:false}},cutout:'80%'}});new Chart("
+
+data: "document.getElementById('barChart'),{type:'bar',data:{labels:['Board structure','Policies & bylaws','"
+
+data: "Risk oversight','Committee effectiveness','Director onboarding','Meeting practices'],datasets:[{data:[82,64,5"
+
+data: "8,76,49,71],backgroundColor:'#C76A3D',borderRadius:6,barThickness:4"
+
+data: "0}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},"
+
+data: "scales:{x:{max:100,grid:{display:false},ticks:{stepSize:20}},y:{grid:{"
+
+data: "display:false},ticks:{color:'#243651',font:{weight:'bold'}}}}}});new Chart(document.getElementById"
+
+data: "('donutChart'),{type:'doughnut',data:{labels:['Overdue','Current'],datasets:[{data:["
+
+data: "39,61],backgroundColor:['#C76A3D','#243651'],borderWidth:0}]},"
+
+data: "options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},cutout:'75%'"
+
+data: "}})}initCharts()</script></body></html>\", \"edits\": [], \"final_message\": \"I'"
+
+data: "ve completed the 6-slide Governance Review deck for Maple Ridge Community Housing. It features your brand's signature terracotta"
+
+data: " italic headlines, navy key text, and the premium 'Practical, Not Theoretical' aesthetic. I included the requested data visualizations for"
+
+data: " the governance scores and policy register using Chart.js.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"10","prompt":"Create a 6-slide GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\nBRANDING: Governance 360 brand. Logo http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png top-left on every slide. Page BG #FAFBFC. Navy/Terracotta/Italic signatures.\nSLIDES:\n1. Cover: 'Annual governance review. *Navigating 2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge. Tier: 'Developing → target Strong (80) by Dec 2027'.\n3. 'Scores by area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add dashed line at 80.\n4. 'Policy register': Big '9 of 23 overdue' with 39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\n5. 'Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict policy, 3) Risk register, 4) AI/Data policy.\n6. Closing: 'Practical, not theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations, Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.","model":"Cocktail","userPromptId":9,"datetime":"2026-12-01T13:36:03.321Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/0dbf64cd-067d-4d09-b0f2-1d21a6d68770_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page responsive BOARD PORTAL home page for 'Maple Ridge Community Housing'. \nBRANDING:\n- Logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png (30-40px tall).\n- Colors: Navy #243651 (headings), Terracotta #C76A3D (accents/buttons), Light Terracotta #F6E9E2 (badges), Page BG #FAFBFC, Body #6B7280.\n- Typography: Headlines Inter 700 Navy, tight. The LAST phrase MUST be in Inter 700 ITALIC Terracotta (e.g., 'Your December package is ready.'). Small labels Inter 600 UPPERCASE with 0.12em letter-spacing and a ● terracotta dot.\n- Buttons: Terracotta #C76A3D with white Inter 600 text, 6px radius, and a → arrow.\n- Cards: White #FFFFFF, 1px #E5E7EB border, 12px radius, soft shadow. Some with 3px terracotta-to-navy top border gradient.\nSTRUCTURE:\n- Header: White. Client name + 'BOARD PORTAL' label. Links: Meetings, Policies, Committees, Directors. Button: 'Open board package →'.\n- Hero: Left side has headline 'Welcome, directors. *Your December package is ready.*', meeting date 'Thursday, December 10 · 6:00 pm · Hybrid', and two buttons. Right side has 'NEXT MEETING' card with a 9-day countdown, quorum 5 of 9, and RSVP status pills.\n- Stats Row: 3 cards showing 'Policies due for review: 9 of 23' (with progress ring), 'Governance score: 67 / 100 · Developing', and 'Action items open: 6'.\n- Committees: List of the 4 committees (Finance & Audit; Governance & Nominating; Property & Risk; Tenant Relations) with placeholders for chair initials and dates.\n- Footer: 'Governance by Governance 360' with logo and 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready BOARD MEETING PACKAGE (US Letter) for 'Maple Ridge Community Housing'.\nBRANDING: Match Governance 360 brand exactly. Use logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png. Headlines: Inter 700 Navy with last phrase in Inter 700 Italic Terracotta.\nPAGE 1 (Cover):\n- Logo top-left; label '● BOARD MEETING PACKAGE' top-right.\n- Title: 'Maple Ridge Community Housing' (Navy) with '*Board of Directors — December 10, 2026*' (Italic Terracotta) below.\n- Details Card: Date (Dec 10, 2026), Time (6:00–8:00 pm), Location (Board Room, 220 King St + hybrid), Quorum (5 of 9). Package contents list: Agenda, Minutes, CEO report, Q3 financials, 2027 budget, Governance review, Succession plan.\n- 'Decisions requested' box with terracotta-to-navy top border: Approve consent agenda; approve 2027 budget; accept governance review.\nPAGE 2 (Agenda):\n- Timed agenda table (9 items): 1. Call to order (6:00), 2. Approval (6:05), 3. Consent (6:10), 4. CEO (6:20), 5. Financials/Budget (6:40), 6. Gov review (7:10), 7. Succession (7:35), 8. In-camera (7:50), 9. Adjournment (8:00).\n- Use Terracotta pills for 'For decision' items.\n- 'Governance note' box about consent agenda.\n- Footer: 'Prepared with Governance 360 · Strong governance today. Navigating tomorrow.' + 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\nBRANDING: Governance 360 brand. Logo http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png top-left on every slide. Page BG #FAFBFC. Navy/Terracotta/Italic signatures.\nSLIDES:\n1. Cover: 'Annual governance review. *Navigating 2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge. Tier: 'Developing → target Strong (80) by Dec 2027'.\n3. 'Scores by area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add dashed line at 80.\n4. 'Policy register': Big '9 of 23 overdue' with 39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\n5. 'Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict policy, 3) Risk register, 4) AI/Data policy.\n6. Closing: 'Practical, not theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations, Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":9,"interactionId":36,"_toolMetadata":{"durationMs":18438,"modelVersion":"gemini-3-flash-preview","responseId":"Q80Oa_r3Hbzg0_gP6LCXuAw","promptTokenCount":10219,"candidatesTokenCount":3250,"totalTokenCount":13469,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":25,"type":"presentations","project":"maple_ridge_governance_kit","version":1,"entry":"governance_review_deck.html","files":["governance_review_deck.html"],"chatId":10,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T13:36:21.886Z","updatedAt":"2026-12-01T13:36:21.886Z"}}
+
+event: end
+data: {}
+

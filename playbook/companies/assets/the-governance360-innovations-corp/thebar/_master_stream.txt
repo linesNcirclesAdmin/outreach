@@ -1,0 +1,137 @@
+data: {"interaction_started":35}
+
+data: "{\n \"blocks\": [\n  {\n   \"type\": \""
+
+data: "markdown\",\n   \"content\": \"I've started building your brand-aligned suite for Maple Ridge Community Housing. \\"
+
+data: "n\\nI am creating the **Board Portal**, the **Meeting Package** document, and the **Governance Review** presentation simultaneously,"
+
+data: " ensuring they all feature the Governance 360 signature typography, colors, and premium look. I'm using your logo"
+
+data: " and following the detailed data points you provided for the December 10th meeting and the review findings.\"\n  }\n ],\n \"chatTitle\": \"Governance 360: Maple Ridge Portal & Review\",\n \"projectName\": \"maple_ridge_gover"
+
+data: "nance_kit\",\n \"executionPlan\": {\n  \"TYPE\": \"SEQUENTIAL\",\n  \"EXECUTION\": [\n   {"
+
+data: "\n    \"TYPE\": \"PARALLEL\",\n    \"TOOLS\": [\n     {\n      \"name\":"
+
+data: " \"website_builder\",\n      \"prompt\": \"Create a one-page responsive BOARD PORTAL home page for '"
+
+data: "Maple Ridge Community Housing'. \\nBRANDING:\\n- Logo: http://localhost:3011/local-"
+
+data: "files/files/1/af073cf8-22ab-4df0-930"
+
+data: "c-117467fd9e03_logo.png (30-40px"
+
+data: " tall).\\n- Colors: Navy #243651 (headings), Terracotta #C76A"
+
+data: "3D (accents/buttons), Light Terracotta #F6E9E2 (badges), Page BG #FAFBFC,"
+
+data: " Body #6B7280.\\n- Typography: Headlines Inter 700 Navy, tight. The"
+
+data: " LAST phrase MUST be in Inter 700 ITALIC Terracotta (e.g., 'Your December package is ready.')."
+
+data: " Small labels Inter 600 UPPERCASE with 0.12em letter-spacing and a ● terracotta dot.\\n"
+
+data: "- Buttons: Terracotta #C76A3D with white Inter 600 text, 6px"
+
+data: " radius, and a → arrow.\\n- Cards: White #FFFFFF, 1px #E5E7EB border"
+
+data: ", 12px radius, soft shadow. Some with 3px terracotta-to-navy top border gradient.\\nSTRUCTURE"
+
+data: ":\\n- Header: White. Client name + 'BOARD PORTAL' label. Links: Meetings, Policies, Committees,"
+
+data: " Directors. Button: 'Open board package →'.\\n- Hero: Left side has headline 'Welcome, directors."
+
+data: " *Your December package is ready.*', meeting date 'Thursday, December 10 · 6:00 pm · Hybrid', and"
+
+data: " two buttons. Right side has 'NEXT MEETING' card with a 9-day countdown, quorum 5 of 9"
+
+data: ", and RSVP status pills.\\n- Stats Row: 3 cards showing 'Policies due for review: 9 of "
+
+data: "23' (with progress ring), 'Governance score: 67 / 100 · Developing', and 'Action items open"
+
+data: ": 6'.\\n- Committees: List of the 4 committees (Finance & Audit; Governance & Nominating"
+
+data: "; Property & Risk; Tenant Relations) with placeholders for chair initials and dates.\\n- Footer: 'Governance by Governance 36"
+
+data: "0' with logo and 'Sample prepared with fictional data'.\",\n      \"project\": \"maple_ridge_"
+
+data: "governance_kit\"\n     },\n     {\n      \"name\": \"document_writer_tool\",\n      \"prompt\": \"Create a 2-page print-ready BOARD MEETING PACKAGE (US Letter) for 'Maple Ridge Community Housing"
+
+data: "'.\\nBRANDING: Match Governance 360 brand exactly. Use logo: http://localhost:30"
+
+data: "11/local-files/files/1/af073cf8-22ab-4df"
+
+data: "0-930c-117467fd9e03_logo.png. Headlines"
+
+data: ": Inter 700 Navy with last phrase in Inter 700 Italic Terracotta.\\nPAGE 1 (Cover):\\"
+
+data: "n- Logo top-left; label '● BOARD MEETING PACKAGE' top-right.\\n- Title: 'Maple"
+
+data: " Ridge Community Housing' (Navy) with '*Board of Directors — December 10, 2026*'"
+
+data: " (Italic Terracotta) below.\\n- Details Card: Date (Dec 10, 2026),"
+
+data: " Time (6:00–8:00 pm), Location (Board Room, 220 King St + hybrid"
+
+data: "), Quorum (5 of 9). Package contents list: Agenda, Minutes, CEO report, Q3 financials, "
+
+data: "2027 budget, Governance review, Succession plan.\\n- 'Decisions requested' box with terracotta-to-navy top"
+
+data: " border: Approve consent agenda; approve 2027 budget; accept governance review.\\nPAGE 2 (Agenda"
+
+data: "):\\n- Timed agenda table (9 items): 1. Call to order (6:00), 2. Approval (6"
+
+data: ":05), 3. Consent (6:10), 4. CEO (6:20), "
+
+data: "5. Financials/Budget (6:40), 6. Gov review (7:10), 7. Succession (7"
+
+data: ":35), 8. In-camera (7:50), 9. Adjournment (8"
+
+data: ":00).\\n- Use Terracotta pills for 'For decision' items.\\n- 'Governance note' box about consent agenda.\\"
+
+data: "n- Footer: 'Prepared with Governance 360 · Strong governance today. Navigating tomorrow.' + 'Sample prepared with fictional data"
+
+data: "'.\",\n      \"project\": \"maple_ridge_governance_kit\"\n     },\n     {"
+
+data: "\n      \"name\": \"presentation_maker_tool\",\n      \"prompt\": \"Create a 6-slide"
+
+data: " GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\\nBRANDING: Governance"
+
+data: " 360 brand. Logo http://localhost:3011/local-files/files/1/"
+
+data: "af073cf8-22ab-4df0-930c-1174"
+
+data: "67fd9e03_logo.png top-left on every slide. Page BG #FAFBFC"
+
+data: ". Navy/Terracotta/Italic signatures.\\nSLIDES:\\n1. Cover: 'Annual governance review. *Navigating "
+
+data: "2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\\"
+
+data: "n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge."
+
+data: " Tier: 'Developing → target Strong (80) by Dec 2027'.\\n3. 'Scores by"
+
+data: " area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk"
+
+data: " oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add"
+
+data: " dashed line at 80.\\n4. 'Policy register': Big '9 of 23 overdue' with "
+
+data: "39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\\n5. '"
+
+data: "Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict"
+
+data: " policy, 3) Risk register, 4) AI/Data policy.\\n6. Closing: 'Practical, not"
+
+data: " theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations"
+
+data: ", Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.\",\n      \"project\": \"maple_ridge"
+
+data: "_governance_kit\"\n     }\n    ]\n   }\n  ]\n }\n} "
+
+data: {"stop_reason":"end_of_stream","message":{"type":"USER","chatId":"10","prompt":"I'm part of Governance 360, a board governance, compliance and corporate secretarial advisory firm in London, Ontario (Canada · UK · Asia). Our line is \"Strong governance today. Navigating tomorrow.\" We \"advise boards, founders, and not-for-profits on governance, compliance, and corporate secretarial work that keeps organisations structured, compliant, and decision-ready.\" We're \"Practical, Not Theoretical\", and we run the free \"Governance 360 Health Check\". I've attached our logo (logo.png) and a screenshot of our homepage (homepage.jpg) so you can match our look exactly.\n\nMake THREE things at the same time, all in our brand, for our client \"Maple Ridge Community Housing\" (a fictional not-for-profit housing provider in Ontario with a 9-member volunteer board; all details below are fictional sample data):\n1) a website: a one-page BOARD PORTAL home page for the client's directors\n2) a document: a 2-page BOARD MEETING PACKAGE cover + agenda for the December 2026 board meeting\n3) a presentation: a 6-slide GOVERNANCE REVIEW deck presenting our annual governance review findings to their board\n\n=== OUR BRAND (use these exact values in all three) ===\n- Look: calm, premium, trustworthy, lots of white space, like our homepage. Page background #FAFBFC; cards white #FFFFFF with a 1px #E5E7EB border, 12px radius and a very soft shadow; feature cards may have a 3px terracotta-to-navy top border (linear-gradient(90deg,#C76A3D,#243651)).\n- Colours: navy #243651 for headings and key text; body text #6B7280; terracotta #C76A3D as the accent (buttons, italic accent words, icons, chart series 1); navy as chart series 2; light terracotta tint #F6E9E2 for badges and highlights; hairlines #E5E7EB.\n- Signature typography: headlines in 'Inter' 700, navy, large and tight, where the LAST phrase is set in Inter 700 ITALIC in terracotta — exactly like our hero \"Strong governance today. *Navigating tomorrow.*\". Body 'Inter' 400. Small labels in Inter 600 UPPERCASE with 0.12em letter-spacing, often preceded by a small terracotta dot (like \"● GOVERNANCE 360 HEALTH CHECK\").\n- Buttons: solid terracotta #C76A3D with white Inter 600 text, 6px radius, and a → arrow (like \"Speak with an expert →\"); secondary: white with a 1px #E5E7EB border and navy text.\n- Icons: thin-line terracotta icons (checkbox, clock, document) like our Health Check card.\n- LOGO: use the attached logo.png image file itself as an <img> (its uploaded URL), 30-40px tall, width auto. Never redraw, recolour or replace it.\n- Voice: precise, reassuring, practical. Echo: \"Strong governance today. Navigating tomorrow.\", \"structured, compliant, and decision-ready\", \"Practical, Not Theoretical\", \"From frameworks to filings and board operations\".\n- Quality: production quality, like real advisory deliverables. No lorem ipsum, no placeholder boxes, no stock photos, no external images other than our logo. Charts/graphics in inline SVG or Chart.js from cdn.jsdelivr.net using the exact details below. Readable even as a small thumbnail. Put a small grey line \"Sample prepared with fictional data\" in each footer.\n\n=== THE DETAILS (fictional) ===\nClient: Maple Ridge Community Housing, a not-for-profit with 412 housing units, a 9-member board, 4 committees (Finance & Audit; Governance & Nominating; Property & Risk; Tenant Relations).\nBoard meeting: Thursday, December 10, 2026, 6:00–8:00 pm, hybrid (Board Room, 220 King St + video link). Quorum: 5 of 9.\nAgenda: 1. Call to order & land acknowledgement (6:00) · 2. Approval of agenda (6:05) · 3. Consent agenda — minutes of Oct 15, committee reports (6:10) · 4. CEO report (6:20) · 5. Q3 financial statements & 2027 budget — for approval (6:40) · 6. Governance review findings — Governance 360 (7:10) · 7. Board succession & 2027 recruitment plan (7:35) · 8. In-camera session (7:50) · 9. Adjournment (8:00).\nGovernance review scores (0-100): Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Overall 67 (\"Developing\" tier; target 80 \"Strong\" by Dec 2027).\nPolicy register: 23 policies, 9 overdue for review (39%), 3 missing (conflict of interest refresh, cybersecurity & AI use, whistleblower).\nTop recommendations: 1) adopt a board skills matrix and onboarding program; 2) refresh bylaws and the conflict-of-interest policy; 3) create a risk register reviewed quarterly by Property & Risk; 4) adopt an AI use & data policy for staff and directors.\n\n=== 1) WEBSITE: BOARD PORTAL HOME (desktop-first at 1440px, responsive, Tailwind from CDN) ===\nA board portal Governance 360 set up for the client (footer credit \"Governance by Governance 360\" with our logo).\n- Header: white, client name \"Maple Ridge Community Housing\" + small label \"BOARD PORTAL\", links (Meetings, Policies, Committees, Directors), terracotta button \"Open board package →\".\n- Hero (above the fold): left, headline \"Welcome, directors. *Your December package is ready.*\" (italic terracotta last phrase), line \"Thursday, December 10 · 6:00 pm · Hybrid\" and two buttons; right, a card \"NEXT MEETING\" with the date, a countdown \"9 days\", quorum 5 of 9, and RSVP status (7 attending, 1 regrets, 1 pending) as small terracotta/navy pills.\n- A row of 3 cards: \"Policies due for review: 9 of 23\" with a small terracotta progress ring; \"Governance score: 67 / 100 · Developing\"; \"Action items open: 6\".\n- \"Committees\" list: the 4 committees with chair initials and next meeting date.\n- Footer: \"Governance by Governance 360\" with our logo, and the sample line.\n\n=== 2) DOCUMENT: BOARD MEETING PACKAGE — COVER + AGENDA (US Letter portrait, print-ready, exactly 2 pages, 0.75in margins) ===\nPage 1 (cover):\n- Our logo small top-left; top-right label \"● BOARD MEETING PACKAGE\".\n- Big title \"Maple Ridge Community Housing\" in navy Inter 700 with \"*Board of Directors — December 10, 2026*\" in italic terracotta beneath.\n- A details card: date, time, location/hybrid link, quorum, package contents list (Agenda; Minutes Oct 15; CEO report; Q3 financials; 2027 budget; Governance review summary; Succession plan).\n- A \"Decisions requested\" box with terracotta top border: approve consent agenda; approve 2027 budget; accept governance review and approve the 12-month action plan.\nPage 2 (agenda):\n- \"Agenda\" heading, then a clean timed agenda table: # · Time · Item · Lead · Action (For information / For discussion / For decision), using the 9 items above; \"For decision\" items marked with a terracotta pill.\n- A short \"Governance note\" box from Governance 360 about the consent agenda and conflict-of-interest declarations at the start of the meeting.\n- Footer: \"Prepared with Governance 360 · Strong governance today. Navigating tomorrow.\" and the sample line.\n\n=== 3) PRESENTATION: GOVERNANCE REVIEW (16:9, 6 slides, light slides on #FAFBFC; logo top-left on every slide) ===\n1. Cover: \"Annual governance review. *Navigating 2027.*\" (italic terracotta), \"Maple Ridge Community Housing · Board meeting, December 10, 2026\", small label \"● PREPARED BY GOVERNANCE 360\".\n2. \"Where you stand\": a big score \"67 / 100\" with a semicircle gauge (terracotta fill) and the tier \"Developing → target Strong (80) by Dec 2027\".\n3. \"Scores by area\": a horizontal bar chart of the 6 area scores (terracotta bars, navy labels, a dashed target line at 80). Keep it fully inside the slide with generous margins.\n4. \"Policy register\": a big \"9 of 23 overdue\" with a donut chart (39%), and the 3 missing policies listed with terracotta warning dots.\n5. \"Our recommendations\": the 4 recommendations as numbered cards with a terracotta-to-navy top border.\n6. Closing: \"Practical, not theoretical. *Decision-ready by 2027.*\", the 12-month action plan in 3 phases (Q1 foundations · Q2-Q3 policies & risk · Q4 review), and the sample line small at the bottom right.","model":"Cocktail","datetime":"2026-12-01T13:35:54.903Z","context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/0dbf64cd-067d-4d09-b0f2-1d21a6d68770_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page responsive BOARD PORTAL home page for 'Maple Ridge Community Housing'. \nBRANDING:\n- Logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png (30-40px tall).\n- Colors: Navy #243651 (headings), Terracotta #C76A3D (accents/buttons), Light Terracotta #F6E9E2 (badges), Page BG #FAFBFC, Body #6B7280.\n- Typography: Headlines Inter 700 Navy, tight. The LAST phrase MUST be in Inter 700 ITALIC Terracotta (e.g., 'Your December package is ready.'). Small labels Inter 600 UPPERCASE with 0.12em letter-spacing and a ● terracotta dot.\n- Buttons: Terracotta #C76A3D with white Inter 600 text, 6px radius, and a → arrow.\n- Cards: White #FFFFFF, 1px #E5E7EB border, 12px radius, soft shadow. Some with 3px terracotta-to-navy top border gradient.\nSTRUCTURE:\n- Header: White. Client name + 'BOARD PORTAL' label. Links: Meetings, Policies, Committees, Directors. Button: 'Open board package →'.\n- Hero: Left side has headline 'Welcome, directors. *Your December package is ready.*', meeting date 'Thursday, December 10 · 6:00 pm · Hybrid', and two buttons. Right side has 'NEXT MEETING' card with a 9-day countdown, quorum 5 of 9, and RSVP status pills.\n- Stats Row: 3 cards showing 'Policies due for review: 9 of 23' (with progress ring), 'Governance score: 67 / 100 · Developing', and 'Action items open: 6'.\n- Committees: List of the 4 committees (Finance & Audit; Governance & Nominating; Property & Risk; Tenant Relations) with placeholders for chair initials and dates.\n- Footer: 'Governance by Governance 360' with logo and 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready BOARD MEETING PACKAGE (US Letter) for 'Maple Ridge Community Housing'.\nBRANDING: Match Governance 360 brand exactly. Use logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png. Headlines: Inter 700 Navy with last phrase in Inter 700 Italic Terracotta.\nPAGE 1 (Cover):\n- Logo top-left; label '● BOARD MEETING PACKAGE' top-right.\n- Title: 'Maple Ridge Community Housing' (Navy) with '*Board of Directors — December 10, 2026*' (Italic Terracotta) below.\n- Details Card: Date (Dec 10, 2026), Time (6:00–8:00 pm), Location (Board Room, 220 King St + hybrid), Quorum (5 of 9). Package contents list: Agenda, Minutes, CEO report, Q3 financials, 2027 budget, Governance review, Succession plan.\n- 'Decisions requested' box with terracotta-to-navy top border: Approve consent agenda; approve 2027 budget; accept governance review.\nPAGE 2 (Agenda):\n- Timed agenda table (9 items): 1. Call to order (6:00), 2. Approval (6:05), 3. Consent (6:10), 4. CEO (6:20), 5. Financials/Budget (6:40), 6. Gov review (7:10), 7. Succession (7:35), 8. In-camera (7:50), 9. Adjournment (8:00).\n- Use Terracotta pills for 'For decision' items.\n- 'Governance note' box about consent agenda.\n- Footer: 'Prepared with Governance 360 · Strong governance today. Navigating tomorrow.' + 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\nBRANDING: Governance 360 brand. Logo http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png top-left on every slide. Page BG #FAFBFC. Navy/Terracotta/Italic signatures.\nSLIDES:\n1. Cover: 'Annual governance review. *Navigating 2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge. Tier: 'Developing → target Strong (80) by Dec 2027'.\n3. 'Scores by area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add dashed line at 80.\n4. 'Policy register': Big '9 of 23 overdue' with 39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\n5. 'Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict policy, 3) Risk register, 4) AI/Data policy.\n6. Closing: 'Practical, not theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations, Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"_plan":{"planId":"pro","planName":"Pro","credits":{"left":3500,"renewsOn":"2026-12-30T04:59:59.999Z"},"window":null,"windows":{"free":{"requests":2,"hours":5}},"plans":[{"id":"free","name":"Free","features":["Limited usage per month","Access to the Juice and Cocktail models","Limited access to the Elixir model","Chat and browsing","Files saved locally","Use desktop browser","Free publishing to our website"]},{"id":"plus","name":"Plus","features":["Everything in Free","1,500 credits per month","Unlimited access to the Elixir model","Unlimited edits within the same context","Standard support"]},{"id":"pro","name":"Pro","features":["Everything in Plus","3,500 credits per month","Adds the Exotic model, our most capable","Priority support","Early access to beta features"]},{"id":"enterprise","name":"Enterprise","features":["Custom credits and model access","On-premise deployment","Custom data retention policies","Custom legal terms","Dedicated account manager","24/7 premium support"]}],"tools":[]},"promptId":9,"userPromptId":9,"interactionId":35,"_chatCreations":[],"output":{"blocks":[{"type":"markdown","content":"I've started building your brand-aligned suite for Maple Ridge Community Housing. \n\nI am creating the **Board Portal**, the **Meeting Package** document, and the **Governance Review** presentation simultaneously, ensuring they all feature the Governance 360 signature typography, colors, and premium look. I'm using your logo and following the detailed data points you provided for the December 10th meeting and the review findings."}],"chatTitle":"Governance 360: Maple Ridge Portal & Review","projectName":"maple_ridge_governance_kit","executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page responsive BOARD PORTAL home page for 'Maple Ridge Community Housing'. \nBRANDING:\n- Logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png (30-40px tall).\n- Colors: Navy #243651 (headings), Terracotta #C76A3D (accents/buttons), Light Terracotta #F6E9E2 (badges), Page BG #FAFBFC, Body #6B7280.\n- Typography: Headlines Inter 700 Navy, tight. The LAST phrase MUST be in Inter 700 ITALIC Terracotta (e.g., 'Your December package is ready.'). Small labels Inter 600 UPPERCASE with 0.12em letter-spacing and a ● terracotta dot.\n- Buttons: Terracotta #C76A3D with white Inter 600 text, 6px radius, and a → arrow.\n- Cards: White #FFFFFF, 1px #E5E7EB border, 12px radius, soft shadow. Some with 3px terracotta-to-navy top border gradient.\nSTRUCTURE:\n- Header: White. Client name + 'BOARD PORTAL' label. Links: Meetings, Policies, Committees, Directors. Button: 'Open board package →'.\n- Hero: Left side has headline 'Welcome, directors. *Your December package is ready.*', meeting date 'Thursday, December 10 · 6:00 pm · Hybrid', and two buttons. Right side has 'NEXT MEETING' card with a 9-day countdown, quorum 5 of 9, and RSVP status pills.\n- Stats Row: 3 cards showing 'Policies due for review: 9 of 23' (with progress ring), 'Governance score: 67 / 100 · Developing', and 'Action items open: 6'.\n- Committees: List of the 4 committees (Finance & Audit; Governance & Nominating; Property & Risk; Tenant Relations) with placeholders for chair initials and dates.\n- Footer: 'Governance by Governance 360' with logo and 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready BOARD MEETING PACKAGE (US Letter) for 'Maple Ridge Community Housing'.\nBRANDING: Match Governance 360 brand exactly. Use logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png. Headlines: Inter 700 Navy with last phrase in Inter 700 Italic Terracotta.\nPAGE 1 (Cover):\n- Logo top-left; label '● BOARD MEETING PACKAGE' top-right.\n- Title: 'Maple Ridge Community Housing' (Navy) with '*Board of Directors — December 10, 2026*' (Italic Terracotta) below.\n- Details Card: Date (Dec 10, 2026), Time (6:00–8:00 pm), Location (Board Room, 220 King St + hybrid), Quorum (5 of 9). Package contents list: Agenda, Minutes, CEO report, Q3 financials, 2027 budget, Governance review, Succession plan.\n- 'Decisions requested' box with terracotta-to-navy top border: Approve consent agenda; approve 2027 budget; accept governance review.\nPAGE 2 (Agenda):\n- Timed agenda table (9 items): 1. Call to order (6:00), 2. Approval (6:05), 3. Consent (6:10), 4. CEO (6:20), 5. Financials/Budget (6:40), 6. Gov review (7:10), 7. Succession (7:35), 8. In-camera (7:50), 9. Adjournment (8:00).\n- Use Terracotta pills for 'For decision' items.\n- 'Governance note' box about consent agenda.\n- Footer: 'Prepared with Governance 360 · Strong governance today. Navigating tomorrow.' + 'Sample prepared with fictional data'.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\nBRANDING: Governance 360 brand. Logo http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png top-left on every slide. Page BG #FAFBFC. Navy/Terracotta/Italic signatures.\nSLIDES:\n1. Cover: 'Annual governance review. *Navigating 2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge. Tier: 'Developing → target Strong (80) by Dec 2027'.\n3. 'Scores by area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add dashed line at 80.\n4. 'Policy register': Big '9 of 23 overdue' with 39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\n5. 'Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict policy, 3) Risk register, 4) AI/Data policy.\n6. Closing: 'Practical, not theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations, Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.","project":"maple_ridge_governance_kit","stream":true,"run_on_server":false}]}]}},"_toolMetadata":{"durationMs":8147,"modelVersion":"gemini-3-flash-preview","responseId":"O80Oa8nmEPvNytMPiYjd4AE","promptTokenCount":13704,"candidatesTokenCount":1696,"totalTokenCount":15400,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+event: end
+data: {}
+

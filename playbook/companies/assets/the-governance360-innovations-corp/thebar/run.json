@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "10",
+  "userPromptId": 9,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/0dbf64cd-067d-4d09-b0f2-1d21a6d68770_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page responsive BOARD PORTAL home page for 'Maple Ridge Community Housing'. \nBRANDING:\n- Logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png (30-40px tall).\n- Colors: Navy #243651 (headings), Terracotta #C76A3D (accents/buttons), Light Terracotta #F6E9E2 (badges), Page BG #FAFBFC, Body #6B7280.\n- Typography: Headlines Inter 700 Navy, tight. The LAST phrase MUST be in Inter 700 ITALIC Terracotta (e.g., 'Your December package is ready.'). Small labels Inter 600 UPPERCASE with 0.12em letter-spacing and a ● terracotta dot.\n- Buttons: Terracotta #C76A3D with white Inter 600 text, 6px radius, and a → arrow.\n- Cards: White #FFFFFF, 1px #E5E7EB border, 12px radius, soft shadow. Some with 3px terracotta-to-navy top border gradient.\nSTRUCTURE:\n- Header: White. Client name + 'BOARD PORTAL' label. Links: Meetings, Policies, Committees, Directors. Button: 'Open board package →'.\n- Hero: Left side has headline 'Welcome, directors. *Your December package is ready.*', meeting date 'Thursday, December 10 · 6:00 pm · Hybrid', and two buttons. Right side has 'NEXT MEETING' card with a 9-day countdown, quorum 5 of 9, and RSVP status pills.\n- Stats Row: 3 cards showing 'Policies due for review: 9 of 23' (with progress ring), 'Governance score: 67 / 100 · Developing', and 'Action items open: 6'.\n- Committees: List of the 4 committees (Finance & Audit; Governance & Nominating; Property & Risk; Tenant Relations) with placeholders for chair initials and dates.\n- Footer: 'Governance by Governance 360' with logo and 'Sample prepared with fictional data'.",
+            "project": "maple_ridge_governance_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready BOARD MEETING PACKAGE (US Letter) for 'Maple Ridge Community Housing'.\nBRANDING: Match Governance 360 brand exactly. Use logo: http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png. Headlines: Inter 700 Navy with last phrase in Inter 700 Italic Terracotta.\nPAGE 1 (Cover):\n- Logo top-left; label '● BOARD MEETING PACKAGE' top-right.\n- Title: 'Maple Ridge Community Housing' (Navy) with '*Board of Directors — December 10, 2026*' (Italic Terracotta) below.\n- Details Card: Date (Dec 10, 2026), Time (6:00–8:00 pm), Location (Board Room, 220 King St + hybrid), Quorum (5 of 9). Package contents list: Agenda, Minutes, CEO report, Q3 financials, 2027 budget, Governance review, Succession plan.\n- 'Decisions requested' box with terracotta-to-navy top border: Approve consent agenda; approve 2027 budget; accept governance review.\nPAGE 2 (Agenda):\n- Timed agenda table (9 items): 1. Call to order (6:00), 2. Approval (6:05), 3. Consent (6:10), 4. CEO (6:20), 5. Financials/Budget (6:40), 6. Gov review (7:10), 7. Succession (7:35), 8. In-camera (7:50), 9. Adjournment (8:00).\n- Use Terracotta pills for 'For decision' items.\n- 'Governance note' box about consent agenda.\n- Footer: 'Prepared with Governance 360 · Strong governance today. Navigating tomorrow.' + 'Sample prepared with fictional data'.",
+            "project": "maple_ridge_governance_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide GOVERNANCE REVIEW deck (16:9) for 'Maple Ridge Community Housing'.\nBRANDING: Governance 360 brand. Logo http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png top-left on every slide. Page BG #FAFBFC. Navy/Terracotta/Italic signatures.\nSLIDES:\n1. Cover: 'Annual governance review. *Navigating 2027.*', meeting details, '● PREPARED BY GOVERNANCE 360'.\n2. 'Where you stand': Big score '67 / 100' with terracotta semicircle gauge. Tier: 'Developing → target Strong (80) by Dec 2027'.\n3. 'Scores by area': Horizontal bar chart (Terracotta bars) for: Board structure 82; Policies & bylaws 64; Risk oversight 58; Committee effectiveness 76; Director onboarding 49; Meeting practices 71. Add dashed line at 80.\n4. 'Policy register': Big '9 of 23 overdue' with 39% donut chart. List 3 missing policies: conflict of interest refresh, cybersecurity & AI use, whistleblower.\n5. 'Our recommendations': 4 cards with gradient top borders: 1) Board skills matrix, 2) Refresh bylaws/conflict policy, 3) Risk register, 4) AI/Data policy.\n6. Closing: 'Practical, not theoretical. *Decision-ready by 2027.*'. 12-month plan: Q1 Foundations, Q2-Q3 Policies/Risk, Q4 Review. Sample disclaimer in footer.",
+            "project": "maple_ridge_governance_kit",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "maple_ridge_governance_kit",
+  "results": [
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 24,
+        "project": "maple_ridge_governance_kit",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "governance_review_deck.html"
+      ],
+      "creation": {
+        "id": 25,
+        "project": "maple_ridge_governance_kit",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "board_meeting_package.html"
+      ],
+      "creation": {
+        "id": 26,
+        "project": "maple_ridge_governance_kit",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 32
+}

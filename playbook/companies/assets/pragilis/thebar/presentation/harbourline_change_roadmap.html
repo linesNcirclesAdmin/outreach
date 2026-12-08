@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Roadmap - Harbourline Mutual</title>
+  <meta name="description" content="A 6-slide change roadmap for Harbourline Mutual Insurance leadership.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pragilis-teal: #335563;
+      --pragilis-crimson: #AB1F2D;
+      --pragilis-light-teal: #A8C0C9;
+      --pragilis-off-white: #FAFAFA;
+      --pragilis-white: #FFFFFF;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #1a1a1a;
+      color: var(--pragilis-teal);
+    }
+    h1, h2, h3 {
+      font-family: 'Lora', serif;
+    }
+    .slide {
+      background-color: var(--pragilis-off-white);
+      color: var(--pragilis-teal);
+      padding: 60px 80px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+    .logo-container {
+      position: absolute;
+      top: 40px;
+      left: 80px;
+    }
+    .logo-img {
+      height: 32px;
+      width: auto;
+    }
+    .pill-button {
+      background-color: var(--pragilis-teal);
+      color: white;
+      padding: 12px 32px;
+      border-radius: 9999px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .footer-line {
+      position: absolute;
+      bottom: 20px;
+      left: 80px;
+      font-size: 20px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide flex items-center justify-center text-center" id="slide-1">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <div class="max-w-4xl">
+        <h1 class="text-8xl font-bold mb-8">Change Roadmap</h1>
+        <p class="text-4xl text-gray-600">Harbourline Mutual &middot; Leadership Team</p>
+        <div class="mt-12 w-24 h-1 bg-[#AB1F2D] mx-auto"></div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 2: BIG STAT -->
+    <section class="slide flex flex-col justify-center" id="slide-2">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <div class="grid grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-6xl font-bold mb-6 italic">Current Knowledge</h2>
+          <p class="text-3xl leading-relaxed">
+            Our recent readiness survey revealed a critical gap in system knowledge across the organization. 
+          </p>
+        </div>
+        <div class="flex flex-col items-center">
+          <span class="text-[240px] font-bold text-[#AB1F2D] leading-none">31%</span>
+          <p class="text-4xl font-semibold tracking-wide uppercase">Knowledge Today</p>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 3: HEADCOUNT CHART -->
+    <section class="slide" id="slide-3">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <h2 class="text-5xl font-bold mb-12 mt-12">Who is Affected</h2>
+      <div class="flex-grow relative">
+        <canvas id="headcountChart"></canvas>
+      </div>
+      <div class="mt-8">
+        <p class="text-2xl">Total staff affected: <span class="font-bold">240 professionals</span> across four key functional groups.</p>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 4: READINESS COMPARISON -->
+    <section class="slide" id="slide-4">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <h2 class="text-5xl font-bold mb-12 mt-12">Readiness Assessment</h2>
+      <div class="flex-grow relative">
+        <canvas id="readinessChart"></canvas>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 5: TIMELINE -->
+    <section class="slide" id="slide-5">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <h2 class="text-5xl font-bold mb-12 mt-12">The Path to Go-Live</h2>
+      <div class="grid grid-cols-1 gap-4">
+        <div class="flex items-center gap-8 border-l-4 border-[#335563] pl-8 py-2">
+          <span class="text-3xl font-bold w-32">APRIL</span>
+          <span class="text-3xl">Leadership Alignment</span>
+        </div>
+        <div class="flex items-center gap-8 border-l-4 border-[#335563] pl-8 py-2">
+          <span class="text-3xl font-bold w-32">MAY</span>
+          <span class="text-3xl">Stakeholder Interviews</span>
+        </div>
+        <div class="flex items-center gap-8 border-l-4 border-[#335563] pl-8 py-2">
+          <span class="text-3xl font-bold w-32">JUNE</span>
+          <span class="text-3xl">Communications Launch</span>
+        </div>
+        <div class="flex items-center gap-8 border-l-4 border-[#AB1F2D] pl-8 py-2 bg-red-50">
+          <span class="text-3xl font-bold w-32">JUL-AUG</span>
+          <span class="text-3xl">12 Role-based Training Sessions</span>
+        </div>
+        <div class="flex items-center gap-8 border-l-4 border-[#335563] pl-8 py-2">
+          <span class="text-3xl font-bold w-32">SEP 7</span>
+          <span class="text-3xl font-bold text-[#335563]">GO-LIVE & FLOOR SUPPORT</span>
+        </div>
+        <div class="flex items-center gap-8 border-l-4 border-[#A8C0C9] pl-8 py-2">
+          <span class="text-3xl font-bold w-32">NOV</span>
+          <span class="text-3xl">Post-Implementation Review</span>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 6: CLOSING -->
+    <section class="slide flex items-center justify-center text-center" id="slide-6">
+      <div class="logo-container">
+        <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" class="logo-img" alt="Pragilis Logo">
+      </div>
+      <div class="max-w-5xl">
+        <h2 class="text-7xl font-bold mb-12 leading-tight">Enable and lead change throughout your organization</h2>
+        <div class="mt-12">
+          <div class="pill-button text-3xl px-12 py-6">Ready your people for change</div>
+        </div>
+      </div>
+      <div class="footer-line">Sample prepared with fictional data</div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') {
+        setTimeout(initCharts, 100);
+        return;
+      }
+
+      Chart.defaults.font.size = 24;
+      Chart.defaults.font.family = "'Plus Jakarta Sans', sans-serif";
+      Chart.defaults.color = '#335563';
+
+      // Headcount Chart
+      new Chart(document.getElementById('headcountChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Claims', 'Call Centre', 'Underwriting', 'Finance'],
+          datasets: [{
+            label: 'Headcount',
+            data: [110, 70, 40, 20],
+            backgroundColor: '#335563',
+            borderRadius: 8
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          },
+          scales: {
+            x: { grid: { display: false }, border: { display: false } },
+            y: { grid: { display: false }, border: { display: false } }
+          }
+        }
+      });
+
+      // Readiness Chart
+      new Chart(document.getElementById('readinessChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Awareness', 'Desire', 'Knowledge'],
+          datasets: [
+            {
+              label: 'Current %',
+              data: [58, 44, 31],
+              backgroundColor: '#335563',
+              borderRadius: 8
+            },
+            {
+              label: 'Target %',
+              data: [85, 85, 85],
+              backgroundColor: '#A8C0C9',
+              borderRadius: 8
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'top' }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100,
+              ticks: { callback: value => value + '%' }
+            }
+          }
+        }
+      });
+    }
+
+    initCharts();
+  </script>
+</body>
+</html>

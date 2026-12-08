@@ -1,0 +1,119 @@
+{
+  "company_slug": "sme-strategy",
+  "extracted_at": "2026-12-02T19:37:35.882Z",
+  "url": "https://www.smestrategy.net/",
+  "title": "SME Strategy Consulting - Strategic planning consulting firms",
+  "site_name": "",
+  "description": "Our strategic planning consultants will guide you in creating an aligned strategic plan. Establish a clear vision, goals, and action plans.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "SMELogo-white",
+    "source": "https://www.smestrategy.net/hs-fs/hubfs/SMELogo-white.png?width=600&height=88&name=SMELogo-white.png"
+  },
+  "og_image": "https://www.smestrategy.net/hubfs/strategic%20planning%20facilitator%20team%20meeting%20strategy%20plan%20.jpg",
+  "icons": [
+    {
+      "rel": "shortcut icon",
+      "sizes": "",
+      "href": "https://www.smestrategy.net/hubfs/Images-Apr2015/favicon.gif"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#ffffff",
+    "heading": "#ffffff",
+    "primary": "#3994bc",
+    "secondary": null,
+    "button": "#ffffff",
+    "link": "#3994bc",
+    "darkSurface": null,
+    "allAccents": [
+      "#3994bc"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Montserrat",
+    "stacks": {
+      "body": "Montserrat, sans-serif",
+      "loaded": [
+        "Montserrat",
+        "FontAwesome"
+      ],
+      "h1": "Montserrat, sans-serif",
+      "h2": "Montserrat, sans-serif",
+      "nav": null,
+      "button": "Arial"
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Align your team to move forward on your most important priorities"
+    ],
+    "h2": [
+      "Organizations we've partnered with",
+      "Is your organization facing any of these challenges?",
+      "Helping you create the best strategic planning process for your organization.",
+      "What Is Strategic Alignment?",
+      "See where your team is misaligned — before it costs you",
+      "Use cases and testimonials",
+      "Ready to align your organization toward your One Destination?"
+    ],
+    "nav": [],
+    "buttons": [
+      "SERVICES",
+      "OUR APPROACH",
+      "HOW WE SUPPORT STAKEHOLDER ENGAGEMENT",
+      "HOW WE APPROACH STRATEGIC PLANNING",
+      "EXPLORE OUR APPROACH",
+      "DOWNLOAD THE SCORECARD NOW",
+      "Previous",
+      "Next"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6735,
+      "roles": [
+        "text",
+        "link",
+        "heading",
+        "background",
+        "button",
+        "page"
+      ]
+    },
+    {
+      "hex": "#3994bc",
+      "weight": 436,
+      "roles": [
+        "background",
+        "button",
+        "link"
+      ]
+    },
+    {
+      "hex": "#282c36",
+      "weight": 150,
+      "roles": [
+        "link",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#767b86",
+      "weight": 2,
+      "roles": [
+        "text"
+      ]
+    }
+  ]
+}

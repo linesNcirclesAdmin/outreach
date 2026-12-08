@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Proposal - Workplace Communication for Team Leads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&family=Prompt:wght@600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        :root {
+            --vcc-deep-green: #043D2B;
+            --vcc-light-green: #ADF979;
+            --vcc-grey-blue: #3A4150;
+            --vcc-light-grey: #F7F8F8;
+        }
+        body {
+            margin: 0;
+            background: #e5e7eb;
+            font-family: 'Noto Sans', sans-serif;
+            color: var(--vcc-grey-blue);
+        }
+        h1, h2, h3 {
+            font-family: 'Prompt', sans-serif;
+            color: var(--vcc-deep-green);
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+        .sheets {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            align-items: safe center;
+            gap: 24px;
+            padding: 24px;
+        }
+        .sheet {
+            width: 215.9mm;
+            height: 279.4mm;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            overflow: hidden;
+            position: relative;
+            background: #fff;
+            padding: 0.6in;
+            box-shadow: 0 4px 16px rgba(0,0,0,.12);
+            display: flex;
+            flex-direction: column;
+        }
+        .vcc-bar-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        .vcc-bar-label {
+            width: 200px;
+            font-weight: 700;
+            font-size: 14px;
+            padding-right: 16px;
+        }
+        .vcc-bar-track {
+            flex-grow: 1;
+            background: var(--vcc-light-grey);
+            height: 24px;
+            position: relative;
+        }
+        .vcc-bar-fill {
+            height: 100%;
+            background: var(--vcc-deep-green);
+        }
+        .vcc-bar-value {
+            position: absolute;
+            right: -30px;
+            top: 0;
+            line-height: 24px;
+            font-weight: 700;
+            color: var(--vcc-deep-green);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background: var(--vcc-deep-green);
+            color: #fff;
+            text-align: left;
+            padding: 12px;
+            font-family: 'Prompt', sans-serif;
+            font-size: 13px;
+        }
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+        tr:nth-child(even) { background: var(--vcc-light-grey); }
+        .footer-line {
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 10px;
+            color: #9ca3af;
+            text-align: center;
+        }
+        .print-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--vcc-light-green);
+            color: var(--vcc-deep-green);
+            font-family: 'Prompt', sans-serif;
+            font-weight: 600;
+            padding: 12px 24px;
+            border: none;
+            cursor: pointer;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print print-btn" id="print-button">PRINT PROPOSAL</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" alt="VCC Logo" style="height: 48px; width: auto; align-self: flex-start;">
+            
+            <div class="mt-12 mb-8">
+                <p class="text-sm font-bold text-gray-500 mb-1 tracking-widest uppercase">Training Proposal</p>
+                <h1 class="text-5xl leading-tight">Workplace Communication for Team Leads</h1>
+                <div class="h-2 w-24 bg-[#ADF979] mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-12 mb-12">
+                <div>
+                    <h2 class="text-xl mb-4 underline decoration-[#ADF979] decoration-4 underline-offset-8">Objectives</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-2"><span class="text-[#ADF979] font-bold">•</span> Standardize instruction delivery across Fraser Delta Foods production lines.</li>
+                        <li class="flex gap-2"><span class="text-[#ADF979] font-bold">•</span> Equip 18 team leads with conflict de-escalation tools.</li>
+                        <li class="flex gap-2"><span class="text-[#ADF979] font-bold">•</span> Professionalize internal written reporting and team updates.</li>
+                        <li class="flex gap-2"><span class="text-[#ADF979] font-bold">•</span> Improve the efficiency and engagement of daily team huddles.</li>
+                    </ul>
+                </div>
+                <div class="bg-[#F7F8F8] p-6">
+                    <h3 class="text-sm font-bold mb-2">Prepared For:</h3>
+                    <p class="font-bold text-lg">Fraser Delta Foods</p>
+                    <p class="text-sm mt-4 italic">"Practical, accessible training aligned with real workplace challenges."</p>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h2 class="text-xl mb-6 underline decoration-[#ADF979] decoration-4 underline-offset-8">Current Baseline: Pre-Program Self-Rating</h2>
+                <p class="text-sm mb-8">Average self-assessment score from 18 team leads (Out of 5.0)</p>
+                
+                <div class="space-y-6">
+                    <div class="vcc-bar-container">
+                        <div class="vcc-bar-label">Giving clear instructions</div>
+                        <div class="vcc-bar-track"><div class="vcc-bar-fill" style="width: 54%"></div><div class="vcc-bar-value">2.7</div></div>
+                    </div>
+                    <div class="vcc-bar-container">
+                        <div class="vcc-bar-label">Handling disagreement</div>
+                        <div class="vcc-bar-track"><div class="vcc-bar-fill" style="width: 44%"></div><div class="vcc-bar-value">2.2</div></div>
+                    </div>
+                    <div class="vcc-bar-container">
+                        <div class="vcc-bar-label">Written updates</div>
+                        <div class="vcc-bar-track"><div class="vcc-bar-fill" style="width: 50%"></div><div class="vcc-bar-value">2.5</div></div>
+                    </div>
+                    <div class="vcc-bar-container">
+                        <div class="vcc-bar-label">Running a team huddle</div>
+                        <div class="vcc-bar-track"><div class="vcc-bar-fill" style="width: 60%"></div><div class="vcc-bar-value">3.0</div></div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 p-4 border-l-4 border-[#043D2B] bg-[#F7F8F8] text-sm italic">
+                    These ratings identify the specific communication gaps we will target through hands-on practice labs and peer-review sessions.
+                </div>
+            </div>
+
+            <div class="footer-line uppercase tracking-widest mt-auto">
+                Vancouver Community College | Page 1 of 2
+            </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <img src="http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png" alt="VCC Logo" style="height: 48px; width: auto; align-self: flex-start;">
+            
+            <div class="mt-8 mb-8">
+                <h2 class="text-xl underline decoration-[#ADF979] decoration-4 underline-offset-8 mb-6">Program Curriculum</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 15%">WEEK</th>
+                            <th style="width: 60%">MODULE TOPIC</th>
+                            <th style="width: 25%">MODE</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Week 1</td><td>Clear Instructions and Goal Setting</td><td>On-Site</td></tr>
+                        <tr><td>Week 2</td><td>Active Listening in High-Stress Environments</td><td>On-Site</td></tr>
+                        <tr><td>Week 3</td><td>Constructive Feedback Loops</td><td>Virtual</td></tr>
+                        <tr><td>Week 4</td><td>Handling Disagreement and De-escalation</td><td>On-Site</td></tr>
+                        <tr><td>Week 5</td><td>Professional Written Updates and Reporting</td><td>Virtual</td></tr>
+                        <tr><td>Week 6</td><td>Efficiency in Daily Team Huddles</td><td>On-Site</td></tr>
+                        <tr><td>Week 7</td><td>Communication Practice Lab</td><td>Virtual</td></tr>
+                        <tr><td>Week 8</td><td>Program Review and Leadership Next Steps</td><td>On-Site</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 mt-4">
+                <div class="bg-[#043D2B] text-white p-8">
+                    <h2 class="text-[#ADF979] text-lg mb-2">Total Investment</h2>
+                    <p class="text-4xl font-bold">$14,400 <span class="text-sm font-normal">CAD</span></p>
+                    <p class="text-sm mt-4 opacity-80 underline">Investment includes:</p>
+                    <ul class="text-xs mt-2 space-y-1 opacity-80">
+                        <li>• 18 Total Participants (2 cohorts of 9)</li>
+                        <li>• All materials and digital resources</li>
+                        <li>• Professional instruction by VCC faculty</li>
+                        <li>• Certificate of Completion for all leads</li>
+                    </ul>
+                </div>
+                <div class="p-4 flex flex-col justify-center">
+                    <h3 class="text-deep-green font-bold text-sm mb-4">PROGRAM SCHEDULE</h3>
+                    <p class="text-sm"><strong>Start Date:</strong> April 6, 2027</p>
+                    <p class="text-sm"><strong>Duration:</strong> 8 Consecutive Weeks</p>
+                    <p class="text-sm"><strong>Frequency:</strong> (1) 3-hour session per week</p>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-xl underline decoration-[#ADF979] decoration-4 underline-offset-8 mb-6">Next Steps</h2>
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="border p-4">
+                        <div class="text-[#043D2B] font-bold text-2xl mb-2">01</div>
+                        <p class="text-xs">Confirm participant names and cohort assignments by March 15.</p>
+                    </div>
+                    <div class="border p-4">
+                        <div class="text-[#043D2B] font-bold text-2xl mb-2">02</div>
+                        <p class="text-xs">Logistical walk-through for on-site sessions at Fraser Delta HQ.</p>
+                    </div>
+                    <div class="border p-4">
+                        <div class="text-[#043D2B] font-bold text-2xl mb-2">03</div>
+                        <p class="text-xs">Onboarding emails sent to all 18 team lead participants.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-auto">
+                <div class="bg-[#F7F8F8] p-4 text-center text-xs text-[#3A4150] font-bold italic">
+                    Practical, accessible training aligned with real workplace challenges.
+                </div>
+                <div class="footer-line uppercase tracking-widest mt-4">
+                    Sample prepared with fictional data | Page 2 of 2
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+    </script>
+</body>
+</html>

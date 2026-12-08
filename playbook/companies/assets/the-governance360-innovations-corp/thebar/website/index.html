@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Portal | Maple Ridge Community Housing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #243651;
+            --terracotta: #C76A3D;
+            --light-terracotta: #F6E9E2;
+            --bg: #FAFBFC;
+            --body: #6B7280;
+            --border: #E5E7EB;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--body);
+        }
+        .headline {
+            color: var(--navy);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+        .headline italic {
+            font-style: italic;
+            color: var(--terracotta);
+        }
+        .label-small {
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .dot {
+            width: 6px;
+            height: 6px;
+            background-color: var(--terracotta);
+            border-radius: 50%;
+        }
+        .card {
+            background: #FFFFFF;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+        .card-feature {
+            position: relative;
+            overflow: hidden;
+        }
+        .card-feature::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #C76A3D, #243651);
+        }
+        .btn-primary {
+            background-color: var(--terracotta);
+            color: white;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.2s;
+        }
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+        .btn-secondary {
+            background-color: white;
+            border: 1px solid var(--border);
+            color: var(--navy);
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .btn-secondary:hover {
+            background-color: #f9fafb;
+        }
+        .pill {
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        .pill-terracotta {
+            background-color: var(--light-terracotta);
+            color: var(--terracotta);
+        }
+        .pill-navy {
+            background-color: #f1f5f9;
+            color: var(--navy);
+        }
+        .progress-ring {
+            transform: rotate(-90deg);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-white border-b border-[#E5E7EB] sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-6">
+                <img src="http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png" alt="Governance 360" class="h-10 w-auto">
+                <div class="h-6 w-px bg-gray-200"></div>
+                <div class="flex flex-col">
+                    <span class="text-[#243651] font-bold text-sm leading-tight">Maple Ridge Community Housing</span>
+                    <span class="label-small text-[10px] opacity-70 mt-0.5 tracking-[0.2em]">BOARD PORTAL</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-[#243651]">
+                <a href="#" class="hover:text-[#C76A3D] transition-colors">Meetings</a>
+                <a href="#" class="hover:text-[#C76A3D] transition-colors">Policies</a>
+                <a href="#" class="hover:text-[#C76A3D] transition-colors">Committees</a>
+                <a href="#" class="hover:text-[#C76A3D] transition-colors">Directors</a>
+            </nav>
+            <a href="#" class="btn-primary text-sm">
+                Open board package &rarr;
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        
+        <!-- Hero Section -->
+        <section class="grid lg:grid-cols-12 gap-12 items-center mb-16">
+            <div class="lg:col-span-7">
+                <span class="label-small text-[#243651] mb-6"><span class="dot"></span> WELCOME, DIRECTORS</span>
+                <h1 class="headline text-5xl lg:text-6xl mb-6">
+                    Your December package is <italic>ready.</italic>
+                </h1>
+                <p class="text-xl text-[#6B7280] mb-8 font-normal leading-relaxed">
+                    Thursday, December 10 &middot; 6:00 pm &middot; Hybrid
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="btn-primary">Review Package &rarr;</button>
+                    <button class="btn-secondary">RSVP to Meeting</button>
+                </div>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="card card-feature p-8">
+                    <div class="flex justify-between items-start mb-8">
+                        <div>
+                            <span class="label-small text-[#243651] mb-2">NEXT MEETING</span>
+                            <h3 class="text-2xl font-bold text-[#243651]">Dec 10, 2026</h3>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-4xl font-bold text-[#C76A3D]">9</span>
+                            <span class="block text-[10px] label-small justify-end">DAYS TO GO</span>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center pb-4 border-b border-gray-100">
+                            <span class="text-sm font-medium text-[#243651]">Quorum status</span>
+                            <span class="text-sm text-[#6B7280]">5 of 9 required</span>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="pill pill-terracotta">7 Attending</span>
+                            <span class="pill pill-navy">1 Regrets</span>
+                            <span class="pill bg-gray-100 text-gray-500">1 Pending</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Row -->
+        <section class="grid md:grid-cols-3 gap-6 mb-16">
+            <!-- Policies Card -->
+            <div class="card p-6 flex items-center justify-between">
+                <div>
+                    <span class="label-small text-[#243651] mb-2">POLICIES DUE</span>
+                    <p class="text-2xl font-bold text-[#243651]">9 <span class="text-sm font-normal text-[#6B7280]">of 23 total</span></p>
+                </div>
+                <div class="relative w-16 h-16">
+                    <svg class="progress-ring" width="64" height="64">
+                        <circle class="text-gray-100" stroke-width="4" stroke="currentColor" fill="transparent" r="28" cx="32" cy="32" />
+                        <circle class="text-[#C76A3D]" stroke-width="4" stroke-dasharray="176" stroke-dashoffset="107" stroke-linecap="round" stroke="currentColor" fill="transparent" r="28" cx="32" cy="32" />
+                    </svg>
+                    <span class="absolute inset-0 flex items-center justify-center text-[10px] font-bold text-[#C76A3D]">39%</span>
+                </div>
+            </div>
+
+            <!-- Governance Score Card -->
+            <div class="card p-6">
+                <span class="label-small text-[#243651] mb-2">GOVERNANCE SCORE</span>
+                <div class="flex items-end gap-3">
+                    <p class="text-4xl font-bold text-[#243651]">67<span class="text-xl font-normal opacity-40">/100</span></p>
+                    <span class="pill pill-terracotta mb-1">Developing</span>
+                </div>
+                <p class="text-xs mt-3 text-[#6B7280]">Target: 80 (Strong) by Dec 2027</p>
+            </div>
+
+            <!-- Action Items Card -->
+            <div class="card p-6">
+                <span class="label-small text-[#243651] mb-2">ACTION ITEMS</span>
+                <p class="text-4xl font-bold text-[#243651]">6</p>
+                <p class="text-xs mt-3 text-[#6B7280]">3 items overdue for completion</p>
+            </div>
+        </section>
+
+        <!-- Committees Section -->
+        <section class="mb-16">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="headline text-3xl">Board <italic>Committees.</italic></h2>
+                <a href="#" class="text-sm font-semibold text-[#C76A3D] hover:underline">View all activity &rarr;</a>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Committee 1 -->
+                <div class="card p-6">
+                    <div class="w-10 h-10 rounded-full bg-[#F1F5F9] flex items-center justify-center text-[#243651] font-bold text-xs mb-4">
+                        FA
+                    </div>
+                    <h4 class="text-[#243651] font-bold mb-1">Finance & Audit</h4>
+                    <p class="text-xs text-[#6B7280] mb-4">Chair: J.D.</p>
+                    <div class="pt-4 border-t border-gray-100">
+                        <span class="label-small text-[9px] mb-1">NEXT MEETING</span>
+                        <p class="text-xs font-semibold text-[#243651]">Jan 12, 2027</p>
+                    </div>
+                </div>
+                <!-- Committee 2 -->
+                <div class="card p-6">
+                    <div class="w-10 h-10 rounded-full bg-[#F1F5F9] flex items-center justify-center text-[#243651] font-bold text-xs mb-4">
+                        GN
+                    </div>
+                    <h4 class="text-[#243651] font-bold mb-1">Gov & Nominating</h4>
+                    <p class="text-xs text-[#6B7280] mb-4">Chair: S.M.</p>
+                    <div class="pt-4 border-t border-gray-100">
+                        <span class="label-small text-[9px] mb-1">NEXT MEETING</span>
+                        <p class="text-xs font-semibold text-[#243651]">Dec 15, 2026</p>
+                    </div>
+                </div>
+                <!-- Committee 3 -->
+                <div class="card p-6">
+                    <div class="w-10 h-10 rounded-full bg-[#F1F5F9] flex items-center justify-center text-[#243651] font-bold text-xs mb-4">
+                        PR
+                    </div>
+                    <h4 class="text-[#243651] font-bold mb-1">Property & Risk</h4>
+                    <p class="text-xs text-[#6B7280] mb-4">Chair: R.K.</p>
+                    <div class="pt-4 border-t border-gray-100">
+                        <span class="label-small text-[9px] mb-1">NEXT MEETING</span>
+                        <p class="text-xs font-semibold text-[#243651]">Jan 20, 2027</p>
+                    </div>
+                </div>
+                <!-- Committee 4 -->
+                <div class="card p-6">
+                    <div class="w-10 h-10 rounded-full bg-[#F1F5F9] flex items-center justify-center text-[#243651] font-bold text-xs mb-4">
+                        TR
+                    </div>
+                    <h4 class="text-[#243651] font-bold mb-1">Tenant Relations</h4>
+                    <p class="text-xs text-[#6B7280] mb-4">Chair: L.W.</p>
+                    <div class="pt-4 border-t border-gray-100">
+                        <span class="label-small text-[9px] mb-1">NEXT MEETING</span>
+                        <p class="text-xs font-semibold text-[#243651]">Feb 04, 2027</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-[#E5E7EB] py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4">
+                <img src="http://localhost:3011/local-files/files/1/af073cf8-22ab-4df0-930c-117467fd9e03_logo.png" alt="Governance 360" class="h-8 w-auto">
+                <div class="h-4 w-px bg-gray-200"></div>
+                <span class="text-xs text-gray-400 italic">Strong governance today. Navigating tomorrow.</span>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="text-sm font-semibold text-[#243651] mb-1">Governance by Governance 360</p>
+                <p class="text-[10px] text-gray-400">Sample prepared with fictional data &copy; 2026</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

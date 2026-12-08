@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "11",
+  "userPromptId": 10,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/1afef0c6-458b-44de-8f95-4c8907ed1e44_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page registration website for the \"Leadership Essentials\" program, January 2027 cohort, for Thamesford Precision supervisors. \n\nBRANDING:\n- Use navy #0A2E40 for the header and dark sections.\n- Use white for body sections.\n- Incorporate large amber #FBAC18 quarter-circle/arc shapes in corners.\n- Font: Montserrat (800 for headlines, 700 subheads, 400 body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png' (40-56px tall) on navy backgrounds.\n- Buttons: Amber #FBAC18 rectangles with navy text.\n\nCONTENT:\n- Header: Logo left, links (Program, Schedule, Facilitator, FAQ), amber button \"Reserve a seat\".\n- Hero: Navy background, large amber arc top-left. Headline \"Leadership Essentials\" (white Montserrat 800) with \"for Thamesford Precision supervisors\" beneath. Subline: \"Six half-day sessions that bridge the gap between knowing what to do and doing it.\" Key facts as white pills: Jan 14 - Mar 25, 2027 · Thursdays 8:00-12:00 · On site · 14 seats. \n- Right of Hero: White card \"Seats remaining: 5 of 14\" with a 14-square grid (9 amber, 5 empty).\n- \"The six sessions\": 3x2 grid of white cards with amber numbers 01-06 and module titles (Leading yourself, Communicating with impact, Coaching for performance, Running great huddles, Recognition that sticks, Leading change).\n- \"Why now\": Three navy tiles with stats: \"Engagement 68 → target 75\", \"Growth & development: 54\", \"eNPS +12\".\n- Footer: Navy, logo, \"Focused on Results\" and small grey line \"Sample prepared with fictional data\".",
+            "project": "thamesford_precision_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page EMPLOYEE ENGAGEMENT SURVEY REPORT for Thamesford Precision Ltd. (US Letter portrait, 0.6in margins).\n\nBRANDING:\n- Deep navy #0A2E40 and amber #FBAC18 accents.\n- Font: Montserrat (800 headlines, 400 body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png'.\n\nPAGE 1:\n- Navy header band with logo (left) and \"ENGAGEMENT SURVEY REPORT · NOVEMBER 2026\" (right). Amber arc in the corner.\n- Title: \"Thamesford Precision Ltd.\" in navy Montserrat 800. Subtitle: \"Discovery survey results · prepared by The Achievement Centre\".\n- 3 Stat Tiles: Engagement index 68/100 (+6), Response rate 87% (162 of 186), eNPS +12.\n- \"Scores by category\": Horizontal bar chart (amber bars) for: Role clarity 77, Leadership trust 71, Wellbeing 66, Recognition 61, Communication 58, Growth & development 54. Include a dashed navy line at 70 marked \"healthy\".\n\nPAGE 2:\n- \"By department\": Table showing Machining (64), Assembly (66), Quality (74), Office & Sales (72), Maintenance (61) with up/down markers vs company average (68).\n- \"What we heard\": Two columns - \"Strengths\" (teal check icons: role clarity, safety trust) and \"Gaps\" (amber flags: career paths, communication, recognition).\n- \"Recommended actions\": 4 numbered rows with amber badges: 1) Leadership Essentials, 2) Handover huddles, 3) Recognition program, 4) Career paths.\n- Footer: \"The Achievement Centre · Focused on Results\" and \"Sample prepared with fictional data\".",
+            "project": "thamesford_precision_project",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide STRATEGIC PLANNING WORKSHOP presentation (16:9) for Thamesford Precision Ltd.\n\nBRANDING:\n- Navy #0A2E40, Amber #FBAC18, and Montserrat font.\n- Logo: Use 'http://localhost:3011/local-files/files/1/4f2e860c-2171-4a14-a178-2e8f1e6c8e45_logo.png' top-left on every slide.\n\nSLIDES:\n1. Cover: Navy slide, big amber arc, \"Strategic Planning Workshop\" in white Montserrat 800, \"Thamesford Precision Ltd. · January 21, 2027\" and \"Facilitated by The Achievement Centre\".\n2. \"Where we are\": White slide, 4 numbers (Revenue CAD 38M, Scrap 4.1%, Engagement 68, eNPS +12) with navy labels.\n3. \"Vision 2030\": Navy slide, \"Ontario's most trusted precision partner.\" large in white inside an amber-bordered frame.\n4. \"2027 priorities\": 4 cards with targets: CAD 38M→42M, 4.1%→2.5%, 68→75, Launch second shift in Assembly.\n5. \"Today's agenda\": Timeline (8:30 Welcome, 9:15 SWOT, 10:45 Priorities, 12:00 Lunch, 12:45 Action plans, 2:30 Owners, 3:30 Commitments, 4:00 Close).\n6. Closing: \"Focused on Results.\" huge in white on navy with an amber arc. Subline: \"From knowing what to do to doing it.\" and the sample footer.",
+            "project": "thamesford_precision_project",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "thamesford_precision_project",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "strategic_planning_workshop.html"
+      ],
+      "creation": {
+        "id": 27,
+        "project": "thamesford_precision_project",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 28,
+        "project": "thamesford_precision_project",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "engagement_report.html"
+      ],
+      "creation": {
+        "id": 29,
+        "project": "thamesford_precision_project",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 47
+}

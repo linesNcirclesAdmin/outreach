@@ -1,0 +1,170 @@
+{
+  "company_slug": "hart-direction",
+  "extracted_at": "2026-12-01T14:14:11.218Z",
+  "url": "https://hartdirection.com/",
+  "title": "Hart Direction - Brand Marketing Agency in London, Ontario",
+  "site_name": "Hart Direction - Brand marketing done right.",
+  "description": "Hart Direction helps local businesses in London Ontario and surrounding area with their Brand Marketing so you can get your business back on track to increase",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Hart Direction",
+    "source": "https://hartdirection.com/wp-content/uploads/2023/04/HD-Logo-HORZ-CMYK.png"
+  },
+  "og_image": "https://hartdirection.com/wp-content/uploads/2023/04/HD-Logo-HORZ-CMYK.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://hartdirection.com/wp-content/uploads/2023/04/HD-ICON-1024x1024-1-150x150.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://hartdirection.com/wp-content/uploads/2023/04/HD-ICON-1024x1024-1-300x300.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://hartdirection.com/wp-content/uploads/2023/04/HD-ICON-1024x1024-1-300x300.png"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#54575a",
+    "heading": "#ffffff",
+    "primary": "#E34C26",
+    "secondary": "#efb534",
+    "button": "#ffffff",
+    "link": "#e34c26",
+    "darkSurface": null,
+    "allAccents": [
+      "#e34c26",
+      "#efb534",
+      "#aedfe4",
+      "#005970"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Poppins",
+    "stacks": {
+      "body": "Poppins, sans-serif",
+      "loaded": [
+        "Font Awesome 5 Free",
+        "Font Awesome 5 Brands",
+        "Poppins",
+        "poppins medium",
+        "poppins light"
+      ],
+      "h1": "Poppins, sans-serif",
+      "h2": "Poppins, sans-serif",
+      "nav": "Poppins, sans-serif",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
+    ]
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Brand marketing done right."
+    ],
+    "h2": [
+      "Doing your own marketing could be hurting your business.",
+      "Our 3-Point Strategy System is built on proven frameworks that work.",
+      "We know what it feels like to try and prioritize time.",
+      "Free your time by getting started in the right direction.",
+      "How we can work with you.",
+      "Let’s build your brand, better.",
+      "Why it is this important and where do you start?",
+      "Michelle@hartdirection.com"
+    ],
+    "nav": [
+      "HOME",
+      "ABOUT US",
+      "OUR WORK",
+      "SOLUTIONS",
+      "BLOGS",
+      "CONTACT US"
+    ],
+    "buttons": [
+      "Schedule a Call",
+      "Schedule a meeting",
+      "Book your FREE Discovery Call",
+      "Discover how the 3-Point Strategy works",
+      "Schedule your FREE consultation",
+      "Book your call",
+      "Schedule a meeting",
+      "Book a call to see how we can work together"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 1089,
+      "roles": [
+        "background",
+        "button",
+        "link",
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#54575a",
+      "weight": 277,
+      "roles": [
+        "text",
+        "link",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#e34c26",
+      "weight": 94,
+      "roles": [
+        "link",
+        "border",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#efb534",
+      "weight": 62,
+      "roles": [
+        "border",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#222222",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#aedfe4",
+      "weight": 60,
+      "roles": [
+        "heading"
+      ]
+    },
+    {
+      "hex": "#005970",
+      "weight": 60,
+      "roles": [
+        "heading"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "Hart Direction",
+  "grid_slides": "2,3,5"
+}

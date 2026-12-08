@@ -1,0 +1,158 @@
+{
+  "company_slug": "take5-digital",
+  "extracted_at": "2026-11-30T21:32:35.169Z",
+  "url": "https://take5digital.ca/",
+  "title": "Creative Performance Marketing Agency | Take5 Digital",
+  "site_name": "Take5 Digital",
+  "description": "Strategy, creative, and performance marketing under one roof. We build the campaigns, content, websites, and tools that grow brands across North America.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": true,
+    "kind": "img",
+    "text": "Take5 Digital",
+    "source": "https://take5digital.ca/wp-content/uploads/2020/11/hd-logo.svg",
+    "note": "white logo (play-arrow mark + TAKE5 DIGITAL) on transparent; made for dark backgrounds"
+  },
+  "og_image": "https://take5digital.ca/wp-content/uploads/2021/05/T5D-Social-2.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://take5digital.ca/wp-content/uploads/2020/11/favicon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://take5digital.ca/wp-content/uploads/2020/11/favicon.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://take5digital.ca/wp-content/uploads/2020/11/favicon.png"
+    }
+  ],
+  "palette": {
+    "background": "#0C0C0C",
+    "text": "#ffffff",
+    "heading": "#ffffff",
+    "primary": "#f9ed32",
+    "secondary": "#0095da",
+    "button": "#f9ed32",
+    "link": "#0095da",
+    "darkSurface": "#0c0c0c",
+    "allAccents": [
+      "#f9ed32",
+      "#0095da"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Metropolis",
+    "body": "Metropolis",
+    "stacks": {
+      "body": "Metropolis, sans-serif",
+      "loaded": [
+        "Metropolis",
+        "Metropolis Semi"
+      ],
+      "h1": "Metropolis",
+      "h2": "Metropolis",
+      "nav": "Metropolis",
+      "button": "\"Metropolis Semi\", Metropolis, sans-serif"
+    },
+    "sources": [
+      "https://fonts.googleapis.com/"
+    ]
+  },
+  "button_radius": "8px",
+  "copy": {
+    "h1": [
+      "Creative that performs. Production that stands out."
+    ],
+    "h2": [
+      "Docu-Series",
+      "Commercial",
+      "Branded Content",
+      "Docu-Series",
+      "Commercial",
+      "We run the whole funnel.",
+      "What Our Clients Say",
+      "Ready to connect?"
+    ],
+    "nav": [],
+    "buttons": [
+      "Book a call",
+      "View Case Study",
+      "View Case Study",
+      "View Case Study",
+      "View Case Study",
+      "View Case Study",
+      "1",
+      "2"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#f9ed32",
+      "weight": 6504,
+      "roles": [
+        "background",
+        "button",
+        "border"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 5156,
+      "roles": [
+        "text",
+        "link",
+        "page"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 1715,
+      "roles": [
+        "link",
+        "heading",
+        "text",
+        "background"
+      ]
+    },
+    {
+      "hex": "#363636",
+      "weight": 1166,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0c0c0c",
+      "weight": 1023,
+      "roles": [
+        "background",
+        "link"
+      ]
+    },
+    {
+      "hex": "#a9b2bd",
+      "weight": 52,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#0095da",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "grid_slides": "1,2,5",
+  "website_height": 1180
+}

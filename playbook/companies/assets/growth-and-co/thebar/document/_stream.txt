@@ -1,0 +1,325 @@
+data: {"interaction_started":53}
+
+: ping
+
+data: "[\n  {\"message\": \""
+
+data: "Setting up the 2-page document structure\", \"project_name\": \"maplewood_case_for_support\", \"version"
+
+data: "\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\":"
+
+data: " \"\", \"remove\": false},\n  {\"message\": \"Designing the cover page and impact metrics\", \"project_name\": \""
+
+data: "maplewood_case_for_support\", \"version\": 1, \"file_name\": \"\", \"code"
+
+data: "\": \"\", \"edits\": [], \"final_message\": \"\", \"remove\": false},\n  {\"message\": \""
+
+data: "Building the progress trackers and naming gift tables\", \"project_name\": \"maplewood_case_for_support\","
+
+data: " \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_"
+
+data: "message\": \"\", \"remove\": false},\n  {\"message\": \"Applying Growth & Co. branding and logos\", \"project_name\":"
+
+data: " \"maplewood_case_for_support\", \"version\": 1, \"file_name\": \"case"
+
+data: "_for_support.html\", \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n"
+
+data: "    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width"
+
+data: ", initial-scale=1.0\\\">\\n    <title>Case for Support - Room to Grow</title>\\"
+
+data: "n    <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <link href=\\\"https://fonts"
+
+data: ".googleapis.com/css2?family=Lato:wght@700;900&family="
+
+data: "Lora:wght@400;700&display=swap\\\" rel=\\\"stylesheet\\\">\\n    <style>\\n"
+
+data: "        @page { size: 215.9mm 279.4mm; margin: "
+
+data: "0; }\\n        :root {\\n            --lime-green: #8CC63F;\\n            --"
+
+data: "near-black: #030405;\\n            --dark-green: #5A8A"
+
+data: "1F;\\n            --border-grey: #DDDDDD;\\n            --light-green-tint:"
+
+data: " #F2F8E9;\\n            --body-text: #333333;\\n"
+
+data: "        }\\n        body { margin: 0; background: #e5e7eb; font-family:"
+
+data: " 'Lora', serif; color: var(--body-text); }\\n        .sheets { display: flex; flex"
+
+data: "-direction: column; align-items: center; align-items: safe center; gap: 24px"
+
+data: "; padding: 24px; }\\n        .sheet { \\n            width: 215.9mm;"
+
+data: " \\n            height: 279.4mm; \\n            box-sizing: border-box;"
+
+data: " \\n            flex-shrink: 0; \\n            overflow: hidden; \\n            position: relative;"
+
+data: " \\n            background: #fff; \\n            padding: 17.78mm; /* 0"
+
+data: ".7in */\\n            box-shadow: 0 4px 16px rgba(0,0,0,."
+
+data: "12); \\n            display: flex;\\n            flex-direction: column;\\n        }\\n        h1, h2"
+
+data: ", h3, .lato { font-family: 'Lato', sans-serif; font-weight: 90"
+
+data: "0; color: var(--near-black); }\\n        .small-caps { font-variant: all-small-caps; letter"
+
+data: "-spacing: 1px; }\\n        .impact-number { color: var(--lime-green); font-size: 3"
+
+data: "rem; line-height: 1; margin-bottom: 0.25rem; font-family: 'Lato', sans"
+
+data: "-serif; font-weight: 900; }\\n        .footer-line { font-size: 9"
+
+data: "pt; color: #999; border-top: 1px solid var(--border-grey); padding-top: 8"
+
+data: "px; margin-top: auto; display: flex; justify-content: space-between; align-items: center; }\\"
+
+data: "n        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }\\n        "
+
+data: "th { background-color: var(--light-green-tint); font-family: 'Lato', sans-serif; text-"
+
+data: "align: left; padding: 10px; border-bottom: 2px solid var(--lime-green); }\\n"
+
+data: "        td { padding: 10px; border-bottom: 1px solid var(--border-grey);"
+
+data: " }\\n        .progress-container { width: 100%; height: 24px; background: var(--"
+
+data: "light-green-tint); border-radius: 3px; overflow: hidden; margin: 12px 0"
+
+data: "; }\\n        .progress-fill { height: 100%; background: var(--lime-green); }\\"
+
+data: "n        .cta-box { border: 2px solid var(--lime-green); padding: 24px; border"
+
+data: "-radius: 3px; background: #fff; }\\n        @media print {\\n            body, .sheets { background:"
+
+data: " none; margin: 0; padding: 0; gap: 0; }\\n            .sheet { box"
+
+data: "-shadow: none; margin: 0; break-after: page; }\\n            .sheet:last-child { break-after"
+
+data: ": auto; }\\n            .no-print { display: none !important; }\\n            * { -webkit"
+
+data: "-print-color-adjust: exact; print-color-adjust: exact; }\\n        }\\n    </"
+
+data: "style>\\n</head>\\n<body>\\n    <main class=\\\"sheets\\\">\\n        <!-- PAGE 1 -->\\n        "
+
+data: "<div class=\\\"sheet\\\" id=\\\"page-1\\\">\\n            <header class=\\\"flex justify-between items-baseline border"
+
+data: "-b-2 border-[#8CC63F] pb-2 mb-8\\\">\\n                <div class=\\\"l"
+
+data: "ato text-xl\\\">Maplewood Community Food Hub</div>\\n                <div class=\\\"lato small-caps text-"
+
+data: "sm\\\">Case for Support &middot; Room to Grow</div>\\n            </header>\\n\\n            <section class"
+
+data: "=\\\"mb-10\\\">\\n                <h1 class=\\\"text-6xl mb-2\\\">Room to Grow.</h1>\\n                "
+
+data: "<p class=\\\"text-xl italic text-gray-600\\\">Help us build a kitchen and cold storage that"
+
+data: " feed Maplewood for the next 25 years.</p>\\n            </section>\\n\\n            <section"
+
+data: " class=\\\"mb-10\\\">\\n                <h2 class=\\\"text-2xl mb-4\\\">The Need</h2>\\n                <"
+
+data: "div class=\\\"grid grid-cols-2 gap-8 text-sm leading-relaxed\\\">\\n                    <p>Maplewood is"
+
+data: " facing an unprecedented surge in demand. Since last year, the number of families relying on our food bank has climbed by 20%. Our"
+
+data: " current facilities were never designed for this volume, leaving our staff and volunteers working in cramped, inefficient spaces that limit how much"
+
+data: " fresh food we can accept and distribute.</p>\\n                    <p>Worse, we are forced to turn away thousands of kilograms"
+
+data: " of fresh produce and protein every month simply because we lack industrial cold storage. In a community where hunger is real, this waste"
+
+data: " is a tragedy. We don't just need more food; we need the infrastructure to keep it fresh and the space"
+
+data: " to teach our neighbours how to turn it into healthy meals.</p>\\n                </div>\\n            </section>\\n\\n            <section"
+
+data: " class=\\\"mb-10\\\">\\n                <h2 class=\\\"text-2xl mb-6\\\">Our Impact Today</h2>\\"
+
+data: "n                <div class=\\\"grid grid-cols-3 gap-4\\\">\\n                    <div class=\\\"border border"
+
+data: "-[#DDDDDD] p-6 text-center\\\">\\n                        <div class=\\\"impact-number\\\">14,"
+
+data: "600</div>\\n                        <div class=\\\"lato text-xs uppercase tracking-wider\\\">Food hampers a year</div>"
+
+data: "\\n                    </div>\\n                    <div class=\\\"border border-[#DDDDDD] p-6 text-center"
+
+data: "\\\">\\n                        <div class=\\\"impact-number\\\">3,200</div>\\n                        <div class=\\\""
+
+data: "lato text-xs uppercase tracking-wider\\\">People served monthly</div>\\n                    </div>\\n                    <div class"
+
+data: "=\\\"border border-[#DDDDDD] p-6 text-center\\\">\\n                        <div class=\\\"impact-number"
+
+data: "\\\">96</div>\\n                        <div class=\\\"lato text-xs uppercase tracking-wider\\\">Cooking classes held"
+
+data: "</div>\\n                    </div>\\n                </div>\\n            </section>\\n\\n            <section>\\n                <h2 class"
+
+data: "=\\\"text-2xl mb-4\\\">With Your Help: The Expansion</h2>\\n                <table class=\\\"text-sm\\\">\\"
+
+data: "n                    <thead>\\n                        <tr>\\n                            <th>Feature</th>\\n                            <th>Current State</th>\\n                            <th>With"
+
+data: " \\\"Room to Grow\\\"</th>\\n                        </tr>\\n                    </thead>\\n                    <tbody>\\n                        <tr>\\n                            <"
+
+data: "td class=\\\"font-bold\\\">Cold Storage</td>\\n                            <td>Limited reach-in coolers</td>\\n                            <td>Double"
+
+data: " capacity; +180,000kg food rescued/year</td>\\n                        </tr>\\n                        <tr>\\n"
+
+data: "                            <td class=\\\"font-bold\\\">Community Kitchen</td>\\n                            <td>Shared, cramped space</td>\\n                            <td>"
+
+data: "3x more classes; custom teaching stations</td>\\n                        </tr>\\n                        <tr>\\n                            <td class=\\\"font"
+
+data: "-bold\\\">Youth Opportunity</td>\\n                            <td>Occasional volunteer roles</td>\\n                            <td>Paid kitchen training program for 4"
+
+data: "0 youth/year</td>\\n                        </tr>\\n                    </tbody>\\n                </table>\\n            </section>\\n\\n            <footer"
+
+data: " class=\\\"footer-line\\\">\\n                <div class=\\\"flex items-center gap-2\\\">\\n                    <span>Prepared with Growth & Co."
+
+data: " &middot; Fundraising Intelligence</span>\\n                    <img src=\\\"http://localhost:3011/local-"
+
+data: "files/files/1/9de1ba9b-c313-4a17-8"
+
+data: "7d6-c9d43c1a8aa0_logo.png\\\" alt=\\\"Logo\\\" class=\\\"h-6"
+
+data: "\\\">\\n                </div>\\n                <div>Sample prepared with fictional data</div>\\n            </footer>\\n        </div>\\n\\"
+
+data: "n        <!-- PAGE 2 -->\\n        <div class=\\\"sheet\\\" id=\\\"page-2\\\">\\n            "
+
+data: "<header class=\\\"flex justify-between items-baseline border-b-2 border-[#8CC63F]"
+
+data: " pb-2 mb-8\\\">\\n                <div class=\\\"lato text-xl\\\">Maplewood Community Food Hub"
+
+data: "</div>\\n                <div class=\\\"lato small-caps text-sm text-gray-500\\\">Campaign"
+
+data: " Status &middot; 2027</div>\\n            </header>\\n\\n            <section class=\\\"mb-10\\\">\\"
+
+data: "n                <h2 class=\\\"text-2xl mb-2\\\">Campaign Progress</h2>\\n                <div class=\\\"flex"
+
+data: " justify-between items-end mb-1\\\">\\n                    <div class=\\\"lato text-3xl text-[#"
+
+data: "8CC63F]\\\">CAD 780,000 <span class=\\\"text-gray-400 text-"
+
+data: "lg\\\">raised</span></div>\\n                    <div class=\\\"lato text-lg\\\">Goal: CAD 1,"
+
+data: "200,000</div>\\n                </div>\\n                <div class=\\\"progress-container\\\">\\n"
+
+data: "                    <div class=\\\"progress-fill\\\" style=\\\"width: 65%;\\\"></div>\\n                </div>\\n                <div class"
+
+data: "=\\\"grid grid-cols-3 gap-4 mt-4\\\">\\n                    <div class=\\\"text-center bg"
+
+data: "-[#F2F8E9] p-3 rounded\\\">\\n                        <div class=\\\"lato font-bold text"
+
+data: "-xl\\\">65%</div>\\n                        <div class=\\\"text-xs uppercase\\\">Of Goal Met</div>\\n                    </div>\\"
+
+data: "n                    <div class=\\\"text-center bg-[#F2F8E9] p-3 rounded\\\">\\n"
+
+data: "                        <div class=\\\"lato font-bold text-xl\\\">412</div>\\n                        <div class"
+
+data: "=\\\"text-xs uppercase\\\">Total Donors</div>\\n                    </div>\\n                    <div class=\\\"text-center"
+
+data: " bg-[#F2F8E9] p-3 rounded\\\">\\n                        <div class=\\\"lato font-"
+
+data: "bold text-xl\\\">100%</div>\\n                        <div class=\\\"text-xs uppercase\\\">Board Participation"
+
+data: "</div>\\n                    </div>\\n                </div>\\n            </section>\\n\\n            <section class=\\\"mb"
+
+data: "-10\\\">\\n                <h2 class=\\\"text-2xl mb-4\\\">Investment Opportunities</h2>\\n                <"
+
+data: "table class=\\\"text-sm\\\">\\n                    <thead>\\n                        <tr>\\n                            <th>Opportunity</th>\\n                            <"
+
+data: "th class=\\\"text-right\\\">Investment</th>\\n                        </tr>\\n                    </thead>\\n                    <tbody>\\n                        <tr>\\"
+
+data: "n                            <td>Naming of the New Community Kitchen</td>\\n                            <td class=\\\"text-right font-bold\\\">$250"
+
+data: ",000</td>\\n                        </tr>\\n                        <tr>\\n                            <td>Industrial Cold Storage Warehouse</td>\\n"
+
+data: "                            <td class=\\\"text-right font-bold\\\">$100,000</td>\\n                        "
+
+data: "</tr>\\n                        <tr>\\n                            <td>Teaching Station (4 available)</td>\\n                            <td class=\\\"text-"
+
+data: "right font-bold\\\">$25,000</td>\\n                        </tr>\\n                        <tr>\\n                            "
+
+data: "<td>Community Harvest Table</td>\\n                            <td class=\\\"text-right font-bold\\\">$5,000</td>\\"
+
+data: "n                        </tr>\\n                        <tr>\\n                            <td>Brick on the Room to Grow Giving Wall</td>\\n                            <td class=\\\""
+
+data: "text-right font-bold\\\">$500</td>\\n                        </tr>\\n                    </tbody>\\n                </table>"
+
+data: "\\n            </section>\\n\\n            <section class=\\\"mb-10\\\">\\n                <h2"
+
+data: " class=\\\"text-2xl mb-4\\\">Why Give Now?</h2>\\n                <div class=\\\"space-"
+
+data: "y-4\\\">\\n                    <div class=\\\"flex gap-4\\\">\\n                        <img src=\\\"https://api"
+
+data: ".iconify.design/fa6-solid/check.svg?color=%238CC63F\\\" class=\\\""
+
+data: "w-5 h-5 mt-1\\\">\\n                        <p class=\\\"text-sm\\\"><strong>Immediate Impact:</strong>"
+
+data: " Every month we wait is another 15,000kg of food that could have been rescued and distributed to families in need"
+
+data: ".</p>\\n                    </div>\\n                    <div class=\\\"flex gap-4\\\">\\n                        <img src=\\\""
+
+data: "https://api.iconify.design/fa6-solid/check.svg?color=%238CC"
+
+data: "63F\\\" class=\\\"w-5 h-5 mt-1\\\">\\n                        <p class=\\\"text-"
+
+data: "sm\\\"><strong>Proven Success:</strong> With 65% already raised and 100% board support, your"
+
+data: " gift is the final push needed to break ground by Fall 2027.</p>\\n                    </div>\\n                    <"
+
+data: "div class=\\\"flex gap-4\\\">\\n                        <img src=\\\"https://api.iconify.design/fa"
+
+data: "6-solid/check.svg?color=%238CC63F\\\" class=\\\"w-5 h"
+
+data: "-5 mt-1\\\">\\n                        <p class=\\\"text-sm\\\"><strong>Future Resilience:</strong> This is a"
+
+data: " one-time capital investment that creates a permanent solution for food security in Maplewood for the next 25 years.</"
+
+data: "p>\\n                    </div>\\n                </div>\\n            </section>\\n\\n            <div class=\\\"cta"
+
+: ping
+
+data: "-box text-center mt-4\\\">\\n                <h3 class=\\\"text-2xl mb-2 uppercase"
+
+data: "\\\">Make a gift that keeps on feeding.</h3>\\n                <p class=\\\"text-sm mb-4\\\">Contact Sarah Miller"
+
+data: ", Campaign Lead, at sarah@maplewoodfoodhub.ca or call 519-555-01"
+
+data: "23 to discuss your impact.</p>\\n                <div class=\\\"inline-block bg-[#8CC63F"
+
+data: "] text-white lato text-sm px-8 py-3 rounded-[3px] uppercase tracking-widest\\\">Donate"
+
+data: " to Room to Grow</div>\\n            </div>\\n\\n            <footer class=\\\"footer-line\\\">\\n                <div"
+
+data: " class=\\\"flex items-center gap-2\\\">\\n                    <span>Prepared with Growth & Co. &middot; Fundraising Intelligence"
+
+data: "</span>\\n                    <img src=\\\"http://localhost:3011/local-files/files/1"
+
+data: "/9de1ba9b-c313-4a17-87d6-c"
+
+data: "9d43c1a8aa0_logo.png\\\" alt=\\\"Logo\\\" class=\\\"h-6"
+
+data: "\\\">\\n                </div>\\n                <div>Sample prepared with fictional data</div>\\n            </footer>\\n        </div>\\n"
+
+data: "    </main>\\n\\n    <button class=\\\"no-print fixed bottom-8 right-8 bg-[#0"
+
+data: "30405] text-white px-6 py-3 rounded-full shadow-lg hover:bg-[#"
+
+data: "5A8A1F] transition-colors lato uppercase text-sm tracking-widest\\\" id=\\\"print-"
+
+data: "button\\\">\\n        Print Document\\n    </button>\\n\\n    <script>\\n        document.getElementById('print-button"
+
+data: "').addEventListener('click', () => window.print());\\n    </script>\\n</body>\\n</html>\", \"edits\": [], \""
+
+data: "final_message\": \"I've created the 2-page print-ready Case for Support for the 'Room to"
+
+data: " Grow' campaign. It features the Maplewood Community Food Hub impact data, a clear campaign progress visualization, and branding elements"
+
+data: " from Growth & Co., including the logo and lime green accents.\"  \n  ,\n  \"remove\": false\n}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"14","prompt":"Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.","model":"Cocktail","userPromptId":13,"datetime":"2026-12-01T14:07:54.369Z","output":{"tool":"document_writer_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/d600d168-ed41-49e0-849f-fe462170c7f7_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a high-quality one-page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\n\n- BRAND: Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD, light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 (headlines), 'Lora' 400 (serif body).\n- LOGO: Include the logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) in the header and footer.\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub' (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to the campaign'.\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow.' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 780,000 raised of CAD 1,200,000', a thick lime green progress bar at 65%, and '412 donors · 9 leadership gifts'.\n- IMPACT SECTION: Row of three light-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600 food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,000), Cold storage room (CAD 100,000), Teaching station (CAD 25,000), Community table (CAD 5,000), Brick (CAD 500).\n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":13,"interactionId":53,"_toolMetadata":{"durationMs":31865,"modelVersion":"gemini-3-flash-preview","responseId":"utQOa-W1IPSF1sgPoNar4AI","promptTokenCount":10581,"candidatesTokenCount":3959,"totalTokenCount":14540,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":38,"type":"documents","project":"maplewood_fundraising_kit","version":1,"entry":"case_for_support.html","files":["case_for_support.html"],"chatId":14,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T14:08:26.366Z","updatedAt":"2026-12-01T14:08:26.366Z"}}
+
+event: end
+data: {}
+

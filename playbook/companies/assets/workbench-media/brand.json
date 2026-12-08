@@ -1,0 +1,169 @@
+{
+  "company_slug": "workbench-media",
+  "extracted_at": "2026-12-01T15:10:32.625Z",
+  "url": "https://workbenchmedia.ca (bot-protected; design + logo from Wayback 2026-07-20)",
+  "title": "Home - WorkBenchMedia",
+  "site_name": "WorkBenchMedia",
+  "description": "​Workbench Media offers web development, PPC advertising, and SEO services for businesses, enhancing online visibility and attracting qualified leads.",
+  "logo": {
+    "file": "logo.webp",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": true,
+    "kind": "img",
+    "text": "Workbench Media",
+    "source": "https://web.archive.org/web/20260720105013im_/https://workbenchmedia.ca/wp-content/uploads/2024/11/Logo-2.webp"
+  },
+  "og_image": "https://workbenchmedia.ca/wp-content/uploads/2024/12/cropped-Group-4-1-2.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://workbenchmedia.ca/wp-content/uploads/2024/12/cropped-Group-4-1-3-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://workbenchmedia.ca/wp-content/uploads/2024/12/cropped-Group-4-1-3-192x192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://workbenchmedia.ca/wp-content/uploads/2024/12/cropped-Group-4-1-3-180x180.png"
+    }
+  ],
+  "palette": {
+    "background": "#262123",
+    "text": "#eeeeee",
+    "heading": "#ffffff",
+    "primary": "#E25F36",
+    "secondary": "#cc3366",
+    "button": "#2f2b2c",
+    "link": "#cc3366",
+    "darkSurface": "#262123",
+    "allAccents": [
+      "#e25f36",
+      "#cc3366"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Urbanist",
+    "body": "Urbanist",
+    "stacks": {
+      "body": "Urbanist, sans-serif",
+      "loaded": [
+        "Urbanist",
+        "Manrope"
+      ],
+      "h1": null,
+      "h2": "Urbanist, sans-serif",
+      "nav": "Manrope, sans-serif",
+      "button": "Urbanist, sans-serif"
+    },
+    "sources": []
+  },
+  "button_radius": "30px",
+  "copy": {
+    "h1": [],
+    "h2": [
+      "Marketing & Websites For Contractors",
+      "For Blue Collar Workers / By Blue Collar Workers",
+      "What is Online Presence?",
+      "Online Visibility is Everything",
+      "Issues and Solutions",
+      "No One is Finding Me on Google",
+      "OUR SOLUTION",
+      "Struggle to Stand Out Among Competitors"
+    ],
+    "nav": [
+      "Home",
+      "Our Services",
+      "Testimonials",
+      "Our Process",
+      "Contact Us",
+      "Web Design",
+      "PPC Ads",
+      "SEO",
+      "Portfolio"
+    ],
+    "buttons": [
+      "Contact Us",
+      "Web Design",
+      "Ads",
+      "SEO",
+      "Get In Touch",
+      "Step 1",
+      "Step 2",
+      "Step 3"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6304,
+      "roles": [
+        "link",
+        "heading",
+        "background",
+        "page"
+      ]
+    },
+    {
+      "hex": "#262123",
+      "weight": 1578,
+      "roles": [
+        "background",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#eeeeee",
+      "weight": 1381,
+      "roles": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "hex": "#2f2b2c",
+      "weight": 823,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#e25f36",
+      "weight": 330,
+      "roles": [
+        "link",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#cc3366",
+      "weight": 180,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#333333",
+      "weight": 11,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#565455",
+      "weight": 9,
+      "roles": [
+        "text"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "Workbench Media",
+  "grid_slides": "1,4,6"
+}

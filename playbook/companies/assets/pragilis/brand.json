@@ -1,0 +1,145 @@
+{
+  "company_slug": "pragilis",
+  "extracted_at": "2026-12-02T19:46:32.951Z",
+  "url": "https://www.pragilis.com/",
+  "title": "Change Management Solutions for Businesses",
+  "site_name": "",
+  "description": "Master change management with proven strategies to drive growth and transformation in your organization. Expert solutions for lasting success.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "",
+    "source": "https://cdn.prod.website-files.com/66f25f01cd4eed74c8cbac1b/66f55059c7980c581173a49e_Logo.svg"
+  },
+  "og_image": "https://cdn.prod.website-files.com/66f25f01cd4eed74c8cbac1b/66f55c17558bc8b4580d7bd3_hero_image.svg",
+  "icons": [
+    {
+      "rel": "shortcut icon",
+      "sizes": "",
+      "href": "https://cdn.prod.website-files.com/66f25f01cd4eed74c8cbac1b/66fd0e84de617cc8161bdd56_Fevicon.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://cdn.prod.website-files.com/66f25f01cd4eed74c8cbac1b/66fced5f0658fa5bfe403b8f_Fevicon.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#335563",
+    "heading": "#335563",
+    "primary": "#335563",
+    "secondary": null,
+    "button": "#335563",
+    "link": "#335563",
+    "darkSurface": null,
+    "allAccents": [
+      "#335563",
+      "#ab1f2d"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Lora",
+    "body": "Plus Jakarta Sans",
+    "stacks": {
+      "body": "\"Plus Jakarta Sans\", sans-serif",
+      "loaded": [
+        "webflow-icons",
+        "Lora",
+        "Montserrat",
+        "Plus Jakarta Sans"
+      ],
+      "h1": "Lora, sans-serif",
+      "h2": "Lora, sans-serif",
+      "nav": "\"Plus Jakarta Sans\", sans-serif",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CLora:300,400,500,600,700%7CPlus+Jakarta+Sans:300,400,500,600,700"
+    ]
+  },
+  "button_radius": null,
+  "copy": {
+    "h1": [
+      "Enable and lead change throughout your organization"
+    ],
+    "h2": [
+      "Why is it so common for change initiatives to fail?",
+      "Need a strategy to guide your organization’s future?",
+      "Ready your people for change",
+      "Put humanity into your change process",
+      "The people side of Pragilis",
+      "‘Change Management’ made simple (not easy)",
+      "Let’s work together. Maybe.",
+      "Why gamble on applying healthy change for your organization?"
+    ],
+    "nav": [
+      "PODCAST",
+      "BLOG",
+      "CASE STUDIES",
+      "LET'S TALK",
+      "PODCAST",
+      "BLOG",
+      "CASE STUDIES",
+      "LET'S TALK"
+    ],
+    "buttons": [
+      "LET'S TALK",
+      "LET’S TALK",
+      "LET’S TALK",
+      "SEE OUR STRATEGY SERVICE",
+      "LET'S TALK",
+      "LET’S TALK",
+      "LET’S TALK",
+      "OUR TEAM"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6416,
+      "roles": [
+        "link",
+        "background",
+        "page"
+      ]
+    },
+    {
+      "hex": "#fafafa",
+      "weight": 2339,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#335563",
+      "weight": 2048,
+      "roles": [
+        "text",
+        "link",
+        "background",
+        "button",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#333333",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#ab1f2d",
+      "weight": 1,
+      "roles": [
+        "background"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "company_slug": "sigma-assessment-systems",
+  "extracted_at": "2026-12-01T13:56:13.912Z",
+  "url": "https://www.sigmaassessmentsystems.com/",
+  "title": "SIGMA Assessment Systems, Inc. | Test Expertise Professionals",
+  "site_name": "SIGMA Assessment Systems",
+  "description": "SIGMA Assessment Systems offers talent assessments, succession planning, coaching & consulting services to help strengthen your organization & leaders.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "SIGMA Assessment Systems Logo",
+    "source": "https://sigmaassess.b-cdn.net/wp-content/themes/sigma/images/sigma-logo.png"
+  },
+  "og_image": "https://sigmaassess.b-cdn.net/wp-content/uploads/2023/10/sigma-bg.jpg",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://sigmaassess.b-cdn.net/wp-content/uploads/2023/10/cropped-favicon-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://sigmaassess.b-cdn.net/wp-content/uploads/2023/10/cropped-favicon-192x192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://sigmaassess.b-cdn.net/wp-content/uploads/2023/10/cropped-favicon-180x180.png"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#212529",
+    "heading": "#12355a",
+    "primary": "#78addd",
+    "secondary": "#12355a",
+    "button": "#ffffff",
+    "link": "#9da013",
+    "darkSurface": "#12355a",
+    "allAccents": [
+      "#78addd",
+      "#12355a",
+      "#9da013",
+      "#babf10"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Montserrat",
+    "body": "Open Sans",
+    "stacks": {
+      "body": "\"Open Sans\", sans-serif",
+      "loaded": [
+        "Montserrat",
+        "Open Sans",
+        "swiper-icons"
+      ],
+      "h1": "Montserrat, sans-serif",
+      "h2": "Montserrat, sans-serif",
+      "nav": "\"Open Sans\", sans-serif",
+      "button": "\"Open Sans\", sans-serif"
+    },
+    "sources": []
+  },
+  "button_radius": "6px",
+  "copy": {
+    "h1": [
+      "SIGMA ASSESSMENT SYSTEMS"
+    ],
+    "h2": [
+      "Develop your leaders. Strengthen your organization.",
+      "Our Services",
+      "Leadership Assessments",
+      "Leadership Development",
+      "Succession Planning",
+      "Executive Coaching",
+      "Personality & Clinical Assessments",
+      "Who We Work With"
+    ],
+    "nav": [
+      "Our Company",
+      "Resources",
+      "Support",
+      "Contact",
+      "Leadership Assessments",
+      "Leadership Development",
+      "Succession Planning",
+      "Executive Coaching",
+      "Personality & Clinical Assessments"
+    ],
+    "buttons": [
+      "LEARN MORE",
+      "LEARN MORE",
+      "LEARN MORE",
+      "LEARN MORE",
+      "LEARN MORE",
+      "CONTACT US",
+      "Accept All",
+      "Reject All"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 7747,
+      "roles": [
+        "link",
+        "heading",
+        "background",
+        "button",
+        "page"
+      ]
+    },
+    {
+      "hex": "#12355a",
+      "weight": 1718,
+      "roles": [
+        "background",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#78addd",
+      "weight": 853,
+      "roles": [
+        "link",
+        "background",
+        "button",
+        "border"
+      ]
+    },
+    {
+      "hex": "#353535",
+      "weight": 240,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#9da013",
+      "weight": 239,
+      "roles": [
+        "link",
+        "text"
+      ]
+    },
+    {
+      "hex": "#babf10",
+      "weight": 160,
+      "roles": [
+        "link",
+        "border"
+      ]
+    },
+    {
+      "hex": "#212529",
+      "weight": 144,
+      "roles": [
+        "text"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "SIGMA Assessment Systems",
+  "grid_slides": "1,3,4"
+}

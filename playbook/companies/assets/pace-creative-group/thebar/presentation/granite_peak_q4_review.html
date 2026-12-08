@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Granite Peak Q4 2026 Pipeline Review</title>
+  <meta name="description" content="Lead generation and pipeline performance review for Q4 2026.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --violet: #6B29D6;
+      --deep-purple: #2A0F6B;
+      --lavender: #D7C8F9;
+      --teal: #248284;
+      --charcoal: #2B2B2B;
+      --body: #4B4B55;
+      --light-grey: #F6F5FA;
+    }
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: var(--body);
+    }
+    .bg-pace-gradient {
+      background: linear-gradient(135deg, var(--deep-purple) 0%, var(--violet) 100%);
+    }
+    .logo-tab {
+      background: white;
+      border-radius: 0 0 12px 12px;
+      padding: 12px 24px;
+      position: absolute;
+      top: 0;
+      left: 60px;
+      z-index: 50;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+    .glass-cube {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transform: rotate(45deg);
+    }
+    .text-balance { text-wrap: balance; }
+    .slide-footer {
+      position: absolute;
+      bottom: 24px;
+      right: 48px;
+      font-size: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide bg-pace-gradient text-white flex flex-col justify-center px-24 overflow-hidden" id="slide-1">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      <div class="glass-cube w-64 h-64 top-[-100px] right-[10%]"></div>
+      <div class="glass-cube w-96 h-96 bottom-[-150px] right-[25%]"></div>
+      <div class="glass-cube w-48 h-48 top-[20%] left-[60%]"></div>
+      
+      <h1 class="text-8xl font-bold mb-6 relative z-10 leading-tight">
+        Q4 <span class="italic text-[var(--lavender)]">pipeline</span> review
+      </h1>
+      <p class="text-4xl font-medium opacity-90">Granite Peak Software &middot; January 2027</p>
+    </section>
+
+    <!-- SLIDE 2: STATS -->
+    <section class="slide bg-white p-24" id="slide-2">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      <h2 class="text-6xl font-bold text-[var(--charcoal)] mb-16 mt-12">The quarter in numbers</h2>
+      <div class="grid grid-cols-2 gap-12">
+        <div class="bg-[var(--light-grey)] p-10 rounded-2xl border-l-8 border-[var(--violet)] shadow-sm">
+          <p class="text-2xl font-semibold uppercase tracking-wider mb-2">MQLs</p>
+          <div class="flex items-end gap-4">
+            <span class="text-8xl font-bold text-[var(--violet)] leading-none">486</span>
+            <span class="text-3xl font-bold text-[var(--teal)] mb-2 tracking-tight">&uarr; 34%</span>
+          </div>
+        </div>
+        <div class="bg-[var(--light-grey)] p-10 rounded-2xl border-l-8 border-[var(--violet)] shadow-sm">
+          <p class="text-2xl font-semibold uppercase tracking-wider mb-2">SQLs</p>
+          <div class="flex items-end gap-4">
+            <span class="text-8xl font-bold text-[var(--violet)] leading-none">142</span>
+            <span class="text-3xl font-bold text-[var(--teal)] mb-2 tracking-tight">&uarr; 41%</span>
+          </div>
+        </div>
+        <div class="bg-[var(--light-grey)] p-10 rounded-2xl border-l-8 border-[var(--violet)] shadow-sm">
+          <p class="text-2xl font-semibold uppercase tracking-wider mb-2">New Pipeline</p>
+          <div class="flex items-end gap-4">
+            <span class="text-7xl font-bold text-[var(--violet)] leading-none">CAD 3.8M</span>
+          </div>
+        </div>
+        <div class="bg-[var(--light-grey)] p-10 rounded-2xl border-l-8 border-[var(--violet)] shadow-sm">
+          <p class="text-2xl font-semibold uppercase tracking-wider mb-2">Cost Per MQL</p>
+          <div class="flex items-end gap-4">
+            <span class="text-7xl font-bold text-[var(--violet)] leading-none">CAD 118</span>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 3: CHANNELS -->
+    <section class="slide bg-white p-24 flex flex-col" id="slide-3">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      <h2 class="text-6xl font-bold text-[var(--charcoal)] mb-12 mt-12">Where the leads came from</h2>
+      <div class="flex-1 min-h-0 w-full">
+        <canvas id="channelsChart"></canvas>
+      </div>
+      <div class="slide-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 4: ABM -->
+    <section class="slide bg-white p-24" id="slide-4">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      <h2 class="text-6xl font-bold text-[var(--charcoal)] mb-16 mt-12">ABM: 37 of 60 accounts engaged</h2>
+      <div class="grid grid-cols-5 gap-12 items-center">
+        <div class="col-span-2 h-[400px] relative">
+          <canvas id="abmChart"></canvas>
+          <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div class="text-center">
+              <span class="text-8xl font-bold text-[var(--violet)]">62%</span>
+              <p class="text-2xl font-semibold text-[var(--body)] uppercase">Engaged</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-3 space-y-8">
+          <div class="flex gap-6 items-start">
+            <div class="w-12 h-12 rounded-full bg-[var(--lavender)] flex items-center justify-center flex-shrink-0">
+              <img src="https://api.iconify.design/fa6-solid/plus.svg?color=%236B29D6" class="w-6 h-6" />
+            </div>
+            <p class="text-3xl font-medium">High-intent behavior identified in 12 legacy accounts previously stagnant.</p>
+          </div>
+          <div class="flex gap-6 items-start">
+            <div class="w-12 h-12 rounded-full bg-[var(--lavender)] flex items-center justify-center flex-shrink-0">
+              <img src="https://api.iconify.design/fa6-solid/plus.svg?color=%236B29D6" class="w-6 h-6" />
+            </div>
+            <p class="text-3xl font-medium">Content engagement focused heavily on ROI and efficiency benchmarks.</p>
+          </div>
+          <div class="flex gap-6 items-start">
+            <div class="w-12 h-12 rounded-full bg-[var(--lavender)] flex items-center justify-center flex-shrink-0">
+              <img src="https://api.iconify.design/fa6-solid/plus.svg?color=%236B29D6" class="w-6 h-6" />
+            </div>
+            <p class="text-3xl font-medium">Personalized landing pages saw a 22% higher time-on-page vs. standard site.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 5: MOMENTUM -->
+    <section class="slide bg-white p-24" id="slide-5">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      <h2 class="text-6xl font-bold text-[var(--charcoal)] mb-8 mt-12">Momentum</h2>
+      <div class="flex gap-8 mb-8">
+        <div class="bg-[var(--lavender)] px-8 py-4 rounded-full border-2 border-[var(--violet)]">
+          <p class="text-2xl font-bold text-[var(--violet)]">LinkedIn Ad CTR: 0.92%</p>
+        </div>
+      </div>
+      <div class="flex-1 min-h-[400px] w-full">
+        <canvas id="momentumChart"></canvas>
+      </div>
+      <div class="slide-footer">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 6: CLOSING -->
+    <section class="slide bg-pace-gradient text-white p-24 flex flex-col justify-center overflow-hidden" id="slide-6">
+      <div class="logo-tab">
+        <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" class="h-[44px] w-auto" alt="Pace Creative">
+      </div>
+      
+      <div class="glass-cube w-96 h-96 top-[-200px] left-[-100px] opacity-20"></div>
+      
+      <h2 class="text-8xl font-bold mb-16 leading-tight">
+        Fill in the <span class="italic text-[var(--lavender)]">strategy</span> gap.
+      </h2>
+
+      <div class="bg-white/10 backdrop-blur-md rounded-3xl p-12 border border-white/20 max-w-4xl">
+        <h3 class="text-3xl font-bold uppercase tracking-widest text-[var(--lavender)] mb-8">Q1 2027 Execution Plan</h3>
+        <ul class="space-y-6 text-3xl font-medium">
+          <li class="flex items-center gap-4">
+            <div class="w-4 h-4 bg-[var(--lavender)] rounded-full"></div>
+            Launch ABM wave 2 (40 new accounts)
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-4 h-4 bg-[var(--lavender)] rounded-full"></div>
+            "Mine Planning Benchmark 2027" eBook release
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-4 h-4 bg-[var(--lavender)] rounded-full"></div>
+            2 Webinars with customer speakers
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-4 h-4 bg-[var(--lavender)] rounded-full"></div>
+            Sales-enablement kit refresh & deployment
+          </li>
+        </ul>
+      </div>
+
+      <div class="absolute bottom-12 right-12 text-xl opacity-60 italic">
+        Sample prepared with fictional data
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') { setTimeout(initCharts, 100); return; }
+      Chart.defaults.font.size = 22;
+      Chart.defaults.font.family = "'Outfit', sans-serif";
+      Chart.defaults.color = '#4B4B55';
+
+      // Channels Chart (Horizontal Bar)
+      new Chart(document.getElementById('channelsChart'), {
+        type: 'bar',
+        data: {
+          labels: ['LinkedIn Ads', 'Content/eBooks', 'Google Ads', 'Webinars'],
+          datasets: [{
+            label: 'MQLs',
+            data: [214, 118, 96, 58],
+            backgroundColor: '#6B29D6',
+            borderRadius: 8,
+            barThickness: 50
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, border: { display: false } },
+            y: { grid: { display: false }, border: { display: false } }
+          }
+        }
+      });
+
+      // ABM Donut Chart
+      new Chart(document.getElementById('abmChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Engaged', 'Unengaged'],
+          datasets: [{
+            data: [37, 23],
+            backgroundColor: ['#6B29D6', '#F6F5FA'],
+            borderWidth: 0,
+            cutout: '80%'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      // Momentum Line Chart
+      new Chart(document.getElementById('momentumChart'), {
+        type: 'line',
+        data: {
+          labels: ['October', 'November', 'December'],
+          datasets: [{
+            label: 'Monthly MQLs',
+            data: [142, 161, 183],
+            borderColor: '#6B29D6',
+            backgroundColor: 'rgba(107, 41, 214, 0.1)',
+            fill: true,
+            tension: 0.4,
+            pointRadius: 8,
+            pointBackgroundColor: '#6B29D6',
+            borderWidth: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: false, grid: { color: '#f0f0f0' } },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+    }
+    window.onload = initCharts;
+  </script>
+</body>
+</html>

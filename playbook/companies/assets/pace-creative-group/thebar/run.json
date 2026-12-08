@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "17",
+  "userPromptId": 16,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/a598463c-339c-41d1-9473-77fa12143d4e_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Build a one-page ACCOUNT-BASED (ABM) LANDING PAGE for Granite Peak Software. \n\n- BRANDING: Use Pace Creative brand guidelines. Deep purple gradient hero (#2A0F6B → #6B29D6) with translucent glass-cube shapes drawn in CSS/SVG. White content sections below. Use Google Font 'Outfit' (600/700 headlines, 400 body). Headlines: sentence case with one key word in ITALIC 700. \n- HEADER: Deep-purple bar with white 'GRANITE PEAK' (Outfit 700) on left. Nav (Product, Results, Customers, Resources) in white uppercase. Outlined white button 'BOOK A DEMO'. Place logo.png (http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png) on a white tab with rounded bottom corners hanging from the top left.\n- HERO: Headline 'Plan your mine in *days*, not weeks.' (italic 'days', lavender #D7C8F9 text). Subline 'For operations leaders who are tired of 10-day planning cycles.' Buttons: Solid white 'SEE THE 3-DAY PLAN' (violet text) and outlined 'BOOK A DEMO'. Right side: White rounded card with SVG mine-plan map/contour lines and KPI strip (10 → 3 days · 92% accuracy).\n- RESULTS: 'Proven at Northern Ridge Mining' section with 4 white stat cards: 10 → 3 days, -14% idle time, 78% → 92% accuracy, 7-month payback. Violet #6B29D6 numbers.\n- AUDIENCE: 'Built for your team' with 3 cards: Mine planners, Operations managers, Finance.\n- FOOTER: 'Digital enablement by Pace Creative' with logo on white and 'Sample prepared with fictional data'.",
+            "project": "granite_peak_brand_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page SALES ENABLEMENT CASE STUDY (US Letter). \n\n- BRANDING: Pace Creative style. Violet #6B29D6, Deep purple #2A0F6B, Lavender #D7C8F9, Charcoal #2B2B2B. Font: Outfit.\n- PAGE 1: Deep-purple header band with 'GRANITE PEAK' (white) and 'CUSTOMER STORY' (lavender caps). Title: 'How Northern Ridge Mining cut planning from 10 days to 3' (Outfit 700, charcoal, '3' in violet italic). Row of 4 results: 10 → 3 days, -14% idle time, 92% accuracy, 7-month payback. Columns for 'The challenge' and 'The solution'.\n- PAGE 2: 'The results' section with a bar chart (planning days 10 vs 3; accuracy 78% vs 92%) using violet and lavender. Pull-quote card: '*Northern Ridge Mining has transformed our operational cadence.*' - Daniel Roy, Mine Operations Manager (violet italic). 'Why it worked' list with violet plus-sign bullets. CTA box 'See your 3-day plan'.\n- FOOTER: Pace Creative logo (http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png) on white tab, 'Prepared with Pace Creative · Digital Enablement' and 'Sample prepared with fictional data'.",
+            "project": "granite_peak_brand_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide Q4 2026 LEAD GENERATION & PIPELINE REVIEW deck (16:9). \n\n- BRANDING: Pace Creative style. Logo.png (http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png) on a white tab top-left on EVERY slide. Use Outfit font.\n- SLIDE 1 (Cover): Purple gradient #2A0F6B → #6B29D6 with glass-cube shapes. 'Q4 *pipeline* review' (italic lavender 'pipeline'). 'Granite Peak Software · January 2027'.\n- SLIDE 2 (Stats): 'The quarter in numbers'. 4 violet numbers: 486 MQLs, 142 SQLs, CAD 3.8M pipeline, CAD 118/MQL. Teal #248284 deltas (+34%, +41%).\n- SLIDE 3 (Channels): 'Where the leads came from'. Horizontal bar chart (Chart.js or SVG): LinkedIn Ads (214), Content (118), Google Ads (96), Webinars (58). Violet bars.\n- SLIDE 4 (ABM): 'ABM: 37 of 60 accounts engaged'. 62% donut chart. 3 takeaways about engagement.\n- SLIDE 5 (Trends): 'Momentum'. Line chart: Oct 142 → Nov 161 → Dec 183. LinkedIn CTR 0.92% callout.\n- SLIDE 6 (Closing): Purple background. 'Fill in the *strategy* gap.' (white). Q1 plan: ABM wave 2, eBook, 2 webinars, kit refresh. 'Sample prepared with fictional data' small at bottom right.",
+            "project": "granite_peak_brand_kit",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "granite_peak_brand_kit",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "granite_peak_q4_review.html"
+      ],
+      "creation": {
+        "id": 45,
+        "project": "granite_peak_brand_kit",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 46,
+        "project": "granite_peak_brand_kit",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "case_study.html"
+      ],
+      "creation": {
+        "id": 47,
+        "project": "granite_peak_brand_kit",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 46
+}

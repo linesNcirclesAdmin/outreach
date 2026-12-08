@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leadership Assessment Feedback Report - Jordan Ellis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        :root {
+            --navy: #12355A;
+            --olive: #9DA013;
+            --lime: #BABF10;
+            --soft-blue: #78ADDD;
+            --bg-light: #F4F7F2;
+            --text-body: #4A5560;
+            --hairline: #DDE3D6;
+        }
+        body { margin: 0; background: #e5e7eb; font-family: 'Open Sans', sans-serif; color: var(--text-body); }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { 
+            width: 215.9mm; 
+            height: 279.4mm; 
+            box-sizing: border-box; 
+            flex-shrink: 0; 
+            overflow: hidden; 
+            position: relative; 
+            background: #fff; 
+            padding: 15.24mm; 
+            box-shadow: 0 4px 16px rgba(0,0,0,.12); 
+            display: flex;
+            flex-direction: column;
+        }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; font-weight: 800; color: var(--navy); }
+        .text-olive { color: var(--olive); }
+        .text-navy { color: var(--navy); }
+        .bg-navy { background-color: var(--navy); }
+        .border-olive { border-color: var(--olive); }
+        .border-hairline { border-color: var(--hairline); }
+        
+        .percentile-scale {
+            height: 8px;
+            background: linear-gradient(90deg, #eee 0%, #eee 100%);
+            border-radius: 4px;
+            position: relative;
+            margin: 20px 0;
+        }
+        .percentile-marker {
+            position: absolute;
+            top: -12px;
+            width: 4px;
+            height: 32px;
+            background: var(--olive);
+            transform: translateX(-50%);
+        }
+        .percentile-label {
+            position: absolute;
+            top: 24px;
+            transform: translateX(-50%);
+            font-weight: bold;
+            color: var(--olive);
+        }
+
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        .print-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--navy);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 999px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <header class="flex justify-between items-end mb-4">
+                <img src="http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png" alt="SIGMA Logo" class="h-12 w-auto">
+                <div class="text-right">
+                    <div class="text-[10pt] font-bold tracking-widest text-navy">LEADERSHIP ASSESSMENT &middot; FEEDBACK REPORT</div>
+                </div>
+            </header>
+            <div class="w-full h-[2px] bg-olive mb-10"></div>
+
+            <section class="mb-8">
+                <h1 class="text-5xl uppercase mb-2">Jordan Ellis</h1>
+                <p class="text-xl font-semibold mb-4 text-gray-600">Director of Patient Care &middot; Lakeview Regional Health &middot; November 2026</p>
+                <div class="inline-block border border-hairline bg-slate-50 px-4 py-2 rounded">
+                    <p class="text-sm text-navy font-semibold">360 feedback: 14 raters (1 manager &middot; 5 peers &middot; 8 direct reports)</p>
+                </div>
+            </section>
+
+            <section class="mb-12 bg-gray-50 p-8 rounded-lg border-l-4 border-olive">
+                <h2 class="text-lg mb-2 uppercase tracking-wide">Overall Leadership Index</h2>
+                <div class="flex items-baseline gap-2 mb-2">
+                    <span class="text-4xl font-extrabold text-navy">73rd</span>
+                    <span class="text-xl font-bold text-gray-500">percentile</span>
+                </div>
+                <div class="percentile-scale mt-8">
+                    <div class="absolute left-0 text-[10px] -top-6 text-gray-400">0</div>
+                    <div class="absolute left-1/2 border-l border-dashed border-gray-400 h-8 -top-4"></div>
+                    <div class="absolute left-1/2 text-[10px] -top-6 -translate-x-1/2 text-gray-400">50 (Norm)</div>
+                    <div class="absolute right-0 text-[10px] -top-6 text-gray-400">100</div>
+                    <div class="percentile-marker" style="left: 73%;"></div>
+                    <div class="percentile-label" style="left: 73%;">73rd</div>
+                </div>
+            </section>
+
+            <section class="flex-grow">
+                <h2 class="text-lg mb-6 uppercase tracking-wide">Competency Profile</h2>
+                <div class="h-[400px] w-full relative">
+                    <canvas id="competencyChart"></canvas>
+                </div>
+                <p class="text-[9pt] mt-4 text-gray-500 italic">Percentiles represent your performance relative to a healthcare leader norm group. Bars in olive indicate strengths (&ge;70th percentile).</p>
+            </section>
+
+            <footer class="mt-auto pt-4 border-t border-hairline flex justify-between items-center text-[8pt] text-gray-400">
+                <div class="font-semibold">SIGMA Assessment Systems &middot; Develop your leaders. Strengthen your organization.</div>
+                <div>Sample prepared with fictional data</div>
+            </footer>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <header class="flex justify-between items-end mb-4">
+                <img src="http://localhost:3011/local-files/files/1/213b0169-b6fc-4542-a420-3e129f6a05bd_logo.png" alt="SIGMA Logo" class="h-12 w-auto">
+                <div class="text-right text-navy font-bold text-[10pt] tracking-widest">JORDAN ELLIS &middot; FEEDBACK REPORT</div>
+            </header>
+            <div class="w-full h-[2px] bg-olive mb-10"></div>
+
+            <div class="grid grid-cols-2 gap-12 mb-12">
+                <section>
+                    <h2 class="text-xl mb-4 uppercase tracking-tight flex items-center gap-2">
+                        <span class="w-2 h-6 bg-olive inline-block"></span>
+                        Your Strengths
+                    </h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="text-olive text-sm uppercase mb-1">Building Trust</h3>
+                            <p class="text-sm leading-relaxed text-gray-700">You consistently demonstrate high competence in building relationships across clinical and administrative units. Raters noted your ability to establish trust through transparency and reliability.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-olive text-sm uppercase mb-1">Communication</h3>
+                            <p class="text-sm leading-relaxed text-gray-700">Your communication style is described as clear, calm, and effective even under high-pressure scenarios common in the regional health environment.</p>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <h2 class="text-xl mb-4 uppercase tracking-tight flex items-center gap-2">
+                        <span class="w-2 h-6 bg-soft-blue inline-block"></span>
+                        Development Priorities
+                    </h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="text-[var(--soft-blue)] text-sm uppercase mb-1">Leading Change</h3>
+                            <p class="text-sm leading-relaxed text-gray-700">While your strategic thinking is strong, focus on involving staff earlier in the change process to increase buy-in and reduce uncertainty during transitions.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-[var(--soft-blue)] text-sm uppercase mb-1">Coaching Others</h3>
+                            <p class="text-sm leading-relaxed text-gray-700">Increase the frequency of formal and informal 1:1 sessions. Moving from directive management to a coaching-first approach will empower your direct reports.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="mb-12">
+                <h2 class="text-xl mb-6 uppercase tracking-tight text-navy">Your Development Plan</h2>
+                <div class="relative">
+                    <div class="absolute left-[15px] top-0 bottom-0 w-[2px] bg-hairline"></div>
+                    <div class="space-y-8 relative">
+                        <div class="flex items-start gap-6">
+                            <div class="w-8 h-8 rounded-full bg-navy text-white flex items-center justify-center shrink-0 z-10 font-bold text-xs">01</div>
+                            <div>
+                                <p class="font-bold text-navy">Jan &ndash; Mar 2027: Executive Coaching</p>
+                                <p class="text-sm text-gray-600">Three targeted 1:1 sessions focusing on change leadership and coaching frameworks.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="w-8 h-8 rounded-full bg-olive text-white flex items-center justify-center shrink-0 z-10 font-bold text-xs">02</div>
+                            <div>
+                                <p class="font-bold text-navy">Apr &ndash; Jun 2027: Leading Through Change Cohort</p>
+                                <p class="text-sm text-gray-600">Participation in the four-module leadership development program with the Lakeview cohort.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="w-8 h-8 rounded-full bg-soft-blue text-white flex items-center justify-center shrink-0 z-10 font-bold text-xs">03</div>
+                            <div>
+                                <p class="font-bold text-navy">July 2027: Follow-up Assessment</p>
+                                <p class="text-sm text-gray-600">Post-program 360 feedback to measure progress and refine ongoing development goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-auto bg-slate-50 p-6 rounded border border-hairline">
+                <h2 class="text-xs uppercase tracking-widest mb-2 font-bold">How to read this report</h2>
+                <p class="text-xs leading-relaxed text-gray-600">
+                    This report displays your leadership competencies as percentiles compared to a healthcare leader norm group. A 73rd percentile means you scored higher than 73% of leaders in that specific group. Focus on leveraging your top-tier strengths while creating targeted growth plans for areas below the 70th percentile.
+                </p>
+            </section>
+
+            <footer class="mt-8 pt-4 border-t border-hairline flex justify-between items-center text-[8pt] text-gray-400">
+                <div class="font-semibold">SIGMA Assessment Systems &middot; Develop your leaders. Strengthen your organization.</div>
+                <div>Sample prepared with fictional data</div>
+            </footer>
+        </div>
+    </main>
+
+    <button class="no-print print-btn" id="print-button">Print Report</button>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+
+        function initCharts() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initCharts, 100);
+                return;
+            }
+
+            const ctx = document.getElementById('competencyChart').getContext('2d');
+            const data = [
+                { label: 'Building relationships', value: 88 },
+                { label: 'Communication', value: 84 },
+                { label: 'Strategic thinking', value: 78 },
+                { label: 'Decision making', value: 71 },
+                { label: 'Driving results', value: 69 },
+                { label: 'Coaching others', value: 62 },
+                { label: 'Change leadership', value: 57 }
+            ];
+
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: data.map(d => d.label),
+                    datasets: [{
+                        data: data.map(d => d.value),
+                        backgroundColor: data.map(d => d.value >= 70 ? '#9DA013' : '#78ADDD'),
+                        barThickness: 24,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            enabled: true,
+                            callbacks: {
+                                label: (context) => ` ${context.raw}th Percentile`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            min: 0,
+                            max: 100,
+                            grid: {
+                                drawBorder: false,
+                                color: (context) => context.tick.value === 50 ? '#BABF10' : '#f0f0f0',
+                                lineWidth: (context) => context.tick.value === 50 ? 2 : 1,
+                                borderDash: (context) => context.tick.value === 50 ? [5, 5] : []
+                            },
+                            ticks: {
+                                font: { family: 'Open Sans', size: 10 },
+                                callback: (val) => val + '%'
+                            }
+                        },
+                        y: {
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: 'Montserrat', weight: '700', size: 12 },
+                                color: '#12355A'
+                            }
+                        }
+                    }
+                },
+                plugins: [{
+                    id: 'normLineLabel',
+                    afterDraw: (chart) => {
+                        const { ctx, scales: { x, y } } = chart;
+                        const xPos = x.getPixelForValue(50);
+                        ctx.save();
+                        ctx.textAlign = 'center';
+                        ctx.fillStyle = '#9DA013';
+                        ctx.font = 'bold 9px Open Sans';
+                        ctx.fillText('NORM GROUP AVERAGE', xPos, y.bottom + 15);
+                        ctx.restore();
+                    }
+                }]
+            });
+        }
+
+        initCharts();
+    </script>
+</body>
+</html>

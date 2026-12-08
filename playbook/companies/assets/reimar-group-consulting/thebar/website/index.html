@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridge Street Bakery | Every Loaf Builds a Future</title>
+    <meta name="description" content="Opening Spring 2027. A social enterprise by Harbour Bridge Community Services training youth facing barriers to employment.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #111111;
+        }
+        .bg-crimson {
+            background-color: #AE1B23;
+        }
+        .text-crimson {
+            color: #AE1B23;
+        }
+        .border-crimson {
+            border-color: #AE1B23;
+        }
+        .bg-dark-crimson {
+            background-color: #8A1622;
+        }
+        .gradient-swirl {
+            background: linear-gradient(135deg, #E8531F 0%, #F7A823 100%);
+        }
+        .btn-outline-white {
+            border: 2px solid white;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .btn-outline-white:hover {
+            background-color: white;
+            color: #AE1B23;
+        }
+        .btn-white-fill {
+            background-color: white;
+            color: #111111;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .btn-white-fill:hover {
+            background-color: #F4F4F4;
+        }
+        .impact-card-white {
+            border: 2px solid #111111;
+        }
+        .nav-link:hover {
+            color: #AE1B23;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-[1440px] mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17 18C15.8954 18 15 17.1046 15 16C15 14.8954 15.8954 14 17 14C18.1046 14 19 14.8954 19 16C19 17.1046 18.1046 18 17 18ZM7 18C5.89543 18 5 17.1046 5 16C5 14.8954 5.89543 14 7 14C8.10457 14 9 14.8954 9 16C9 17.1046 8.10457 18 7 18ZM12 18C10.8954 18 10 17.1046 10 16C10 14.8954 10.8954 14 12 14C13.1046 14 14 14.8954 14 16C14 17.1046 13.1046 18 12 18ZM12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 22 12 22" stroke="#AE1B23" stroke-width="1.5" />
+                    <path d="M4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12" stroke="#AE1B23" stroke-width="1.5" />
+                </svg>
+                <span class="text-2xl font-[800] tracking-tight">Bridge Street Bakery</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#" class="nav-link font-bold text-sm uppercase tracking-wider">Menu</a>
+                <a href="#" class="nav-link font-bold text-sm uppercase tracking-wider">Our Mission</a>
+                <a href="#" class="nav-link font-bold text-sm uppercase tracking-wider">Wholesale</a>
+                <a href="#" class="nav-link font-bold text-sm uppercase tracking-wider">Visit</a>
+                <a href="#" class="bg-crimson text-white px-6 py-2.5 rounded-lg font-bold hover:bg-dark-crimson transition-colors">Visit us</a>
+            </nav>
+
+            <button class="md:hidden">
+                <img src="https://api.iconify.design/fa6-solid/bars.svg" class="w-6 h-6" />
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="flex flex-col lg:flex-row min-h-[600px]">
+        <!-- Left Illustration -->
+        <div class="lg:w-1/2 bg-white flex items-center justify-center p-12">
+            <svg viewBox="0 0 500 400" class="w-full max-w-lg">
+                <!-- Ground -->
+                <line x1="50" y1="350" x2="450" y2="350" stroke="#111111" stroke-width="4" />
+                <!-- Building Structure -->
+                <rect x="100" y="100" width="300" height="250" fill="none" stroke="#AE1B23" stroke-width="4" />
+                <!-- Awning -->
+                <path d="M90 100 L410 100 L390 140 L110 140 Z" fill="#AE1B23" />
+                <path d="M110 140 Q130 160 150 140 Q170 160 190 140 Q210 160 230 140 Q250 160 270 140 Q290 160 310 140 Q330 160 350 140 Q370 160 390 140" fill="#F7A823" />
+                <!-- Windows -->
+                <rect x="130" y="180" width="80" height="100" fill="none" stroke="#111111" stroke-width="2" />
+                <line x1="130" y1="230" x2="210" y2="230" stroke="#111111" stroke-width="1" />
+                <line x1="170" y1="180" x2="170" y2="280" stroke="#111111" stroke-width="1" />
+                <!-- Door -->
+                <rect x="260" y="180" width="70" height="170" fill="none" stroke="#AE1B23" stroke-width="3" />
+                <circle cx="315" cy="265" r="4" fill="#111111" />
+                <!-- Display -->
+                <path d="M145 255 Q170 240 195 255" stroke="#F7A823" stroke-width="3" fill="none" />
+                <path d="M145 270 Q170 255 195 270" stroke="#F7A823" stroke-width="3" fill="none" />
+            </svg>
+        </div>
+
+        <!-- Right Content -->
+        <div class="lg:w-1/2 bg-crimson p-12 lg:p-24 flex flex-col justify-center text-white relative">
+            <div class="absolute top-8 right-8 bg-white p-2 rounded-xl">
+                <img src="http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png" alt="Reimar Group Logo" style="height: 36px; width: auto;" />
+            </div>
+            
+            <h1 class="text-5xl lg:text-7xl font-[800] mb-8 leading-tight">Every loaf builds a future.</h1>
+            <p class="text-xl lg:text-2xl mb-12 opacity-90 max-w-xl">
+                Opening spring 2027 on Bridge Street. Each purchase funds paid training for youth facing barriers to work.
+            </p>
+            
+            <div class="flex flex-wrap gap-4">
+                <a href="#" class="btn-outline-white px-8 py-4 font-bold text-lg inline-block">See the menu</a>
+                <a href="#" class="btn-white-fill px-8 py-4 font-bold text-lg inline-block">Our mission</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Row -->
+    <section class="py-20 px-6 max-w-[1440px] mx-auto">
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-crimson text-white p-12 rounded-lg flex flex-col items-center text-center">
+                <img src="https://api.iconify.design/fa6-solid/briefcase.svg?color=white" class="w-12 h-12 mb-6" alt="Jobs" />
+                <h3 class="text-3xl lg:text-4xl font-[800]">12 paid training positions every year</h3>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white impact-card-white p-12 rounded-lg flex flex-col items-center text-center">
+                <img src="https://api.iconify.design/fa6-solid/chart-line.svg?color=black" class="w-12 h-12 mb-6" alt="Growth" />
+                <h3 class="text-3xl lg:text-4xl font-[800]">70% of trainees employed within 6 months</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wholesale Section -->
+    <section class="py-24 bg-light-grey text-center border-y border-gray-200">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="w-16 h-1 gradient-swirl mx-auto mb-8"></div>
+            <h2 class="text-4xl font-[800] mb-6">Wholesale for local businesses</h2>
+            <p class="text-xl mb-10 text-gray-700">
+                Support social impact at scale. From local cafés to corporate pantries, we provide artisanal bread and pastries that make a difference.
+            </p>
+            <a href="#" class="bg-crimson text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-dark-crimson transition-colors inline-block">Become a wholesale partner</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4">
+                <span class="text-sm text-gray-500 font-bold uppercase tracking-widest">Strategy by</span>
+                <img src="http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png" alt="Reimar Group" style="height: 32px; width: auto;" />
+            </div>
+            
+            <div class="text-center md:text-right">
+                <p class="text-xs text-gray-400 mb-2 italic">Sample prepared with fictional data</p>
+                <p class="text-sm text-gray-600 font-bold">&copy; 2026 Bridge Street Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

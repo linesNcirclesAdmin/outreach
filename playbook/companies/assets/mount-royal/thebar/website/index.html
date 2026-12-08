@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leading Through Change | Bow River Housing Association</title>
+    <meta name="description" content="Custom Training Program by Mount Royal University Continuing Education">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mruNavy: '#003A5F',
+                        mruBlue: '#0F76D7',
+                        mruLightBlue: '#A7E2FC',
+                        mruGrey: '#F4F6F8',
+                    },
+                    fontFamily: {
+                        sans: ['Open Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .corner-bracket-tl { position: absolute; top: 0; left: 0; width: 40px; height: 40px; border-top: 4px solid #A7E2FC; border-left: 4px solid #A7E2FC; }
+        .corner-bracket-br { position: absolute; bottom: 0; right: 0; width: 40px; height: 40px; border-bottom: 4px solid #A7E2FC; border-right: 4px solid #A7E2FC; }
+        .nav-link:hover { color: #0F76D7; }
+        .btn-mru { background-color: #0F76D7; border-radius: 4px; color: #FFFFFF; font-weight: 600; padding: 10px 24px; transition: opacity 0.2s; }
+        .btn-mru:hover { opacity: 0.9; }
+    </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+    <!-- Header -->
+    <header class="sticky top-0 bg-white z-50 border-b border-gray-100">
+        <div class="max-w-[1440px] mx-auto px-8 py-4 flex items-center justify-between">
+            <img src="http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png" alt="MRU Logo" class="h-[48px] w-auto self-start">
+            <nav class="hidden md:flex space-x-10 text-mruNavy font-semibold">
+                <a href="#sessions" class="nav-link">Sessions</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <a href="#contact" class="btn-mru">Talk to us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-mruNavy text-white py-24 relative overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-8 flex flex-col items-center text-center relative z-10">
+            <div class="relative p-12">
+                <div class="corner-bracket-tl"></div>
+                <div class="corner-bracket-br"></div>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 tracking-tight">Leading Through Change</h1>
+                <p class="text-2xl text-mruLightBlue mb-4 font-semibold uppercase tracking-widest">Bow River Housing Association</p>
+                <p class="text-xl italic opacity-90">"Empower your people. Strengthen your organization."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-mruGrey py-16 border-b border-gray-200">
+        <div class="max-w-[1440px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 border-l-4 border-mruBlue shadow-sm">
+                <h3 class="text-4xl font-bold text-mruNavy mb-2">20</h3>
+                <p class="text-gray-600 font-semibold">Managers Enrolled</p>
+            </div>
+            <div class="bg-white p-8 border-l-4 border-mruBlue shadow-sm">
+                <h3 class="text-4xl font-bold text-mruNavy mb-2">2</h3>
+                <p class="text-gray-600 font-semibold">Learning Cohorts</p>
+            </div>
+            <div class="bg-white p-8 border-l-4 border-mruBlue shadow-sm">
+                <h3 class="text-4xl font-bold text-mruNavy mb-2">5</h3>
+                <p class="text-gray-600 font-semibold">Intensive Sessions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ratings Section (Data) -->
+    <section class="py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <div class="max-w-4xl">
+                <h2 class="text-3xl font-bold text-mruNavy mb-4 underline decoration-mruLightBlue decoration-4 underline-offset-8">Baseline Benchmarks</h2>
+                <p class="text-lg text-gray-600 mb-12">Pre-program self-rating scores (out of 5.0) collected from participating managers.</p>
+                
+                <div class="space-y-6">
+                    <!-- Bar Row 1 -->
+                    <div class="flex flex-col md:flex-row md:items-center">
+                        <div class="w-full md:w-[240px] text-mruNavy font-semibold mb-2 md:mb-0">Explaining why</div>
+                        <div class="flex-1 bg-gray-100 h-8 rounded-sm overflow-hidden">
+                            <div class="bg-mruNavy h-full" style="width: 48%;"></div>
+                        </div>
+                        <div class="md:pl-4 font-bold text-mruNavy">2.4</div>
+                    </div>
+                    <!-- Bar Row 2 -->
+                    <div class="flex flex-col md:flex-row md:items-center">
+                        <div class="w-full md:w-[240px] text-mruNavy font-semibold mb-2 md:mb-0">Listening to concerns</div>
+                        <div class="flex-1 bg-gray-100 h-8 rounded-sm overflow-hidden">
+                            <div class="bg-mruNavy h-full" style="width: 58%;"></div>
+                        </div>
+                        <div class="md:pl-4 font-bold text-mruNavy">2.9</div>
+                    </div>
+                    <!-- Bar Row 3 -->
+                    <div class="flex flex-col md:flex-row md:items-center">
+                        <div class="w-full md:w-[240px] text-mruNavy font-semibold mb-2 md:mb-0">Planning the change</div>
+                        <div class="flex-1 bg-gray-100 h-8 rounded-sm overflow-hidden">
+                            <div class="bg-mruNavy h-full" style="width: 52%;"></div>
+                        </div>
+                        <div class="md:pl-4 font-bold text-mruNavy">2.6</div>
+                    </div>
+                    <!-- Bar Row 4 -->
+                    <div class="flex flex-col md:flex-row md:items-center">
+                        <div class="w-full md:w-[240px] text-mruNavy font-semibold mb-2 md:mb-0">Supporting wellbeing</div>
+                        <div class="flex-1 bg-gray-100 h-8 rounded-sm overflow-hidden">
+                            <div class="bg-mruNavy h-full" style="width: 44%;"></div>
+                        </div>
+                        <div class="md:pl-4 font-bold text-mruNavy">2.2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sessions Grid -->
+    <section id="sessions" class="bg-mruGrey py-24">
+        <div class="max-w-[1440px] mx-auto px-8">
+            <h2 class="text-3xl font-bold text-mruNavy mb-12 text-center">The Learning Journey</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <div class="bg-white p-6 shadow-sm border-t-4 border-mruBlue min-h-[200px]">
+                    <span class="text-mruBlue font-bold text-sm block mb-2">SESSION 1</span>
+                    <h4 class="text-mruNavy font-bold text-lg">Understanding change</h4>
+                    <p class="text-sm text-gray-500 mt-4">Foundational concepts of organizational transition.</p>
+                </div>
+                <div class="bg-white p-6 shadow-sm border-t-4 border-mruBlue min-h-[200px]">
+                    <span class="text-mruBlue font-bold text-sm block mb-2">SESSION 2</span>
+                    <h4 class="text-mruNavy font-bold text-lg">Communicating why</h4>
+                    <p class="text-sm text-gray-500 mt-4">Crafting the narrative and vision for the team.</p>
+                </div>
+                <div class="bg-white p-6 shadow-sm border-t-4 border-mruBlue min-h-[200px]">
+                    <span class="text-mruBlue font-bold text-sm block mb-2">SESSION 3</span>
+                    <h4 class="text-mruNavy font-bold text-lg">Planning</h4>
+                    <p class="text-sm text-gray-500 mt-4">Tactical frameworks for implementation.</p>
+                </div>
+                <div class="bg-white p-6 shadow-sm border-t-4 border-mruBlue min-h-[200px]">
+                    <span class="text-mruBlue font-bold text-sm block mb-2">SESSION 4</span>
+                    <h4 class="text-mruNavy font-bold text-lg">Team wellbeing</h4>
+                    <p class="text-sm text-gray-500 mt-4">Psychological safety and resilience during stress.</p>
+                </div>
+                <div class="bg-white p-6 shadow-sm border-t-4 border-mruBlue min-h-[200px]">
+                    <span class="text-mruBlue font-bold text-sm block mb-2">SESSION 5</span>
+                    <h4 class="text-mruNavy font-bold text-lg">Sustaining the change</h4>
+                    <p class="text-sm text-gray-500 mt-4">Embedding new habits for long-term success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-24">
+        <div class="max-w-[1440px] mx-auto px-8 text-center">
+            <h2 class="text-3xl font-bold text-mruNavy mb-16">Our Custom Training Methodology</h2>
+            <div class="flex flex-col md:flex-row justify-center items-start gap-12 md:gap-24">
+                <div class="flex-1">
+                    <div class="w-20 h-20 bg-mruLightBlue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/ear-listening.svg?color=%23003A5F" class="w-8 h-8" />
+                    </div>
+                    <h3 class="text-xl font-bold text-mruNavy mb-4">We listen.</h3>
+                    <p class="text-gray-600">Understanding the unique challenges of Bow River Housing Association.</p>
+                </div>
+                <div class="flex-1">
+                    <div class="w-20 h-20 bg-mruLightBlue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/pen-nib.svg?color=%23003A5F" class="w-8 h-8" />
+                    </div>
+                    <h3 class="text-xl font-bold text-mruNavy mb-4">We design.</h3>
+                    <p class="text-gray-600">Curating relevant curriculum and interactive workshops.</p>
+                </div>
+                <div class="flex-1">
+                    <div class="w-20 h-20 bg-mruLightBlue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/truck-ramp-box.svg?color=%23003A5F" class="w-8 h-8" />
+                    </div>
+                    <h3 class="text-xl font-bold text-mruNavy mb-4">We deliver.</h3>
+                    <p class="text-gray-600">Engaging high-impact facilitation for lasting change.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-mruNavy text-white py-24">
+        <div class="max-w-[1440px] mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Ready to start?</h2>
+                <p class="text-mruLightBlue text-xl mb-8 leading-relaxed">Connect with our team to finalize the kickoff details for the April 13th start date.</p>
+                <div class="flex items-center space-x-4 mb-4">
+                    <img src="https://api.iconify.design/fa6-solid/phone.svg?color=white" class="w-5 h-5" />
+                    <span>403.440.6861</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <img src="https://api.iconify.design/fa6-solid/envelope.svg?color=white" class="w-5 h-5" />
+                    <span>customtraining@mtroyal.ca</span>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-sm">
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-gray-700 text-sm font-bold mb-2">Name</label>
+                        <input type="text" class="w-full border border-gray-300 p-3 rounded text-gray-900 focus:outline-none focus:ring-2 focus:ring-mruBlue">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                        <input type="email" class="w-full border border-gray-300 p-3 rounded text-gray-900 focus:outline-none focus:ring-2 focus:ring-mruBlue">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 text-sm font-bold mb-2">Message</label>
+                        <textarea rows="4" class="w-full border border-gray-300 p-3 rounded text-gray-900 focus:outline-none focus:ring-2 focus:ring-mruBlue"></textarea>
+                    </div>
+                    <button type="button" class="w-full btn-mru text-lg py-4">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-gray-100">
+        <div class="max-w-[1440px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center">
+            <img src="http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png" alt="MRU Logo" class="h-[40px] w-auto mb-6 md:mb-0">
+            <p class="text-sm text-gray-400">Sample prepared with fictional data &bull; &copy; 2026 Mount Royal University</p>
+        </div>
+    </footer>
+
+</body>
+</html>

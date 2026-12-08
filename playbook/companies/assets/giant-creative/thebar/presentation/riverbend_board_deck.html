@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riverbend Board Results - November 2026</title>
+  <meta name="description" content="Board results deck for Riverbend Children's Foundation by GIANT Creative.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,500;0,600;0,900;1,100&display=swap');
+    body { font-family: 'Poppins', sans-serif; color: #121212; }
+    .slide { width: 1280px; height: 720px; overflow: hidden; }
+    .text-900 { font-weight: 900; letter-spacing: -0.04em; }
+    .text-100 { font-weight: 100; }
+    .accent-gradient-text { background: linear-gradient(90deg, #00FF7F 0%, #00FFFF 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .accent-gradient-bg { background: linear-gradient(90deg, #00FF7F 0%, #00FFFF 100%); }
+    .logo-container { display: flex; align-items: center; gap: 8px; }
+    .delta-up { color: #00FF7F; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- Slide 1: Cover -->
+    <section class="slide bg-[#090909] text-white p-24 flex flex-col justify-center relative" id="slide-1">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-12 w-auto" alt="G">
+        <span class="text-3xl"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <h1 class="text-[140px] leading-[0.8] text-900 uppercase">LIGHT THE WAY</h1>
+      <p class="text-7xl text-100 mt-4">November results</p>
+      <div class="w-48 h-1 accent-gradient-bg mt-12 mb-12"></div>
+      <p class="text-3xl font-light opacity-80 uppercase tracking-widest">Riverbend Children's Foundation &middot; Board meeting, December 2026</p>
+      <div class="absolute bottom-8 right-12 text-sm text-gray-500 opacity-50">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 2: Progress -->
+    <section class="slide bg-white p-24 flex flex-col justify-center relative" id="slide-2">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-10 w-auto" alt="G">
+        <span class="text-2xl text-[#090909]"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <h2 class="text-[180px] text-900 uppercase accent-gradient-text leading-none">59%</h2>
+      <p class="text-6xl text-900 text-[#090909] mb-8">TO CAMPAIGN GOAL</p>
+      <div class="w-full bg-[#E5E5E5] h-6 mb-8">
+        <div class="accent-gradient-bg h-full" style="width: 59%"></div>
+      </div>
+      <div class="flex justify-between items-end">
+        <p class="text-4xl font-medium text-[#090909]">CAD 148,600 <span class="text-3xl text-gray-400 font-light">of CAD 250,000</span></p>
+        <p class="text-4xl text-900 uppercase text-[#090909]">31 DAYS TO GO</p>
+      </div>
+      <div class="absolute bottom-8 right-12 text-sm text-gray-400 opacity-50">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 3: The Month in Numbers -->
+    <section class="slide bg-white p-24 flex flex-col justify-start relative" id="slide-3">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-10 w-auto" alt="G">
+        <span class="text-2xl text-[#090909]"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <div class="mt-24 mb-16">
+         <h2 class="text-7xl text-900 uppercase leading-none">THE MONTH</h2>
+         <p class="text-5xl text-100 leading-tight">in numbers</p>
+      </div>
+      <div class="grid grid-cols-2 gap-x-24 gap-y-16">
+        <div class="border-l-4 border-[#00FF7F] pl-8">
+          <p class="text-2xl uppercase tracking-widest text-gray-500 mb-2">Donations</p>
+          <div class="flex items-baseline gap-4">
+            <p class="text-7xl font-black text-[#090909]">$148,600</p>
+            <span class="delta-up text-3xl">+32%</span>
+          </div>
+        </div>
+        <div class="border-l-4 border-[#00FF7F] pl-8">
+          <p class="text-2xl uppercase tracking-widest text-gray-500 mb-2">Total Donors</p>
+          <div class="flex items-baseline gap-4">
+            <p class="text-7xl font-black text-[#090909]">2,214</p>
+            <span class="delta-up text-3xl">+19%</span>
+          </div>
+        </div>
+        <div class="border-l-4 border-[#00FF7F] pl-8">
+          <p class="text-2xl uppercase tracking-widest text-gray-500 mb-2">New Donors</p>
+          <p class="text-7xl font-black text-[#090909]">838</p>
+        </div>
+        <div class="border-l-4 border-[#00FF7F] pl-8">
+          <p class="text-2xl uppercase tracking-widest text-gray-500 mb-2">Avg Gift</p>
+          <p class="text-7xl font-black text-[#090909]">$67.12</p>
+        </div>
+      </div>
+      <div class="absolute bottom-8 right-12 text-sm text-gray-400 opacity-50">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 4: Revenue by Channel -->
+    <section class="slide bg-white p-24 flex flex-col justify-start relative" id="slide-4">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-10 w-auto" alt="G">
+        <span class="text-2xl text-[#090909]"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <div class="mt-24 mb-8 flex justify-between items-end">
+        <div>
+          <h2 class="text-6xl text-900 uppercase leading-none">REVENUE</h2>
+          <p class="text-4xl text-100">by channel</p>
+        </div>
+        <div class="text-right text-gray-500 uppercase tracking-widest text-xl">
+          November 2026
+        </div>
+      </div>
+      <div class="grid grid-cols-12 gap-12 flex-grow items-center">
+        <div class="col-span-8 h-[400px]">
+          <canvas id="revenueChart"></canvas>
+        </div>
+        <div class="col-span-4 space-y-8">
+          <div class="space-y-2">
+            <p class="text-[#00FF7F] font-black text-2xl">#1</p>
+            <p class="text-2xl text-[#090909] font-medium leading-tight">Email continues to lead revenue with the highest ROI.</p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-[#00FF7F] font-black text-2xl">#2</p>
+            <p class="text-2xl text-[#090909] font-medium leading-tight">Meta ads driving bulk of new donor acquisitions.</p>
+          </div>
+          <div class="space-y-2">
+            <p class="text-[#00FF7F] font-black text-2xl">#3</p>
+            <p class="text-2xl text-[#090909] font-medium leading-tight">Organic remains steady YoY despite higher traffic.</p>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-8 right-12 text-sm text-gray-400 opacity-50">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 5: What Worked -->
+    <section class="slide bg-white p-24 flex flex-col justify-start relative" id="slide-5">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-10 w-auto" alt="G">
+        <span class="text-2xl text-[#090909]"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <div class="mt-24 mb-16">
+         <h2 class="text-7xl text-900 uppercase leading-none">WHAT</h2>
+         <p class="text-5xl text-100 leading-tight">worked this month</p>
+      </div>
+      <div class="grid grid-cols-3 gap-8">
+        <div class="bg-[#F5F5F5] p-10 border border-[#E5E5E5] flex flex-col justify-between h-[340px]">
+          <p class="text-6xl text-900 text-[#00FF7F]">$18.7K</p>
+          <p class="text-2xl leading-snug text-[#090909]">Giving Tuesday email series raised this total in just 48 hours.</p>
+        </div>
+        <div class="bg-[#F5F5F5] p-10 border border-[#E5E5E5] flex flex-col justify-between h-[340px]">
+          <p class="text-6xl text-900 text-[#00FF7F]">9%</p>
+          <p class="text-2xl leading-snug text-[#090909]">Monthly-donor upsell on the thank-you page conversion rate.</p>
+        </div>
+        <div class="bg-[#F5F5F5] p-10 border border-[#E5E5E5] flex flex-col justify-between h-[340px]">
+          <p class="text-6xl text-900 text-[#00FF7F]">-22%</p>
+          <p class="text-2xl leading-snug text-[#090909]">Reduction in cost per new donor thanks to "Stories from Riverbend" video ads.</p>
+        </div>
+      </div>
+      <div class="absolute bottom-8 right-12 text-sm text-gray-400 opacity-50">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- Slide 6: Closing Strategy -->
+    <section class="slide bg-[#090909] text-white p-24 flex flex-col justify-center relative" id="slide-6">
+      <div class="absolute top-12 left-12 logo-container">
+        <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" class="h-12 w-auto" alt="G">
+        <span class="text-3xl"><span class="text-900">GIANT</span><span class="text-100">Creative</span></span>
+      </div>
+      <h2 class="text-[100px] leading-[0.85] text-900 uppercase">THE GIANT STRATEGY</h2>
+      <p class="text-6xl text-100 mt-2 mb-16">for December</p>
+      
+      <div class="space-y-8 max-w-4xl">
+        <div class="flex items-start gap-8">
+          <span class="text-5xl text-900 text-[#00FF7F]">01</span>
+          <p class="text-3xl text-100">Year-end matching gift push to maximize donor participation.</p>
+        </div>
+        <div class="flex items-start gap-8">
+          <span class="text-5xl text-900 text-[#00FF7F]">02</span>
+          <p class="text-3xl text-100">Dec 31 last-chance multi-channel blast (Email + SMS).</p>
+        </div>
+        <div class="flex items-start gap-8">
+          <span class="text-5xl text-900 text-[#00FF7F]">03</span>
+          <p class="text-3xl text-100">Aggressive retargeting of lapsed donors from 2024/2025.</p>
+        </div>
+      </div>
+
+      <div class="absolute bottom-8 right-12 text-sm text-gray-500 opacity-50">Sample prepared with fictional data</div>
+    </section>
+  </main>
+
+  <script>
+    function initCharts() {
+      if (typeof Chart === 'undefined') { setTimeout(initCharts, 100); return; }
+      
+      Chart.defaults.font.size = 22;
+      Chart.defaults.font.family = "'Poppins', sans-serif";
+      Chart.defaults.color = '#6B6B6B';
+
+      const ctx = document.getElementById('revenueChart').getContext('2d');
+      const gradient = ctx.createLinearGradient(0, 0, 400, 0);
+      gradient.addColorStop(0, '#00FF7F');
+      gradient.addColorStop(1, '#00FFFF');
+
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Email', 'Paid Social', 'Google Ad Grants', 'Organic Search', 'Direct & Other'],
+          datasets: [{
+            data: [39800, 34900, 27100, 25300, 21500],
+            backgroundColor: gradient,
+            borderRadius: 0,
+            barThickness: 40
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: function(context) { return 'CAD ' + context.raw.toLocaleString(); }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              border: { display: false },
+              ticks: {
+                callback: value => '$' + (value / 1000) + 'k'
+              }
+            },
+            y: {
+              grid: { display: false },
+              border: { display: false },
+              ticks: {
+                color: '#121212',
+                font: { weight: '600' }
+              }
+            }
+          }
+        }
+      });
+    }
+    initCharts();
+  </script>
+</body>
+</html>

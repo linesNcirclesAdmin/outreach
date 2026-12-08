@@ -1,0 +1,58 @@
+{
+  "company_slug": "stellar-media",
+  "extracted_at": "2026-11-30T20:10:35.373Z",
+  "url": "https://stellarmedia.ae (down 2026-11-30); brand taken from https://www.instagram.com/stellarmedia.ae/",
+  "title": "Stellar Media",
+  "site_name": "Stellar Media",
+  "description": "Empowering brands in UAE with innovative social media strategies & performance marketing. (Instagram bio)",
+  "logo": {
+    "file": null,
+    "png": null,
+    "onsite": "logo_onsite.jpg",
+    "on_dark_background": true,
+    "kind": "img",
+    "text": "STELLAR MEDIA",
+    "source": "Instagram profile picture (150px): white STELLAR MEDIA wordmark in a thin white frame on a purple galaxy background"
+  },
+  "palette": {
+    "background": "#1D193B",
+    "text": "#E9E4F0",
+    "heading": "#FFFFFF",
+    "primary": "#956BB3",
+    "secondary": "#F9CC5A",
+    "button": "#3D2847",
+    "link": "#AE9FBB",
+    "darkSurface": "#1D193B",
+    "roles": {
+      "space_navy": "#1D193B",
+      "plum": "#3D2847",
+      "purple_glow": "#956BB3",
+      "lavender": "#AE9FBB",
+      "sparkle_gold": "#F9CC5A",
+      "white": "#FFFFFF"
+    }
+  },
+  "fonts": {
+    "heading": "Kanit",
+    "body": "Poppins",
+    "accent": "Playfair Display Italic",
+    "notes": "Site loads Kanit, Poppins, Roboto, Open Sans (Google Fonts). Logo is a bold, widely tracked uppercase sans; post captions use an italic serif."
+  },
+  "motifs": [
+    "galaxy / starfield backgrounds",
+    "four-point sparkle star icon",
+    "thin white rectangular frame around key words",
+    "plum circles with white line icons (story highlights)",
+    "lavender surfaces with gold sparkles"
+  ],
+  "copy": {
+    "tagline": "No Fluff. High impact. No money wasted.",
+    "lines": [
+      "Strategic Digital Marketing Agency in Abu Dhabi",
+      "Accelerate Your Brand's Growth",
+      "STARS IN OUR GALAXY"
+    ]
+  },
+  "grid_slides": "1,2,5",
+  "logo_checked": true
+}

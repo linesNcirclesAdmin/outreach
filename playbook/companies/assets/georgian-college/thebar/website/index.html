@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontline Supervisor Leadership | Georgian Corporate Training</title>
+    <meta name="description" content="Empower your team. Accelerate your organization with custom supervisor training solutions from Georgian College.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            color: #121212;
+            background-color: #FFFFFF;
+        }
+        .bg-georgian-blue { background-color: #004B87; }
+        .text-georgian-blue { color: #004B87; }
+        .bg-georgian-secondary { background-color: #0067BA; }
+        .text-georgian-secondary { color: #0067BA; }
+        .text-georgian-teal { color: #005F70; }
+        .bg-georgian-grey { background-color: #F4F4F4; }
+        .border-georgian-blue { border-color: #004B87; }
+        .rounded-georgian { border-radius: 8px; }
+        .btn-primary {
+            background-color: #004B87;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+        .btn-outline {
+            border: 2px solid #004B87;
+            color: #004B87;
+            padding: calc(0.75rem - 2px) 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+        .hero-btn-white {
+            background-color: #FFFFFF;
+            color: #121212;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+        .hero-btn-outline {
+            border: 2px solid #FFFFFF;
+            color: #FFFFFF;
+            padding: calc(0.75rem - 2px) 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: all 0.2s;
+        }
+        .card-border { border: 1px solid #E5E7EB; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian College Logo" class="h-10 w-auto">
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#programs" class="text-georgian-secondary font-bold hover:opacity-80 transition">Programs</a>
+                <a href="#process" class="text-georgian-secondary font-bold hover:opacity-80 transition">Process</a>
+                <a href="#results" class="text-georgian-secondary font-bold hover:opacity-80 transition">Results</a>
+                <a href="#contact" class="text-georgian-secondary font-bold hover:opacity-80 transition">Contact</a>
+                <button class="btn-primary ml-4">Book a needs analysis</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-georgian-blue text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h1 id="hero-title" class="text-5xl md:text-6xl font-bold leading-tight mb-6">Frontline Supervisor Leadership</h1>
+                <p class="text-2xl mb-10 opacity-90">Empower your team. Accelerate your organization.</p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="hero-btn-white">Book a needs analysis</button>
+                    <button class="hero-btn-outline">See the curriculum</button>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="opacity-80">
+                    <path d="M20 200 H300" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                    <rect x="60" y="120" width="40" height="80" fill="white" opacity="0.2"/>
+                    <rect x="110" y="80" width="40" height="120" fill="white" opacity="0.4"/>
+                    <rect x="160" y="40" width="40" height="160" fill="white" opacity="0.6"/>
+                    <path d="M40 180 L120 100 L200 140 L280 40" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Strip -->
+    <section class="py-12 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 bg-georgian-grey rounded-georgian card-border text-center">
+                <div class="text-4xl font-bold text-georgian-blue mb-2">62%</div>
+                <p class="text-gray-600">of supervisors promoted with no formal training</p>
+            </div>
+            <div class="p-8 bg-georgian-grey rounded-georgian card-border text-center">
+                <div class="text-4xl font-bold text-georgian-blue mb-2">2.4 of 5</div>
+                <p class="text-gray-600">average rating on giving feedback (baseline)</p>
+            </div>
+            <div class="p-8 bg-georgian-grey rounded-georgian card-border text-center">
+                <div class="text-4xl font-bold text-georgian-blue mb-2">12 Weeks</div>
+                <p class="text-gray-600">to build the critical leadership skills</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="programs" class="py-24 px-6 bg-georgian-grey">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <h2 class="text-3xl font-bold text-georgian-teal mb-4">Core Curriculum</h2>
+                <p class="text-lg max-w-2xl">Custom, results-driven training solutions designed for frontline impact.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Module Cards -->
+                <div class="p-8 bg-white rounded-georgian card-border flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">01</div>
+                    <h3 class="text-xl font-bold mb-3">Leading a Team</h3>
+                    <p class="text-gray-600">Establishing authority and setting group expectations.</p>
+                </div>
+                <div class="p-8 bg-georgian-grey border border-gray-200 rounded-georgian flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">02</div>
+                    <h3 class="text-xl font-bold mb-3">Giving Feedback</h3>
+                    <p class="text-gray-600">Constructive techniques for performance correction.</p>
+                </div>
+                <div class="p-8 bg-white rounded-georgian card-border flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">03</div>
+                    <h3 class="text-xl font-bold mb-3">Shift Handovers</h3>
+                    <p class="text-gray-600">Optimizing communication between operational cycles.</p>
+                </div>
+                <div class="p-8 bg-georgian-grey border border-gray-200 rounded-georgian flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">04</div>
+                    <h3 class="text-xl font-bold mb-3">Coaching New Operators</h3>
+                    <p class="text-gray-600">Accelerating the time-to-competency for new hires.</p>
+                </div>
+                <div class="p-8 bg-white rounded-georgian card-border flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">05</div>
+                    <h3 class="text-xl font-bold mb-3">Safety Conversations</h3>
+                    <p class="text-gray-600">Driving a zero-incident culture through dialogue.</p>
+                </div>
+                <div class="p-8 bg-georgian-grey border border-gray-200 rounded-georgian flex flex-col">
+                    <div class="text-georgian-blue font-bold mb-4">06</div>
+                    <h3 class="text-xl font-bold mb-3">Measuring What You Lead</h3>
+                    <p class="text-gray-600">Using data to drive operational improvements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold text-georgian-teal mb-4">Our Process</h2>
+                <p class="text-lg">Consult and collaborate to build your custom path.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-0">
+                <div class="flex flex-col items-center text-center p-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/handshake.svg?color=%23004b87" class="w-8 h-8" alt="Icon">
+                    </div>
+                    <span class="font-bold text-sm">Consult and collaborate</span>
+                </div>
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#E5E7EB" stroke-width="2"/></svg>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/magnifying-glass-chart.svg?color=%23004b87" class="w-8 h-8" alt="Icon">
+                    </div>
+                    <span class="font-bold text-sm">Needs analysis</span>
+                </div>
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#E5E7EB" stroke-width="2"/></svg>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/pen-nib.svg?color=%23004b87" class="w-8 h-8" alt="Icon">
+                    </div>
+                    <span class="font-bold text-sm">Design curriculum</span>
+                </div>
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#E5E7EB" stroke-width="2"/></svg>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/chalkboard-user.svg?color=%23004b87" class="w-8 h-8" alt="Icon">
+                    </div>
+                    <span class="font-bold text-sm">Training delivery</span>
+                </div>
+                <div class="hidden md:flex items-center justify-center pt-8">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="#E5E7EB" stroke-width="2"/></svg>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <div class="w-16 h-16 rounded-full border-2 border-georgian-blue flex items-center justify-center mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/check-to-slot.svg?color=%23004b87" class="w-8 h-8" alt="Icon">
+                    </div>
+                    <span class="font-bold text-sm">Evaluate and follow up</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="py-24 px-6 bg-georgian-grey">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-bold text-georgian-teal mb-6">Targeted Outcomes</h2>
+                <p class="text-lg mb-6">Our goal is a significant lift in supervisor competency. We measure results through pre-program baselines and post-program evaluations.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-georgian-blue" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+                        <span>Target: 85% of participants at target rating by June 2027.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <svg class="w-5 h-5 text-georgian-blue" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+                        <span>Baseline competency: 2.6 out of 5.</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 bg-white p-8 rounded-georgian card-border w-full">
+                <div style="height: 320px">
+                    <canvas id="resultsChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto bg-georgian-blue text-white p-12 rounded-georgian text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to accelerate your organization?</h2>
+            <p class="text-xl mb-10 opacity-90">Join Northern Ridge Manufacturing and other local leaders in investing in your frontline.</p>
+            <button class="hero-btn-white">Book a needs analysis</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start">
+                <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" class="h-10 mb-4">
+                <p class="text-sm text-gray-500">Georgian Corporate Training · Barrie, Ontario</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="text-xs text-gray-400 mb-2">Sample prepared with fictional data</p>
+                <p class="text-sm text-gray-600">&copy; 2026 Georgian College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function initChart() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initChart, 100);
+                return;
+            }
+
+            var ctx = document.getElementById('resultsChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Baseline (Average)', 'Target (85% Achievement)'],
+                    datasets: [{
+                        label: 'Competency Rating (Scale 1-5)',
+                        data: [2.6, 4.25],
+                        backgroundColor: ['#0067BA', '#004B87'],
+                        borderRadius: 8,
+                        barThickness: 60
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            padding: 12,
+                            backgroundColor: '#121212',
+                            titleFont: { size: 14, family: 'Lato' },
+                            bodyFont: { size: 14, family: 'Lato' }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 5,
+                            grid: {
+                                borderDash: [5, 5],
+                                color: '#E5E7EB'
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', initChart);
+    </script>
+</body>
+</html>

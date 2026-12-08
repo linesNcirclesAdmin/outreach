@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "25",
+  "userPromptId": 24,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/bcbd3f72-5465-48cc-86df-6a9550df956a_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page Change Hub website for 'Harbourline Mutual Insurance' in the Pragilis Solutions brand. \n- Brand: Background #FAFAFA, Headings #335563, Accents #AB1F2D. Fonts: Lora (headings) and Plus Jakarta Sans (body). \n- Logo: Use 'http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png' (32px tall). \n- Header: Logo, Nav (Why, Timeline, Training, Questions), Pill button 'Ask a question'. \n- Hero: 'Ready your people for change' with go-live date 7 September 2027. \n- Sections: Headcount cards (Claims 110, Call centre 70, Underwriting 40, Finance 20). A visual timeline (April: Alignment, May: Interviews, June: Comms, July-Aug: Training, Sept: Go-live, Nov: Review). \n- Footer: 'Sample prepared with fictional data'.",
+            "project": "harbourline_mutual_change_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page US Letter Change Impact Assessment for 'Harbourline Mutual Insurance' in the Pragilis brand. \n- Style: Page 1 has logo (http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png) top-left, 'CHANGE IMPACT ASSESSMENT' top-right. \n- Content Page 1: Summary of key numbers (240 staff, 4 groups, 12 sessions). Bar chart of Impact Level (Claims 4.6, Call centre 3.8, Underwriting 2.7, Finance 1.9) using Chart.js or SVG in colors #335563 and #AB1F2D. \n- Content Page 2: Readiness table comparing today (Awareness 58%, Desire 44%, Knowledge 31%) vs 85% target. Risk section: peak season training, role changes, manager involvement. \n- Footer: 'Sample prepared with fictional data'.",
+            "project": "harbourline_mutual_change_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide 'Change Roadmap' presentation for Harbourline Mutual Insurance. \n- Brand: #FAFAFA background, #335563 headings, Lora/Plus Jakarta Sans fonts. Logo (http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png) on every slide. \n- Slide 1: Cover - 'Change Roadmap', 'Harbourline Mutual · Leadership team'. \n- Slide 2: Large '31%' stat for current knowledge. \n- Slide 3: Bar chart of headcount by group (Claims 110, Call centre 70, Underwriting 40, Finance 20). \n- Slide 4: Readiness Comparison Chart (Awareness, Desire, Knowledge vs 85% Target). \n- Slide 5: Project Timeline (April to November). \n- Slide 6: 'Enable and lead change throughout your organization'.",
+            "project": "harbourline_mutual_change_kit",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "harbourline_mutual_change_kit",
+  "results": [
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "change_impact_assessment.html"
+      ],
+      "creation": {
+        "id": 69,
+        "project": "harbourline_mutual_change_kit",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "harbourline_change_roadmap.html"
+      ],
+      "creation": {
+        "id": 70,
+        "project": "harbourline_mutual_change_kit",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 71,
+        "project": "harbourline_mutual_change_kit",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 39
+}

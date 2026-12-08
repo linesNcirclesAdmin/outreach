@@ -1,0 +1,181 @@
+{
+  "company_slug": "mount-royal",
+  "extracted_at": "2026-12-02T20:38:59.486Z",
+  "url": "https://www.mtroyal.ca/",
+  "title": "Mount Royal University | MRU",
+  "site_name": "",
+  "description": "",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Mount Royal University Home",
+    "source": "https://www.mtroyal.ca/_files/img/logo-new.svg"
+  },
+  "og_image": "https://www.mtroyal.ca/_files/img/mru-placeholder.jpg",
+  "icons": [
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://www.mtroyal.ca/_files/favicons/apple-touch-icon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://www.mtroyal.ca/_files/favicons/favicon-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "16x16",
+      "href": "https://www.mtroyal.ca/_files/favicons/favicon-16x16.png"
+    },
+    {
+      "rel": "mask-icon",
+      "sizes": "",
+      "href": "https://www.mtroyal.ca/_files/favicons/safari-pinned-tab-2color.svg"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#003a5f",
+    "heading": "#ffffff",
+    "primary": "#003a5f",
+    "secondary": "#0f76d7",
+    "button": "#003a5f",
+    "link": "#003a5f",
+    "darkSurface": "#003a5f",
+    "allAccents": [
+      "#003a5f",
+      "#0f76d7",
+      "#a7e2fc",
+      "#012e4e",
+      "#007fb5",
+      "#003352"
+    ]
+  },
+  "theme_color": "#ffffff",
+  "fonts": {
+    "heading": "Open Sans",
+    "body": "Open Sans",
+    "stacks": {
+      "body": "\"Open Sans\", Helvetica, Arial, sans-serif",
+      "loaded": [
+        "Fira Sans Extra Condensed",
+        "FontAwesome",
+        "Open Sans"
+      ],
+      "h1": "\"Open Sans\", Helvetica, Arial, sans-serif",
+      "h2": "\"Fira Sans Extra Condensed\", \"Open Sans\"",
+      "nav": "\"Open Sans\"",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700"
+    ]
+  },
+  "button_radius": "2px",
+  "copy": {
+    "h1": [
+      "Featured Stories",
+      "Events"
+    ],
+    "h2": [
+      "Class project churned into successful business",
+      "Bridging two worlds",
+      "Evolution towards space creation",
+      "The challenge seeker",
+      "The rise of the mocktail"
+    ],
+    "nav": [],
+    "buttons": [
+      "Programs & Courses",
+      "About",
+      "Admission",
+      "Student Services",
+      "Campus Services",
+      "Library",
+      "Research",
+      "Careers"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 7947,
+      "roles": [
+        "text",
+        "link",
+        "background",
+        "heading",
+        "page"
+      ]
+    },
+    {
+      "hex": "#003a5f",
+      "weight": 3523,
+      "roles": [
+        "background",
+        "button",
+        "heading",
+        "text",
+        "link"
+      ]
+    },
+    {
+      "hex": "#a7e2fc",
+      "weight": 1300,
+      "roles": [
+        "border",
+        "background"
+      ]
+    },
+    {
+      "hex": "#0f76d7",
+      "weight": 943,
+      "roles": [
+        "background",
+        "button",
+        "link",
+        "border"
+      ]
+    },
+    {
+      "hex": "#f2f1f0",
+      "weight": 473,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#012e4e",
+      "weight": 306,
+      "roles": [
+        "background",
+        "link"
+      ]
+    },
+    {
+      "hex": "#007fb5",
+      "weight": 150,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#333333",
+      "weight": 7,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#003352",
+      "weight": 2,
+      "roles": [
+        "background"
+      ]
+    }
+  ]
+}

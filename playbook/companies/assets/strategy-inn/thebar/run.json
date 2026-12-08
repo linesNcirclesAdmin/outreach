@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "16",
+  "userPromptId": 15,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/6ee6d9ea-9c49-4922-92d4-c0426dbf845a_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page Shopify-style HOLIDAY COLLECTION landing page for 'Maple & Mortar Home Goods'. \n\nBRANDING & STYLE:\n- Background: Near-black #1E1E1E with a dot-grid texture (CSS radial-gradient dots).\n- Colors: Electric blue #0783FF (buttons, panels), Periwinkle #5B6EF5, Charcoal #2B2B2B, White.\n- Fonts: Poppins (800 for huge headlines, 500 for buttons/subheads).\n- Logo: Use 'http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png' (48px tall). On dark backgrounds, place the icon on a small white rounded badge (8px radius).\n- Footer Credit: 'Built by Strategy Inn' with the logo badge.\n\nSECTIONS:\n1. Header: Client name 'MAPLE & MORTAR' (white, Poppins 800), Nav links (Shop, Holiday, Gifts, Our Story), and a blue pill button 'Shop the collection ↗'.\n2. Hero: Huge white 'Warm Homes. Holiday Ready.' subline 'Hand-picked decor that ships across Canada in 2-4 days.' Large blue pill 'Shop holiday ↗' and outline pill 'Gift guide ↗'. Include a tall electric-blue vertical panel on the left with rotated text 'Free shipping over CAD 75'.\n3. The Collection: 4 white cards with blue 'Add to cart' pills. Products (use SVG shapes): 'Ember' soy candle CAD 32, 'Linen Dune' throw CAD 89, 'Stoneware Vase' CAD 46, 'Cedar & Smoke' gift box CAD 79.\n4. Trust Row: Blue check-circle icons with text: 'Free returns', 'Ships from Ontario', '4.8★ from 2,100 reviews'.\n5. Footer: Include Strategy Inn branding and the line 'Sample prepared with fictional data'.",
+            "project": "maple_mortar_campaign",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready MONTHLY SEO & PPC PERFORMANCE REPORT for November 2026 for the client 'Maple & Mortar Home Goods'. \n\nBRANDING:\n- Strategy Inn brand: #1E1E1E header band with logo (http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png on white badge) and name 'Strategy Inn'.\n- Headlines: Poppins 800 (charcoal). Accents: Electric blue #0783FF.\n\nPAGE 1:\n- Header: Logo badge + 'Strategy Inn' left, 'SEO & PPC REPORT · NOVEMBER 2026' right. Blue hairline under.\n- Title: 'Maple & Mortar Home Goods' (Poppins 800, charcoal) and subtitle 'Monthly performance · prepared by Strategy Inn'.\n- KPI Grid (3x2): Sessions 64,800 (+22%); Orders 2,140 (+31%); Revenue CAD 182,300 (+28%); Blended ROAS 6.2x; Conv Rate 3.30%; Top-10 Keywords 312 (+48). Use blue numbers and pink delta tags.\n- Revenue by Week: A blue bar chart (Chart.js or SVG) for W45-W48: 31,900; 38,600; 52,400; 59,400.\n\nPAGE 2:\n- Channel Performance Table: Columns for Channel, Spend, Revenue, ROAS. Data: Google Ads (18,400 / 96,200 / 5.2x), Meta Ads (10,900 / 61,000 / 5.6x), Organic (— / 25,100 / —). Add a bold total row.\n- Wins: Use blue check icons for: Black Friday Shopping campaign (7.4x ROAS); 'holiday candles' ranking #3; Abandoned-cart recovery (CAD 9,800).\n- Next Month: 3 numbered actions with impact. \n- Footer: 'Strategy Inn · Lets Talk Marketing' and 'Sample prepared with fictional data'.",
+            "project": "maple_mortar_campaign",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide 2027 GROWTH PROPOSAL deck for 'Maple & Mortar Home Goods'. \n\nBRANDING:\n- Look: Dark/techy #1E1E1E backgrounds with dot-grid texture for cover/closing slides; light slides for data.\n- Logo: http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png on a white badge + 'Strategy Inn' top-left on every slide.\n- Colors: Electric blue #0783FF, Periwinkle #5B6EF5.\n- Fonts: Poppins 800/600/400.\n\nSLIDES:\n1. Cover (Dark): 'Let's grow Maple & Mortar in 2027.' Growth proposal · Strategy Inn · December 2026. Blue pill tag 'Lets Talk Marketing'.\n2. Where you are now: 4 big blue numbers on white: Revenue CAD 182,300, ROAS 6.2x, 312 top-10 keywords, 3.30% conversion.\n3. 2027 Goals: 3 goal cards: CAD 2.6M revenue, ROAS ≥ 6.0x, 500 top-10 keywords.\n4. The Plan (4 columns Q1-Q4): Q1 Site speed/SEO; Q2 Meta/TikTok; Q3 Email/SMS; Q4 Holiday peak.\n5. Investment: Retainer CAD 4,500/month. Blue-check list: SEO, PPC, social, email, reporting. 'Expected return' box.\n6. Closing (Dark): Huge white 'Pickup the call or Send us a DM.' Blue pill 'Book your strategy call ↗'. Small footer: 'Sample prepared with fictional data'.",
+            "project": "maple_mortar_campaign",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "maple_mortar_campaign",
+  "results": [
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 42,
+        "project": "maple_mortar_campaign",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "growth_proposal_deck.html"
+      ],
+      "creation": {
+        "id": 43,
+        "project": "maple_mortar_campaign",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "performance_report.html"
+      ],
+      "creation": {
+        "id": 44,
+        "project": "maple_mortar_campaign",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 32
+}

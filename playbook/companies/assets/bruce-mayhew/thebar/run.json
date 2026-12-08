@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "31",
+  "userPromptId": 30,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/ed286d24-c232-4d50-b663-e8f68a80057c_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page workshop page for Bruce Mayhew Consulting. Title: 'Difficult Conversations for Leaders' for Cedarpoint Housing Society. \n\n=== BRAND ===\n- Colors: #FAF8F4 background, #2C2C2C charcoal text, #FFC533 yellow buttons, #F0E4CC sand decoration.\n- Fonts: 'Plus Jakarta Sans' 700 (headings), 'Source Serif 4' 400 (body).\n- Logo: Use http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png (20px tall, align-self:flex-start).\n- Decoration: Inline SVG thin organic contour lines in pale sand.\n\n=== CONTENT ===\n- Header: Logo, Nav (Agenda, Framework, Follow-up), yellow button 'Save my seat'.\n- Hero: 'Conversations that matter'. \n- Framework Section: Cards for the four steps: 1 Prepare your intention, 2 Open with what you observed, 3 Listen with curiosity, 4 Agree on next steps.\n- Agenda Section: 9:00 Why conversations stall; 10:30 The four steps; 13:00 Practice in threes; 15:00 Your 30-day plan.\n- Follow-up Section: Note about two hours of follow-up coaching per manager.\n- Footer: 'Sample prepared with fictional data'.",
+            "project": "bruce_mayhew_workshop_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page participant workbook (US Letter, portrait). Title: 'PARTICIPANT WORKBOOK: Difficult Conversations for Leaders'. \n\n=== BRAND ===\n- Background: #FAF8F4. Text: #2C2C2C. Accents: #FFC533 and #F0E4CC.\n- Logo: Use http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png.\n- Fonts: 'Plus Jakarta Sans' (headings), 'Source Serif 4' (body).\n\n=== CONTENT ===\n- Page 1: Logo, title, intro. Include a horizontal bar chart (HTML/CSS) for pre-workshop ratings (Starting: 2.3, Listening: 2.8, Expectations: 2.6, Following up: 2.1) out of 5. List the four-step framework.\n- Page 2: Practice worksheet with lined writing spaces for each of the four steps. A 30-day plan table. Footer: 'Sample prepared with fictional data'.",
+            "project": "bruce_mayhew_workshop_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide presentation (16:9). Logo (http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png) on every slide.\n\n=== BRAND ===\n- Background: #FAF8F4. Text: #2C2C2C charcoal. Accents: #FFC533 yellow. \n- Fonts: 'Plus Jakarta Sans' (headings), 'Source Serif 4' (body).\n\n=== SLIDES ===\n1. Cover: 'Difficult Conversations for Leaders'.\n2. Where we are today: Horizontal bar chart (HTML/CSS) for pre-workshop ratings (Starting: 2.3, Listening: 2.8, Expectations: 2.6, Following up: 2.1).\n3. The four-step framework: Detailed list.\n4. Practice in threes: Define roles (Speaker, Listener, Observer).\n5. Your 30-day plan: Key actions and milestones.\n6. Closing: 'Respectful conversations built on trust and clear expectations'.",
+            "project": "bruce_mayhew_workshop_kit",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "bruce_mayhew_workshop_kit",
+  "results": [
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "participant_workbook.html"
+      ],
+      "creation": {
+        "id": 86,
+        "project": "bruce_mayhew_workshop_kit",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "difficult_conversations_deck.html"
+      ],
+      "creation": {
+        "id": 87,
+        "project": "bruce_mayhew_workshop_kit",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 88,
+        "project": "bruce_mayhew_workshop_kit",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 33
+}

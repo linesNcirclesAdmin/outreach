@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARTICIPANT WORKBOOK: Difficult Conversations for Leaders</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    @page { size: 215.9mm 279.4mm; margin: 0; }
+    :root {
+      --off-white: #FAF8F4;
+      --charcoal: #2C2C2C;
+      --yellow: #FFC533;
+      --sand: #F0E4CC;
+      --white: #FFFFFF;
+    }
+    body {
+      margin: 0;
+      background: #e5e7eb;
+      font-family: 'Source Serif 4', serif;
+      color: var(--charcoal);
+    }
+    h1, h2, h3, .heading-font {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.025em;
+    }
+    .sheets {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-items: safe center;
+      gap: 24px;
+      padding: 24px;
+    }
+    .sheet {
+      width: 215.9mm;
+      height: 279.4mm;
+      box-sizing: border-box;
+      flex-shrink: 0;
+      overflow: hidden;
+      position: relative;
+      background: var(--off-white);
+      padding: 15.24mm; /* 0.6in */
+      box-shadow: 0 4px 16px rgba(0,0,0,.12);
+      display: flex;
+      flex-direction: column;
+    }
+    .contour-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.6;
+    }
+    .content-layer {
+      position: relative;
+      z-index: 10;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .bar-container {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .bar-label {
+      width: 180px;
+      flex-shrink: 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .bar-track {
+      flex-grow: 1;
+      background: var(--sand);
+      height: 24px;
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--yellow);
+    }
+    .bar-value {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+    .writing-line {
+      border-bottom: 1px solid var(--sand);
+      height: 32px;
+      width: 100%;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th {
+      background: var(--sand);
+      padding: 8px 12px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.8rem;
+    }
+    td {
+      border: 1px solid var(--sand);
+      padding: 12px;
+      vertical-align: top;
+      height: 60px;
+    }
+    .footer-line {
+      margin-top: auto;
+      font-size: 0.75rem;
+      color: #9ca3af;
+      text-align: center;
+      padding-top: 12px;
+    }
+    @media print {
+      body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+      .sheet { box-shadow: none; margin: 0; break-after: page; }
+      .sheet:last-child { break-after: auto; }
+      .no-print { display: none !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    #print-button {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--yellow);
+      color: var(--charcoal);
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      z-index: 100;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="no-print" id="print-button">Print Workbook</button>
+
+  <main class="sheets">
+    <!-- PAGE 1 -->
+    <div class="sheet" id="page-1">
+      <svg class="contour-bg" viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg">
+        <path d="M-50,200 Q150,150 300,300 T600,250 T850,400" fill="none" stroke="#F0E4CC" stroke-width="1" />
+        <path d="M-50,300 Q200,250 350,450 T650,400 T850,550" fill="none" stroke="#F0E4CC" stroke-width="1" />
+        <path d="M-50,800 Q250,750 400,900 T750,850" fill="none" stroke="#F0E4CC" stroke-width="1" />
+      </svg>
+
+      <div class="content-layer">
+        <header class="flex justify-between items-start mb-12">
+          <img src="http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png" alt="Bruce Mayhew Consulting" style="height: 20px; width: auto; align-self: flex-start;">
+          <div class="text-right text-xs tracking-widest opacity-50 heading-font">PAGE 01</div>
+        </header>
+
+        <div class="mb-8">
+          <p class="text-xs tracking-widest mb-1 heading-font">PARTICIPANT WORKBOOK</p>
+          <h1 class="text-4xl leading-tight mb-4">Difficult Conversations<br>for Leaders</h1>
+          <p class="text-xl italic mb-8 opacity-80">Conversations that matter: respectful dialogue built on trust and clear expectations.</p>
+        </div>
+
+        <section class="mb-12 bg-white p-8 rounded-xl shadow-sm border border-[#F0E4CC]/50">
+          <h2 class="text-lg mb-6">Where We Are Today</h2>
+          <p class="mb-6 text-sm italic opacity-75">Cedarpoint Housing Society Manager Self-Ratings (Avg / 5.0)</p>
+          
+          <div class="bar-container">
+            <div class="bar-label">Starting the conversation</div>
+            <div class="bar-track"><div class="bar-fill" style="width: 46%;"></div><span class="bar-value">2.3</span></div>
+          </div>
+          <div class="bar-container">
+            <div class="bar-label">Listening with curiosity</div>
+            <div class="bar-track"><div class="bar-fill" style="width: 56%;"></div><span class="bar-value">2.8</span></div>
+          </div>
+          <div class="bar-container">
+            <div class="bar-label">Setting clear expectations</div>
+            <div class="bar-track"><div class="bar-fill" style="width: 52%;"></div><span class="bar-value">2.6</span></div>
+          </div>
+          <div class="bar-container">
+            <div class="bar-label">Following up</div>
+            <div class="bar-track"><div class="bar-fill" style="width: 42%;"></div><span class="bar-value">2.1</span></div>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-lg mb-6 border-b border-yellow pb-2 inline-block">The Four-Step Framework</h2>
+          <div class="grid grid-cols-2 gap-8 mt-4">
+            <div class="flex gap-4">
+              <span class="text-3xl font-bold text-yellow opacity-40 heading-font">01</span>
+              <div>
+                <h3 class="text-sm mb-1">Prepare your intention</h3>
+                <p class="text-sm leading-relaxed opacity-80">Define what you want for the relationship and the task.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="text-3xl font-bold text-yellow opacity-40 heading-font">02</span>
+              <div>
+                <h3 class="text-sm mb-1">Open with observation</h3>
+                <p class="text-sm leading-relaxed opacity-80">State facts without judgment. Describe what you see.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="text-3xl font-bold text-yellow opacity-40 heading-font">03</span>
+              <div>
+                <h3 class="text-sm mb-1">Listen with curiosity</h3>
+                <p class="text-sm leading-relaxed opacity-80">Ask open-ended questions. Seek to understand first.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="text-3xl font-bold text-yellow opacity-40 heading-font">04</span>
+              <div>
+                <h3 class="text-sm mb-1">Agree & Follow up</h3>
+                <p class="text-sm leading-relaxed opacity-80">Commit to specific next steps and clear timelines.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer-line">Sample prepared with fictional data</footer>
+      </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="sheet" id="page-2">
+      <div class="content-layer">
+        <header class="flex justify-between items-start mb-8">
+          <img src="http://localhost:3011/local-files/files/1/516e2f5e-9047-49da-8d0c-9ccbbb140646_logo.png" alt="Bruce Mayhew Consulting" style="height: 20px; width: auto;">
+          <div class="text-right text-xs tracking-widest opacity-50 heading-font">PAGE 02</div>
+        </header>
+
+        <h2 class="text-xl mb-6 heading-font">Practice Worksheet</h2>
+        
+        <div class="space-y-8 mb-12">
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Step 1: Prepare your intention (What do I want for the relationship?)</h3>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Step 2: Open with what you observed (Be specific, neutral facts)</h3>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Step 3: Listen with curiosity (What questions will you ask?)</h3>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+          <div>
+            <h3 class="text-sm font-semibold mb-2">Step 4: Agree on next steps and follow up (When is the check-in?)</h3>
+            <div class="writing-line"></div>
+            <div class="writing-line"></div>
+          </div>
+        </div>
+
+        <section class="mt-4">
+          <h2 class="text-xl mb-4 heading-font">Your 30-Day Plan</h2>
+          <table>
+            <thead>
+              <tr>
+                <th width="40%">Conversation Target</th>
+                <th width="30%">Target Date</th>
+                <th width="30%">Success Indicator</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td></td><td></td><td></td></tr>
+              <tr><td></td><td></td><td></td></tr>
+              <tr><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div class="mt-12 bg-sand/30 p-6 rounded-lg">
+          <p class="italic text-sm text-center">"Respectful conversations built on trust and clear expectations allow every leader to thrive."</p>
+        </div>
+
+        <footer class="footer-line">Sample prepared with fictional data</footer>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('print-button').addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+</body>
+</html>

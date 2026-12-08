@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO & PPC Performance Report - November 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        body { margin: 0; background: #e5e7eb; font-family: 'Poppins', sans-serif; color: #3A3A3A; }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { width: 215.9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; padding: 15.24mm; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+        
+        .header-band { background: #1E1E1E; margin: -15.24mm -15.24mm 10mm -15.24mm; padding: 8mm 15.24mm; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #0783FF; }
+        .logo-badge { background: white; padding: 6px; border-radius: 8px; width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; }
+        .logo-badge img { height: 36px; width: auto; }
+        
+        .kpi-card { border: 1px solid #E3E8F2; border-radius: 12px; padding: 16px; background: #FFFFFF; }
+        .kpi-value { font-size: 24px; font-weight: 800; color: #0783FF; line-height: 1.2; }
+        .kpi-delta { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #FCE8EF; color: #CC3366; display: inline-block; margin-top: 4px; }
+        
+        .table-header { border-bottom: 2px solid #2B2B2B; }
+        .table-row { border-bottom: 1px solid #E3E8F2; }
+        
+        .footer { margin-top: auto; padding-top: 10mm; border-top: 1px solid #E3E8F2; display: flex; justify-content: space-between; font-size: 10px; color: #9CA3AF; }
+        
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        #print-button {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #0783FF;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 999px;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(7, 131, 255, 0.3);
+            cursor: pointer;
+            z-index: 100;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print" id="print-button">Print Report</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet">
+            <div class="header-band">
+                <div class="flex items-center gap-3">
+                    <div class="logo-badge">
+                        <img src="http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png" alt="Logo">
+                    </div>
+                    <span class="text-white font-bold text-lg">Strategy Inn</span>
+                </div>
+                <div class="text-white/70 text-[10px] font-semibold tracking-widest uppercase">
+                    SEO & PPC REPORT &middot; NOVEMBER 2026
+                </div>
+            </div>
+
+            <div class="mb-10">
+                <h1 class="text-[42px] leading-tight font-[800] text-[#2B2B2B] mb-1">Maple & Mortar Home Goods</h1>
+                <p class="text-lg text-[#3A3A3A] font-medium opacity-70">Monthly performance &middot; prepared by Strategy Inn</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 mb-10">
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Sessions</div>
+                    <div class="kpi-value">64,800</div>
+                    <div class="kpi-delta">+22% MoM</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Orders</div>
+                    <div class="kpi-value">2,140</div>
+                    <div class="kpi-delta">+31% MoM</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Revenue</div>
+                    <div class="kpi-value">CAD 182,300</div>
+                    <div class="kpi-delta">+28% MoM</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Blended ROAS</div>
+                    <div class="kpi-value">6.2x</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Conv Rate</div>
+                    <div class="kpi-value">3.30%</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="text-[10px] uppercase font-bold text-gray-500 mb-1">Top 10 Keywords</div>
+                    <div class="kpi-value">312</div>
+                    <div class="kpi-delta">+48 New</div>
+                </div>
+            </div>
+
+            <div class="flex-1">
+                <h3 class="text-sm uppercase font-bold text-[#2B2B2B] mb-6 tracking-wide">Revenue by Week (November)</h3>
+                <div class="h-[240px] w-full">
+                    <canvas id="revenueChart"></canvas>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div>Strategy Inn &middot; Lets Talk Marketing</div>
+                <div class="italic">Sample prepared with fictional data &middot; Page 1 of 2</div>
+            </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet">
+            <div class="header-band">
+                <div class="flex items-center gap-3">
+                    <div class="logo-badge">
+                        <img src="http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png" alt="Logo">
+                    </div>
+                    <span class="text-white font-bold text-lg">Strategy Inn</span>
+                </div>
+                <div class="text-white/70 text-[10px] font-semibold tracking-widest uppercase">
+                    SEO & PPC REPORT &middot; NOVEMBER 2026
+                </div>
+            </div>
+
+            <div class="mb-10">
+                <h3 class="text-sm uppercase font-bold text-[#2B2B2B] mb-6 tracking-wide">Channel Performance</h3>
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="table-header">
+                            <th class="py-3 font-semibold text-xs text-gray-500 uppercase">Channel</th>
+                            <th class="py-3 font-semibold text-xs text-gray-500 uppercase text-right">Spend (CAD)</th>
+                            <th class="py-3 font-semibold text-xs text-gray-500 uppercase text-right">Revenue (CAD)</th>
+                            <th class="py-3 font-semibold text-xs text-gray-500 uppercase text-right">ROAS</th>
+                        </tr>
+                    </thead>
+                    <tbody class="tabular-nums">
+                        <tr class="table-row">
+                            <td class="py-4 font-semibold text-[#3A3A3A]">Google Ads</td>
+                            <td class="py-4 text-right">18,400</td>
+                            <td class="py-4 text-right font-medium text-[#0783FF]">96,200</td>
+                            <td class="py-4 text-right">5.2x</td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="py-4 font-semibold text-[#3A3A3A]">Meta Ads</td>
+                            <td class="py-4 text-right">10,900</td>
+                            <td class="py-4 text-right font-medium text-[#0783FF]">61,000</td>
+                            <td class="py-4 text-right">5.6x</td>
+                        </tr>
+                        <tr class="table-row">
+                            <td class="py-4 font-semibold text-[#3A3A3A]">Organic Search</td>
+                            <td class="py-4 text-right">—</td>
+                            <td class="py-4 text-right font-medium text-[#0783FF]">25,100</td>
+                            <td class="py-4 text-right">—</td>
+                        </tr>
+                        <tr class="bg-[#F2F6FF]">
+                            <td class="py-4 px-2 font-extrabold text-[#2B2B2B]">TOTAL</td>
+                            <td class="py-4 px-2 text-right font-extrabold">29,300</td>
+                            <td class="py-4 px-2 text-right font-extrabold text-[#0783FF]">182,300</td>
+                            <td class="py-4 px-2 text-right font-extrabold">6.2x</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 mb-10">
+                <div>
+                    <h3 class="text-sm uppercase font-bold text-[#2B2B2B] mb-6 tracking-wide">Wins This Month</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/circle-check.svg?color=%230783ff" class="w-5 h-5 mt-0.5" />
+                            <p class="text-sm"><strong>Black Friday Scaling:</strong> Achieved record 7.4x ROAS on Google Shopping campaigns.</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/circle-check.svg?color=%230783ff" class="w-5 h-5 mt-0.5" />
+                            <p class="text-sm"><strong>SEO Ranking:</strong> "holiday candles" high-intent keyword reached #3 nationally.</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <img src="https://api.iconify.design/fa6-solid/circle-check.svg?color=%230783ff" class="w-5 h-5 mt-0.5" />
+                            <p class="text-sm"><strong>Recovery:</strong> Abandoned-cart flows recovered CAD 9,800 in lost revenue.</p>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm uppercase font-bold text-[#2B2B2B] mb-6 tracking-wide">Next Month Focus</h3>
+                    <ol class="space-y-4 list-decimal list-inside text-sm">
+                        <li>
+                            <span class="font-bold">Scale Shopping:</span> Focus budget on top 20 high-margin SKUs for Dec peak.
+                            <div class="text-[10px] text-[#0783FF] font-bold mt-1 uppercase tracking-tighter">Expected Impact: +15% ROAS</div>
+                        </li>
+                        <li>
+                            <span class="font-bold">Content Launch:</span> Roll out "Ultimate Gift Guide" cluster to capture long-tail SEO.
+                            <div class="text-[10px] text-[#0783FF] font-bold mt-1 uppercase tracking-tighter">Expected Impact: +2.5k organic sessions</div>
+                        </li>
+                        <li>
+                            <span class="font-bold">SMS Integration:</span> Add SMS alerts to cart recovery flows to boost conversion.
+                            <div class="text-[10px] text-[#0783FF] font-bold mt-1 uppercase tracking-tighter">Expected Impact: +8% Recovery Rate</div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div>Strategy Inn &middot; Lets Talk Marketing</div>
+                <div class="italic">Sample prepared with fictional data &middot; Page 2 of 2</div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+
+        function initChart() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initChart, 100);
+                return;
+            }
+            
+            const ctx = document.getElementById('revenueChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Week 45', 'Week 46', 'Week 47', 'Week 48'],
+                    datasets: [{
+                        label: 'Revenue (CAD)',
+                        data: [31900, 38600, 52400, 59400],
+                        backgroundColor: '#0783FF',
+                        borderRadius: 6,
+                        borderSkipped: false,
+                        barThickness: 48
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { borderDash: [4, 4] },
+                            ticks: { 
+                                font: { family: 'Poppins' },
+                                callback: (val) => '$' + val.toLocaleString()
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { family: 'Poppins', weight: '600' } }
+                        }
+                    }
+                }
+            });
+        }
+
+        initChart();
+    </script>
+</body>
+</html>

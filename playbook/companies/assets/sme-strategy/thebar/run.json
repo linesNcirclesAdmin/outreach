@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "24",
+  "userPromptId": 23,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/8689d65b-d956-4aee-b114-98f2513a7c0f_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a high-quality, one-page STRATEGIC PLAN website for 'Lakeshore Community Credit Union'.\n\nBRANDING:\n- Dark slate #2B303B header and hero blocks; white text on dark backgrounds.\n- White sections with dark text (#3A3F4A).\n- Accents: Blue #3994BC for buttons and short horizontal divider lines under headings.\n- Font: 'Montserrat' (Google Fonts), 500/600 for headings, 400 for body.\n- Buttons: Pill-shaped, solid blue with white text.\n- LOGO: Use 'http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png' (40px tall, width auto) in the header.\n\nCONTENT:\n- Header: Logo, Nav links (Destination, Priorities, Cadence), and 'Read the plan' pill button.\n- Hero: Dark slate background. Heading: 'One Destination'. Text: 'The first choice for local families and small businesses by 2029.'\n- Priorities Section: Three cards on a light grey #F5F6F8 background. \n  1. Grow small business membership (1,200 to 1,800). Owner: VP Member Growth.\n  2. Cut loan decision time (9 days to 3 days). Owner: VP Operations.\n  3. Raise staff engagement score (68 to 80). Owner: VP People.\n- Cadence Section: 'How we stay on track'. List Monthly priority check-ins, Quarterly reviews, and Annual refreshes.\n- Footer: Small grey line 'Sample prepared with fictional data'.\n\nTechnical: Tailwind CSS, responsive desktop-first 1440px.",
+            "project": "lakeshore_strategic_plan",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready STRATEGIC PLANNING SESSION SUMMARY document for 'Lakeshore Community Credit Union'.\n\nFORMAT: US Letter, portrait, 0.6in margins.\nBRANDING: SME Strategy style. Montserrat font. Dark slate #2B303B headings. Blue #3994BC accents.\n\nPAGE 1:\n- Header: Logo (http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png) on the left, 'SESSION SUMMARY' on the right.\n- Title: Strategic Planning Session 2027-2029.\n- 'One Destination' Box: Styled in dark slate with white text: 'The first choice for local families and small businesses by 2029.'\n- Key Numbers: 18 leaders, 112 survey responses, 41% current priority awareness.\n- Visual: A bar chart (SVG or Chart.js) showing 41% awareness 'Today' vs 85% 'Target'.\n\nPAGE 2:\n- Priorities Table: Columns for Measure, From, To, and Owner. Include the three priorities (Membership, Loan Decision Time, Engagement).\n- Cadence List: Monthly check-in, Quarterly review, Annual refresh.\n- Footer: 'Sample prepared with fictional data'.",
+            "project": "lakeshore_strategic_plan",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide LEADERSHIP ALIGNMENT presentation deck for 'Lakeshore Community Credit Union'.\n\nFORMAT: 16:9 aspect ratio.\nBRANDING: SME Strategy brand. Montserrat font. Slate #2B303B and Blue #3994BC colors. Logo (http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png) on every slide.\n\nSLIDES:\n1. Cover: Dark slate background. Title: 'Leadership Alignment 2027-2029'. Subtitle: 'Lakeshore Community Credit Union'.\n2. Metric: Big bold text: '41%'. Label: 'of staff know our priorities today. Our target is 85%.'\n3. Vision: 'One Destination'. Large text: 'The first choice for local families and small businesses by 2029.'\n4. Priorities: Three cards showing the growth, efficiency, and engagement targets with their respective owners.\n5. Tracking: 'How we stay on track' timeline showing Monthly, Quarterly, and Annual cadences.\n6. Closing: Dark slate background. Text: 'Align your team to move forward on your most important priorities.' Footer: 'Sample prepared with fictional data'.",
+            "project": "lakeshore_strategic_plan",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "lakeshore_strategic_plan",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "leadership_alignment_deck.html"
+      ],
+      "creation": {
+        "id": 66,
+        "project": "lakeshore_strategic_plan",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "session_summary.html"
+      ],
+      "creation": {
+        "id": 67,
+        "project": "lakeshore_strategic_plan",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 68,
+        "project": "lakeshore_strategic_plan",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 44
+}

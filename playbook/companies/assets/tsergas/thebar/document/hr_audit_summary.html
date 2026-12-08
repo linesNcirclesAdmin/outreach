@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Audit Summary - Maple Harbour Veterinary Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    @page { size: 215.9mm 279.4mm; margin: 0; }
+    body { margin: 0; background: #e5e7eb; font-family: 'Montserrat', sans-serif; color: #000; }
+    .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+    .sheet { width: 215.9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; padding: 0.6in; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+    
+    .brand-crimson { color: #C8102E; }
+    .bg-crimson { background-color: #C8102E; }
+    .bg-light-grey { background-color: #F4F6F8; }
+    .text-grey { color: #68717D; }
+    
+    h1, h2, h3 { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+    
+    .chart-container { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+    .chart-row { display: flex; align-items: center; gap: 16px; }
+    .chart-label { width: 170px; flex-shrink: 0; font-size: 14px; color: #000; }
+    .chart-bar-bg { flex-grow: 1; height: 24px; background: #F4F6F8; position: relative; border-radius: 2px; }
+    .chart-bar-fill { height: 100%; background: #C8102E; border-radius: 2px; }
+    .chart-value { position: absolute; right: -30px; top: 0; height: 100%; display: flex; align-items: center; font-weight: 700; font-size: 14px; }
+
+    table { width: 100%; border-collapse: collapse; }
+    th { text-align: left; background: #000; color: #fff; padding: 12px; text-transform: uppercase; font-size: 12px; }
+    td { padding: 12px; border-bottom: 1px solid #F4F6F8; font-size: 14px; }
+    
+    .footer-line { margin-top: auto; border-top: 1px solid #F4F6F8; padding-top: 12px; color: #68717D; font-size: 10px; display: flex; justify-content: space-between; }
+    
+    @media print {
+      body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+      .sheet { box-shadow: none; margin: 0; break-after: page; }
+      .sheet:last-child { break-after: auto; }
+      .no-print { display: none !important; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    
+    #print-button {
+      position: fixed; top: 20px; right: 20px; padding: 12px 24px; background: #C8102E; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 700; z-index: 100; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <button class="no-print" id="print-button">Print Document</button>
+
+  <main class="sheets">
+    <!-- PAGE 1 -->
+    <div class="sheet" id="page-1">
+      <header class="flex justify-between items-start mb-12">
+        <img src="http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png" alt="TSERGAS" style="height: 44px; width: auto; align-self: flex-start;">
+        <div class="text-right">
+          <h2 class="brand-crimson text-sm mb-1">HR AUDIT &middot; SUMMARY</h2>
+          <p class="text-xs text-grey">December 2026</p>
+        </div>
+      </header>
+
+      <div class="mb-8">
+        <h1 class="text-3xl mb-2">Maple Harbour Veterinary Group</h1>
+        <p class="text-grey text-lg">Compliance & Infrastructure Assessment</p>
+      </div>
+
+      <div class="bg-light-grey p-8 rounded-[6px] flex items-center justify-between mb-12">
+        <div>
+          <h3 class="text-sm mb-1 text-grey">Overall Audit Score</h3>
+          <p class="text-sm italic">"People are complicated. Your HR support doesn't have to be."</p>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-bold brand-crimson leading-none">2.8</div>
+          <div class="text-xs font-bold uppercase tracking-wider mt-1">Out of 5.0</div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="brand-crimson text-sm mb-6">Score Breakdown by Category</h3>
+        <div class="chart-container">
+          <!-- Policies -->
+          <div class="chart-row">
+            <div class="chart-label">Policies</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar-fill" style="width: 46%;"></div>
+              <div class="chart-value text-grey">2.3</div>
+            </div>
+          </div>
+          <!-- Documentation -->
+          <div class="chart-row">
+            <div class="chart-label">Documentation</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar-fill" style="width: 40%;"></div>
+              <div class="chart-value text-grey">2.0</div>
+            </div>
+          </div>
+          <!-- Onboarding -->
+          <div class="chart-row">
+            <div class="chart-label">Onboarding</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar-fill" style="width: 58%;"></div>
+              <div class="chart-value text-grey">2.9</div>
+            </div>
+          </div>
+          <!-- Performance Management -->
+          <div class="chart-row">
+            <div class="chart-label">Performance Management</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar-fill" style="width: 50%;"></div>
+              <div class="chart-value text-grey">2.5</div>
+            </div>
+          </div>
+          <!-- Health and Safety -->
+          <div class="chart-row">
+            <div class="chart-label">Health and Safety</div>
+            <div class="chart-bar-bg">
+              <div class="chart-bar-fill" style="width: 82%;"></div>
+              <div class="chart-value text-grey">4.1</div>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-between mt-4 px-[170px] pr-8 text-[10px] text-grey">
+          <span>0</span>
+          <span>1</span>
+          <span>2</span>
+          <span>3</span>
+          <span>4</span>
+          <span>5</span>
+        </div>
+      </div>
+
+      <footer class="footer-line">
+        <span>Sample prepared with fictional data</span>
+        <span>Page 1 of 2</span>
+      </footer>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="sheet" id="page-2">
+      <header class="flex justify-between items-start mb-12">
+        <img src="http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png" alt="TSERGAS" style="height: 44px; width: auto; align-self: flex-start;">
+        <h2 class="brand-crimson text-sm uppercase">Action Plan</h2>
+      </header>
+
+      <h3 class="brand-crimson text-sm mb-6">Identified Critical Gaps</h3>
+      <div class="grid grid-cols-3 gap-4 mb-12">
+        <div class="bg-light-grey p-5 rounded-[6px] border-l-4 border-[#C8102E]">
+          <div class="font-bold text-xl mb-1">7 / 18</div>
+          <p class="text-xs text-grey leading-relaxed">Core policies are out of date or missing, creating compliance risk.</p>
+        </div>
+        <div class="bg-light-grey p-5 rounded-[6px] border-l-4 border-black">
+          <div class="font-bold text-xl mb-1">12 Files</div>
+          <p class="text-xs text-grey leading-relaxed">Employee files are missing signed employment agreements.</p>
+        </div>
+        <div class="bg-light-grey p-5 rounded-[6px] border-l-4 border-black">
+          <div class="font-bold text-xl mb-1">0 Units</div>
+          <p class="text-xs text-grey leading-relaxed">No formal written performance review process currently in place.</p>
+        </div>
+      </div>
+
+      <h3 class="brand-crimson text-sm mb-4">6-Month Implementation Roadmap</h3>
+      <table class="mb-8">
+        <thead>
+          <tr>
+            <th>Timeline</th>
+            <th>Key Deliverable</th>
+            <th>Objective</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="font-bold">Month 1</td>
+            <td>Policy Update</td>
+            <td>Revise and align all 18 core HR policies with current provincial standards.</td>
+          </tr>
+          <tr>
+            <td class="font-bold">Month 2</td>
+            <td>Audit & Documentation</td>
+            <td>Complete all 45 employee files and ensure signed agreements are archived.</td>
+          </tr>
+          <tr>
+            <td class="font-bold">Month 3</td>
+            <td>Performance Management</td>
+            <td>Design and launch the first round of performance check-ins and feedback loops.</td>
+          </tr>
+          <tr>
+            <td class="font-bold">Month 4-5</td>
+            <td>Manager Coaching</td>
+            <td>Train clinic leads on onboarding and performance management consistency.</td>
+          </tr>
+          <tr>
+            <td class="font-bold">Month 6</td>
+            <td>Operational Review</td>
+            <td>Evaluate infrastructure impact and conduct a mini-audit for progress.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="bg-black text-white p-8 rounded-[6px] mt-4">
+        <p class="text-sm mb-2 opacity-80 uppercase tracking-widest font-bold">Pro-Active Engagement</p>
+        <p class="text-xl italic leading-snug text-white">
+          TSERGAS Fractional Support will provide 12 hours monthly at a rate of $2,400 CAD to manage these outcomes.
+        </p>
+      </div>
+
+      <footer class="footer-line">
+        <span>Sample prepared with fictional data</span>
+        <span>Page 2 of 2</span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('print-button').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>

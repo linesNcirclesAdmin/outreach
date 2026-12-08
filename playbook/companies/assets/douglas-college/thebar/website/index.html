@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essential Skills for Supervisors | Burnet Bay Transit Services</title>
+    <meta name="description" content="Workplace training program by Douglas College Training Group for Burnet Bay Transit Services.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FFFFFF;
+            color: #000000;
+            overflow-x: hidden;
+        }
+        .bg-lime {
+            background-color: #C4D600;
+        }
+        .text-lime {
+            color: #C4D600;
+        }
+        .bg-purple {
+            background-color: #8E1F9E;
+        }
+        .pill-button {
+            border-radius: 9999px;
+            padding: 12px 32px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        .dot-triangle {
+            width: 40px;
+            height: 40px;
+        }
+        .session-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <header class="w-full bg-white sticky top-0 z-50 shadow-sm">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 py-4 flex items-center justify-between">
+            <img src="http://localhost:3011/local-files/files/1/3ddf449b-e6d3-450c-8652-eb8a27a14b2c_logo.png" alt="Douglas College" class="h-[64px] w-auto self-start">
+            <nav class="hidden md:flex items-center space-x-8 font-bold">
+                <a href="#sessions" class="hover:text-lime transition-colors">Sessions</a>
+                <a href="#schedule" class="hover:text-lime transition-colors">Schedule</a>
+                <a href="#contact" class="hover:text-lime transition-colors">Contact</a>
+                <a href="#" class="pill-button bg-lime text-black">Save your place</a>
+            </nav>
+            <div class="md:hidden">
+                <button class="p-2"><img src="https://api.iconify.design/fa6-solid/bars.svg" class="w-6 h-6" /></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-black text-white py-20 lg:py-32 relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-10 right-10 opacity-60">
+            <svg class="dot-triangle" viewBox="0 0 100 100">
+                <defs>
+                    <pattern id="dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <circle cx="3" cy="3" r="2" fill="#8E1F9E" />
+                    </pattern>
+                </defs>
+                <polygon points="0,0 100,0 50,100" fill="url(#dots)" />
+            </svg>
+        </div>
+
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+            <div class="max-w-3xl">
+                <span class="text-lime font-bold tracking-widest uppercase mb-4 block">Burnet Bay Transit Services</span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold mb-8 leading-tight">
+                    Essential Skills for <br><span class="text-lime">Supervisors</span>
+                </h1>
+                <p class="text-xl lg:text-2xl font-light mb-10 border-l-4 border-lime pl-6">
+                    Learning by Doing: We help supervisors and work teams succeed through practical, hands-on training.
+                </p>
+                <a href="#sessions" class="pill-button bg-lime text-black uppercase">Explore the Program</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-lightGrey">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 border-b-8 border-lime shadow-sm">
+                    <h3 class="text-5xl font-extrabold mb-2">16</h3>
+                    <p class="text-gray-600 font-bold uppercase tracking-wide">Supervisors</p>
+                </div>
+                <div class="bg-white p-8 border-b-8 border-black shadow-sm">
+                    <h3 class="text-5xl font-extrabold mb-2">12</h3>
+                    <p class="text-gray-600 font-bold uppercase tracking-wide">Weeks Duration</p>
+                </div>
+                <div class="bg-white p-8 border-b-8 border-purple shadow-sm">
+                    <h3 class="text-5xl font-extrabold mb-2">6</h3>
+                    <p class="text-gray-600 font-bold uppercase tracking-wide">Core Sessions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sessions Grid -->
+    <section id="sessions" class="py-24">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+            <div class="flex items-center mb-16">
+                <h2 class="text-4xl font-extrabold mr-6">The Program Curriculum</h2>
+                <div class="h-1 flex-grow bg-black"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Session 1 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">01</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Communication</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Master the art of clear, impactful communication within transit teams.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+                <!-- Session 2 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">02</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Service Coaching</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Coaching your team to deliver excellence in every passenger interaction.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+                <!-- Session 3 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">03</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Relationships</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Building trust and collaboration between different departments and shifts.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+                <!-- Session 4 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">04</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Leading Change</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Navigating organizational shifts and guiding teams through transitions.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+                <!-- Session 5 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">05</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Engagement</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Strategies to boost morale and keep transit professionals motivated.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+                <!-- Session 6 -->
+                <div class="session-card border border-gray-100 p-8 flex flex-col h-full bg-white transition-all duration-300">
+                    <div class="text-lime text-2xl font-extrabold mb-4">06</div>
+                    <h4 class="text-2xl font-extrabold mb-4 uppercase">Practice & Review</h4>
+                    <p class="text-gray-600 mb-6 flex-grow">Final assessment and practical application of all supervisory skills.</p>
+                    <div class="bg-gray-100 h-1 w-12"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning By Doing Section -->
+    <section class="bg-black text-white py-24 relative">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl font-extrabold mb-8">Learning by Doing</h2>
+                <p class="text-xl text-gray-300 mb-12">Our training goes beyond theory. We use real-world transit scenarios to ensure supervisors are ready for day-to-day challenges.</p>
+                <ul class="space-y-6">
+                    <li class="flex items-center space-x-4">
+                        <span class="w-3 h-3 bg-lime rounded-full"></span>
+                        <span class="text-lg font-bold uppercase">Role-Playing Scenarios</span>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <span class="w-3 h-3 bg-purple rounded-full"></span>
+                        <span class="text-lg font-bold uppercase">Team Presentations</span>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <span class="w-3 h-3 bg-lime rounded-full"></span>
+                        <span class="text-lg font-bold uppercase">Creative Problem Solving</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="relative">
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-lime -z-10"></div>
+                <img src="https://picsum.photos/800/600" alt="Transit Environment" class="w-full grayscale">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 text-center">
+            <h2 class="text-4xl font-extrabold mb-4">Ready to start?</h2>
+            <p class="text-xl text-gray-600 mb-12">Join your colleagues from Burnet Bay Transit Services starting April 8, 2027.</p>
+            <a href="mailto:training@douglascollege.ca" class="pill-button bg-lime text-black uppercase inline-flex items-center space-x-3">
+                <span>Contact Program Coordinator</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-100">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <img src="http://localhost:3011/local-files/files/1/3ddf449b-e6d3-450c-8652-eb8a27a14b2c_logo.png" alt="Douglas College" class="h-12 w-auto brightness-0">
+            </div>
+            <div class="text-sm text-gray-400 font-medium">
+                Sample prepared with fictional data
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

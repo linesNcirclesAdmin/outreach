@@ -1,0 +1,215 @@
+{
+  "company_slug": "callnova",
+  "extracted_at": "2026-12-01T22:48:22.204Z",
+  "url": "https://callnova.com/",
+  "title": "#1 Remote Virtual Assistant Services | Callnova",
+  "site_name": "virtual assistant service call center",
+  "description": "Boost productivity with Callnova’s Remote Virtual Assistant Services. Our professional virtual assistants handle calls,customer support, and more.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "CallNova Global Dispatch Management",
+    "source": "https://callnova.com/wp-content/uploads/2025/09/cropped-call-nova-png-final-01-scaled-1.png"
+  },
+  "og_image": "https://callnova.com/wp-content/uploads/2025/09/1-thecx-slide.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://callnova.com/wp-content/uploads/2025/09/cropped-call-nova-png-final-01-scaled-1-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://callnova.com/wp-content/uploads/2025/09/cropped-call-nova-png-final-01-scaled-1-192x192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://callnova.com/wp-content/uploads/2025/09/cropped-call-nova-png-final-01-scaled-1-180x180.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#666666",
+    "heading": "#0c71c3",
+    "primary": "#031635",
+    "secondary": "#0c71c3",
+    "button": "#9e9e9e",
+    "link": "#006ac1",
+    "darkSurface": "#031635",
+    "allAccents": [
+      "#031635",
+      "#0c71c3",
+      "#031935",
+      "#7cda24",
+      "#031a3f",
+      "#006ac1"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Fjalla One",
+    "body": "Arial",
+    "stacks": {
+      "body": "Arial, Helvetica, Arial, Lucida, sans-serif",
+      "loaded": [
+        "Open Sans",
+        "ETmodules",
+        "FontAwesome",
+        "Fjalla One",
+        "Josefin Sans"
+      ],
+      "h1": "\"Fjalla One\", Helvetica, Arial, Lucida, sans-serif",
+      "h2": "\"Fjalla One\", Helvetica, Arial, Lucida, sans-serif",
+      "nav": "\"Open Sans\", Arial, sans-serif",
+      "button": "\"Open Sans\", Arial, sans-serif"
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&subset=latin,latin-ext&display=swap",
+      "https://fonts.googleapis.com/css?family=Fjalla+One:regular|Josefin+Sans:100,200,300,regular,500,600,700,100italic,200italic,300italic,italic,500italic,600italic,700italic&subset=latin,latin-ext&display=swap",
+      "https://fonts.googleapis.com/"
+    ]
+  },
+  "button_radius": "3px",
+  "copy": {
+    "h1": [
+      "Taxi Dispatch Services and call answering service"
+    ],
+    "h2": [
+      "Are you looking dedicated dispatchers for taxi dispatch services needs?",
+      "Do you know you can save thousands of dollars while using callnova taxi call answering service?",
+      "Are you tired of changing dispatcher again n again ?",
+      "WHY CALLNOVA FOR TAXI DISPATCH SERVICES?",
+      "MAKING YOUR TAXI BUSINESS ABOVE COMPETITION",
+      "PROFESSIONAL TAXI DISPATCH SERVICES",
+      "WHY TAXI COMPANIES TRUST CALLNOVA?",
+      "TAXI DISPATCH VS. TRADITIONAL IN-HOUSE DISPATCH"
+    ],
+    "nav": [
+      "HOME",
+      "PHONE CALL ANSWERING SERVICE",
+      "ADMINISTRATION SERVICES",
+      "Non-Voice Services",
+      "CONTACT US"
+    ],
+    "buttons": [
+      "CLICK TO CALL",
+      "CLICK TO CALL",
+      "CLICK TO CALL",
+      "CLICK TO CALL",
+      "Submit",
+      "REQUEST A QUOTE"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 8621,
+      "roles": [
+        "link",
+        "background",
+        "text",
+        "page"
+      ]
+    },
+    {
+      "hex": "#9e9e9e",
+      "weight": 1225,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#031635",
+      "weight": 484,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0c71c3",
+      "weight": 295,
+      "roles": [
+        "background",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#031935",
+      "weight": 258,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#7cda24",
+      "weight": 182,
+      "roles": [
+        "heading",
+        "border"
+      ]
+    },
+    {
+      "hex": "#031a3f",
+      "weight": 170,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#666666",
+      "weight": 155,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#006ac1",
+      "weight": 120,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#2ea3f2",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#fcac00",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#e02b20",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#d9d9d9",
+      "weight": 10,
+      "roles": [
+        "border"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 6,
+      "roles": [
+        "border"
+      ]
+    }
+  ]
+}

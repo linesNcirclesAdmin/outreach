@@ -1,0 +1,521 @@
+data: {"interaction_started":14}
+
+data: "[\n  {"
+
+data: "\n    \"message\": \"Designing the galaxy-themed report cover and KPI grid...\",\n    \"project_name\": \"pearl"
+
+data: "_coast_performance\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \""
+
+data: "code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\",\n    \"remove\": false"
+
+data: "\n  },\n  {\n    \"message\": \"Calculating MoM deltas and preparing the bilingual summary...\",\n    \"project_"
+
+data: "name\": \"pearl_coast_performance\",\n    \"version\": 1,\n    \"file_name\":"
+
+data: " \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\",\n    "
+
+data: "\"remove\": false\n  },\n  {\n    \"message\": \"Generating the weekly leads chart and channel performance tables"
+
+data: "...\",\n    \"project_name\": \"pearl_coast_performance\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final"
+
+data: "_message\": \"\",\n    \"remove\": false\n  },\n  {\n    \"message\": \"Finalizing the strategy decisions log and"
+
+data: " December priorities...\",\n    \"project_name\": \"pearl_coast_performance\",\n    \"version\": 1,"
+
+data: "\n    \"file_name\": \"performance_report.html\",\n    \"code\": \"<!DOCTYPE html>\\"
+
+data: "n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <"
+
+data: "meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <"
+
+data: "title>Stellar Media | Performance Report - Pearl Coast Dental</title>\\n  <link rel=\\\"preconnect\\\" href=\\\"https"
+
+data: "://fonts.googleapis.com\\\">\\n  <link rel=\\\"preconnect\\\" href=\\\"https://fonts.gstatic.com"
+
+data: "\\\" crossorigin>\\n  <link href=\\\"https://fonts.googleapis.com/css2?family=Cairo:wght@4"
+
+data: "00;600&family=Kanit:wght@600;700&family="
+
+data: "Playfair+Display:ital,wght@1,400&family=Poppins:wght@300"
+
+data: ";400&display=swap\\\" rel=\\\"stylesheet\\\">\\n  <script src=\\\"https://cdn.tailwindcss.com\\"
+
+data: "\"></script>\\n  <script src=\\\"https://cdn.jsdelivr.net/npm/chart.js\\\"></script>\\n  <"
+
+data: "style>\\n    @page { size: 210mm 297mm; margin: 0; }\\n    :"
+
+data: "root {\\n      --navy: #1D193B;\\n      --plum: #3D2847;\\n"
+
+data: "      --accent: #956BB3;\\n      --lavender: #AE9FBB;\\n"
+
+data: "      --gold: #F9CC5A;\\n      --light: #F4F0F8;\\"
+
+data: "n      --white: #FFFFFF;\\n      --neg: #F08A8A;\\n    }\\n"
+
+data: "    body { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; background:"
+
+data: " #e5e7eb; color: var(--plum); }\\n    .sheets { display: flex; flex"
+
+data: "-direction: column; align-items: center; align-items: safe center; gap: 24px"
+
+data: "; padding: 24px; }\\n    .sheet { width: 210mm; height: 2"
+
+data: "97mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position"
+
+data: ": relative; background: #fff; box-shadow: 0 4px 16px rgba(0,0,0"
+
+data: ",.12); }\\n    \\n    /* Galaxy Background */\\n    .bg-galaxy {\\n      background"
+
+data: "-color: var(--navy);\\n      background-image: \\n        radial-gradient(circle at 2"
+
+data: "0% 30%, rgba(149, 107, 179, 0."
+
+data: "3) 0%, transparent 40%),\\n        radial-gradient(circle at 80% 70"
+
+data: "%, rgba(149, 107, 179, 0.25) "
+
+data: "0%, transparent 40%),\\n        radial-gradient(1px 1px at 20px 30px"
+
+data: ", white, rgba(0,0,0,0)),\\n        radial-gradient(1px 1px at"
+
+data: " 40px 70px, white, rgba(0,0,0,0)),\\n        "
+
+data: "radial-gradient(1.5px 1.5px at 110px 150px, white, rgba"
+
+data: "(0,0,0,0)),\\n        radial-gradient(1px 1px at 1"
+
+data: "50px 200px, white, rgba(0,0,0,0)),\\n        "
+
+data: "radial-gradient(1.5px 1.5px at 250px 350px, white, rgba"
+
+data: "(0,0,0,0));\\n      background-size: 100% 100"
+
+data: "%, 100% 100%, 200px 200px, 1"
+
+data: "50px 150px, 300px 300px, 250"
+
+data: "px 250px, 400px 400px;\\n    }\\n\\n    .plum"
+
+data: "-card { background: rgba(61, 40, 71, 0.85); border:"
+
+data: " 1px solid rgba(255,255,255,0.12); border-radius: 1"
+
+data: "4px; }\\n    .text-frame { border: 1.5px solid white; padding: 4px 12"
+
+data: "px; display: inline-block; font-family: 'Kanit'; text-transform: uppercase; letter-spacing: 0"
+
+data: ".15em; font-size: 0.85rem; }\\n    \\n    h1, h"
+
+data: "2, h3 { font-family: 'Kanit', sans-serif; text-transform: uppercase; letter-spacing: 0"
+
+data: ".12em; }\\n    .arabic { font-family: 'Cairo', sans-serif; direction:"
+
+data: " rtl; }\\n    .delta-pos { color: var(--gold); font-weight: 600;"
+
+data: " }\\n    .delta-neg { color: var(--neg); font-weight: 600; }\\"
+
+data: "n\\n    @media print {\\n      body, .sheets { background: none; margin: 0; padding: 0;"
+
+data: " gap: 0; }\\n      .sheet { box-shadow: none; margin: 0; break-after: page; }\\"
+
+data: "n      .sheet:last-child { break-after: auto; }\\n      .no-print { display"
+
+data: ": none !important; }\\n      * { -webkit-print-color-adjust: exact; print-color"
+
+data: "-adjust: exact; }\\n    }\\n\\n    #print-button { position: fixed; bottom: 24"
+
+data: "px; right: 24px; z-index: 100; background: var(--gold);"
+
+data: " color: var(--navy); padding: 12px 24px; border-radius: 999px"
+
+data: "; font-family: 'Kanit'; font-weight: 600; text-transform: uppercase; box-shadow"
+
+data: ": 0 0 24px rgba(249,204,90,0.35); cursor"
+
+data: ": pointer; border: none; }\\n    \\n    .sparkle { width: 14px;"
+
+data: " height: 14px; display: inline-block; background-image: url(\\\"data:image/svg+xml,%"
+
+data: "3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2"
+
+data: "4 24'%3E%3Cpath fill='%23F9CC5A' d='M1"
+
+data: "2 0L14.5 9.5L24 12L14.5 14"
+
+data: ".5L12 24L9.5 14.5L0 12L9."
+
+data: "5 9.5L12 0Z'/%3E%3C/svg%3E\\\"); background"
+
+data: "-repeat: no-repeat; }\\n    .table-header { border-bottom: 2px solid var"
+
+data: "(--lavender); }\\n  </style>\\n</head>\\n<body>\\n  <button class=\\\"no-print\\\" id"
+
+data: "=\\\"print-button\\\">Print Report</button>\\n\\n  <main class=\\\"sheets\\\">\\n    <!-- PAGE"
+
+data: " 1 -->\\n    <div class=\\\"sheet bg-galaxy p-[15mm] text-white flex flex-col\\\">\\"
+
+data: "n      <!-- Header -->\\n      <header class=\\\"flex justify-between items-start mb-8\\\">\\n        "
+
+data: "<div class=\\\"flex items-center gap-4\\\">\\n          <img src=\\\"http://localhost:30"
+
+data: "11/local-files/files/1/6f316201-b27d-49"
+
+data: "70-b097-f473a7090d00_logo.jpg\\\" alt=\\\"St"
+
+data: "ellar Media\\\" class=\\\"w-14 h-14 rounded-lg object-cover border border-white/2"
+
+data: "0\\\">\\n          <div class=\\\"text-frame\\\">Pearl Coast Dental Clinics</div>\\n        </div>\\n        <"
+
+data: "div class=\\\"text-right\\\">\\n          <h1 class=\\\"text-2xl leading-tight\\\">Monthly Performance Report</h1>\\n          "
+
+data: "<p class=\\\"text-lavender tracking-widest text-sm opacity-80\\\">NOVEMBER 2026 •"
+
+data: " RETAINER #SM-PCD-11</p>\\n        </div>\\n      </header>\\n"
+
+data: "\\n      <!-- KPI Grid -->\\n      <div class=\\\"grid grid-cols-3 gap-4 mb-8\\\">\\n        "
+
+data: "<div class=\\\"plum-card p-5\\\">\\n          <p class=\\\"text-xs text-lavender uppercase tracking-"
+
+data: "widest mb-1\\\">Media Spend</p>\\n          <p class=\\\"text-xl font-bold\\\">AED 8"
+
+data: "4,500</p>\\n          <p class=\\\"text-xs mt-1 delta-pos\\"
+
+data: "\"><span class=\\\"sparkle mr-1\\\"></span>+6% MoM</p>\\n        </div>\\n        <div"
+
+data: " class=\\\"plum-card p-5\\\">\\n          <p class=\\\"text-xs text-lavender uppercase tracking"
+
+data: "-widest mb-1\\\">Qualified Leads</p>\\n          <p class=\\\"text-xl font-bold"
+
+data: "\\\">1,962</p>\\n          <p class=\\\"text-xs mt-1 delta-pos"
+
+data: "\\\"><span class=\\\"sparkle mr-1\\\"></span>+18% MoM</p>\\n        </div>"
+
+data: "\\n        <div class=\\\"plum-card p-5\\\">\\n          <p class=\\\"text-xs text"
+
+data: "-lavender uppercase tracking-widest mb-1\\\">Appointments</p>\\n          <p class=\\\"text-"
+
+data: "xl font-bold\\\">612</p>\\n          <p class=\\\"text-xs mt-1 delta"
+
+data: "-pos\\\"><span class=\\\"sparkle mr-1\\\"></span>+22% MoM</p>\\n"
+
+data: "        </div>\\n        <div class=\\\"plum-card p-5\\\">\\n          <p class=\\\"text-"
+
+data: "xs text-lavender uppercase tracking-widest mb-1\\\">CAC</p>\\n          <p class=\\\""
+
+data: "text-xl font-bold\\\">AED 138</p>\\n          <p class=\\\"text-xs"
+
+data: " mt-1 delta-pos\\\"><span class=\\\"sparkle mr-1\\\"></span>-9% (Efficiency ↑"
+
+data: ")</p>\\n        </div>\\n        <div class=\\\"plum-card p-5\\\">\\n          <p"
+
+data: " class=\\\"text-xs text-lavender uppercase tracking-widest mb-1\\\">CLTV</p>\\n"
+
+data: "          <p class=\\\"text-xl font-bold\\\">AED 4,850</p>\\n          "
+
+data: "<p class=\\\"text-xs mt-1 opacity-50\\\">Stable</p>\\n        </div>\\n        "
+
+data: "<div class=\\\"plum-card p-5\\\">\\n          <p class=\\\"text-xs text-lavender"
+
+data: " uppercase tracking-widest mb-1\\\">ROI</p>\\n          <p class=\\\"text-xl font-"
+
+data: "bold\\\">5.7x</p>\\n          <p class=\\\"text-xs mt-1 delta-pos"
+
+data: "\\\"><span class=\\\"sparkle mr-1\\\"></span>+0.6x MoM</p>\\n        "
+
+data: "</div>\\n      </div>\\n\\n      <!-- Summary Section -->\\n      <div class=\\\"grid grid-cols-2 gap"
+
+data: "-8 mb-8\\\">\\n        <div>\\n          <h2 class=\\\"text-sm mb-4 flex"
+
+data: " items-center gap-2\\\"><span class=\\\"sparkle\\\"></span> Executive Summary</h2>\\n          <p class=\\\"text-sm font"
+
+data: "-light leading-relaxed mb-3\\\">\\u2022 Qualified lead volume increased by 18%, driven by optimized"
+
+data: " search bidding and Arabic content.</p>\\n          <p class=\\\"text-sm font-light leading-relaxed mb"
+
+data: "-3\\\">\\u2022 CAC decreased by 9% to AED 138, marking our most efficient month"
+
+data: " since the retainer launch.</p>\\n          <p class=\\\"text-sm font-light leading-relaxed mb-"
+
+data: "3\\\">\\u2022 WhatsApp click-to-chat integration on Meta contributed to a 22% surge in booked"
+
+data: " appointments.</p>\\n          <p class=\\\"text-sm font-light leading-relaxed\\\">\\u202"
+
+data: "2 Overall ROI reached 5.7x, generating substantial high-value patient growth across all three clinics.</p>\\n        "
+
+data: "</div>\\n        <div class=\\\"arabic text-right\\\">\\n          <h2 class=\\\"text-sm mb"
+
+data: "-4 flex justify-start items-center gap-2\\\">الملخص التنفيذي <span class=\\\"sparkle\\\"></span></h2>\\n"
+
+data: "          <p class=\\\"text-sm font-light leading-relaxed mb-3\\\">\\u2022 ز"
+
+data: "اد حجم العملاء المحتملين المؤهلين بنسبة 18%، مدفوعاً بتحسين الم"
+
+data: "زايدة على البحث والمحتوى العربي.</p>\\n          <p class=\\\"text-sm font-light leading-relaxed mb"
+
+data: "-3\\\">\\u2022 انخفضت تكلفة الاستحواذ بنسبة 9% لتصل"
+
+data: " إلى 138 درهماً، وهو الشهر الأكثر كفاءة حتى الآن.</p>\\n          <p class=\\\"text-"
+
+data: "sm font-light leading-relaxed mb-3\\\">\\u2022 ساهم تفعيل الحجز عبر واتساب في"
+
+data: " ميتا بزيادة قدرها 22% في عدد المواعيد المحجوزة.</p>\\n          <p class=\\\""
+
+data: "text-sm font-light leading-relaxed\\\">\\u2022 وصل العائد الإجمالي للاستثمار إلى "
+
+data: "5.7x، مما أدى لنمو كبير في عدد المرضى ذوي القيمة العالية.</p>\\n        </div>\\"
+
+data: "n      </div>\\n\\n      <!-- Chart Section -->\\n      <div class=\\\"flex-grow flex flex-col\\\">\\"
+
+data: "n        <h2 class=\\\"text-sm mb-4\\\">Weekly Lead Volume by Channel</h2>\\n        <div class=\\\"plum-"
+
+data: "card p-6 flex-grow\\\">\\n          <canvas id=\\\"leadsChart\\\"></canvas>\\n        </div>\\n      "
+
+data: "</div>\\n\\n      <footer class=\\\"mt-6 flex justify-between items-center text-[10"
+
+data: "px] opacity-60 italic\\\">\\n        <p>Stellar Media \\u2022 Al Khalidiyah,"
+
+data: " Abu Dhabi \\u2022 No Fluff. High impact. No money wasted.</p>\\n        <"
+
+data: "p>Sample prepared with fictional data</p>\\n      </footer>\\n    </div>\\n\\n    <!-- PAGE"
+
+data: " 2 -->\\n    <div class=\\\"sheet bg-[#F4F0F8] p-[15mm"
+
+data: "] flex flex-col text-navy\\\">\\n      <!-- Mini Navy Header -->\\n      <header class=\\\"bg"
+
+data: "-navy text-white -mx-[15mm] -mt-[15mm] p-6 mb-8 flex"
+
+data: " justify-between items-center\\\">\\n        <div class=\\\"flex items-center gap-4\\\">\\n          <img src"
+
+data: "=\\\"http://localhost:3011/local-files/files/1/6f3162"
+
+data: "01-b27d-4970-b097-f473a70"
+
+data: "90d00_logo.jpg\\\" alt=\\\"Stellar Media\\\" class=\\\"w-10 h-"
+
+data: "10 rounded-md object-cover\\\">\\n          <h3 class=\\\"text-sm tracking-widest\\\">Detailed Analysis"
+
+: ping
+
+data: " & Strategy</h3>\\n        </div>\\n        <div class=\\\"text-frame border-white/40 text-["
+
+data: "10px]\\\">November 2026</div>\\n      </header>\\n\\n      <!-- Channel"
+
+data: " Table -->\\n      <section class=\\\"mb-10\\\">\\n        <h2 class=\\\"text-sm"
+
+data: " mb-4 text-plum\\\">Channel Performance</h2>\\n        <table class=\\\"w-full text-xs\\\">\\"
+
+data: "n          <thead>\\n            <tr class=\\\"table-header text-left\\\">\\n              <th class=\\\"py-3\\\">"
+
+data: "Channel</th>\\n              <th class=\\\"py-3 text-right\\\">Spend (AED)</th>\\n              <th class=\\\""
+
+data: "py-3 text-right\\\">Leads</th>\\n              <th class=\\\"py-3 text-right\\\">"
+
+data: "CPL (AED)</th>\\n              <th class=\\\"py-3 text-right\\\">Share</th>\\n            </tr>\\n"
+
+data: "          </thead>\\n          <tbody class=\\\"font-light\\\">\\n            <tr class=\\\"border-b border-"
+
+data: "lavender/30\\\">\\n              <td class=\\\"py-3 font-semibold\\\">Google Search</td>\\n"
+
+data: "              <td class=\\\"py-3 text-right tabular-nums\\\">38,200</td>\\n"
+
+data: "              <td class=\\\"py-3 text-right tabular-nums\\\">1,024</td>\\n              "
+
+data: "<td class=\\\"py-3 text-right tabular-nums\\\">37.30</td>\\n              <"
+
+data: "td class=\\\"py-3 text-right tabular-nums\\\">52%</td>\\n            </tr>\\n            "
+
+data: "<tr class=\\\"border-b border-lavender/30\\\">\\n              <td class=\\\"py-3"
+
+data: " font-semibold\\\">Meta (FB/IG)</td>\\n              <td class=\\\"py-3 text-right tabular"
+
+data: "-nums\\\">22,600</td>\\n              <td class=\\\"py-3 text-right tabular"
+
+data: "-nums\\\">498</td>\\n              <td class=\\\"py-3 text-right tabular-nums\\\">"
+
+data: "45.38</td>\\n              <td class=\\\"py-3 text-right tabular-nums\\\">2"
+
+data: "5%</td>\\n            </tr>\\n            <tr class=\\\"border-b border-lavender/30"
+
+data: "\\\">\\n              <td class=\\\"py-3 font-semibold\\\">TikTok</td>\\n              <td class=\\\"py"
+
+data: "-3 text-right tabular-nums\\\">14,900</td>\\n              <td class=\\\"py"
+
+data: "-3 text-right tabular-nums\\\">312</td>\\n              <td class=\\\"py-3 text"
+
+data: "-right tabular-nums\\\">47.76</td>\\n              <td class=\\\"py-3 text-"
+
+data: "right tabular-nums\\\">16%</td>\\n            </tr>\\n            <tr class=\\\"border-b border"
+
+data: "-lavender/30\\\">\\n              <td class=\\\"py-3 font-semibold\\\">Snapchat</td>\\"
+
+data: "n              <td class=\\\"py-3 text-right tabular-nums\\\">8,800</td>\\n"
+
+data: "              <td class=\\\"py-3 text-right tabular-nums\\\">128</td>\\n              <td"
+
+data: " class=\\\"py-3 text-right tabular-nums\\\">68.75</td>\\n              <td class"
+
+data: "=\\\"py-3 text-right tabular-nums\\\">7%</td>\\n            </tr>\\n            <tr class"
+
+data: "=\\\"font-bold bg-lavender/10\\\">\\n              <td class=\\\"py-3\\\">TOTAL</td>\\n              <td"
+
+data: " class=\\\"py-3 text-right tabular-nums\\\">84,500</td>\\n              <td"
+
+data: " class=\\\"py-3 text-right tabular-nums\\\">1,962</td>\\n              <td class"
+
+data: "=\\\"py-3 text-right tabular-nums\\\">43.07</td>\\n              <td class=\\\""
+
+data: "py-3 text-right\\\">100%</td>\\n            </tr>\\n          </tbody>\\n        </table>\\"
+
+data: "n      </section>\\n\\n      <!-- Decision Log -->\\n      <section class=\\\"mb-10\\\">\\n        <h"
+
+data: "2 class=\\\"text-sm mb-4 text-plum italic font-['Playfair_Display']\\\">Strategy-led"
+
+data: ", KPI-driven Decisions</h2>\\n        <div class=\\\"space-y-4\\\">\\n          <div class=\\\"flex gap-4"
+
+data: " p-4 bg-white/50 border border-lavender/20 rounded-lg\\\">\\n            <div class=\\\""
+
+data: "text-xs font-bold text-accent min-w-[60px]\\\">NOV 04</div>\\n            <div>"
+
+data: "\\n              <p class=\\\"text-xs font-semibold\\\">Budget Redistribution</p>\\n              <p class=\\\"text-["
+
+data: "11px] font-light\\\">Moved AED 3,000 from Snapchat to Google Search due to C"
+
+data: "PL being 60% above the target benchmark.</p>\\n            </div>\\n          </div>\\n          <div class=\\\"flex"
+
+data: " gap-4 p-4 bg-white/50 border border-lavender/20 rounded-lg\\\">\\"
+
+data: "n            <div class=\\\"text-xs font-bold text-accent min-w-[60px]\\\">"
+
+data: "NOV 12</div>\\n            <div>\\n              <p class=\\\"text-xs font-semibold\\\">Arabic"
+
+data: " Series Launch</p>\\n              <p class=\\\"text-[11px] font-light\\\">Launched TikTok \\\"Smile in 60"
+
+data: " seconds\\\" series. Resulted in 14% CPL drop across the platform in 2 weeks.</p>\\"
+
+data: "n            </div>\\n          </div>\\n          <div class=\\\"flex gap-4 p-4 bg-white/50 border"
+
+data: " border-lavender/20 rounded-lg\\\">\\n            <div class=\\\"text-xs font-bold text"
+
+data: "-accent min-w-[60px]\\\">NOV 19</div>\\n            <div>\\n              <"
+
+data: "p class=\\\"text-xs font-semibold\\\">Conversational API</p>\\n              <p class=\\\"text-[11px] font"
+
+data: "-light\\\">Enabled WhatsApp click-to-chat on Meta. Direct appointments surged 22% vs. traditional form"
+
+data: " fills.</p>\\n            </div>\\n          </div>\\n          <div class=\\\"flex gap-4 p-4"
+
+data: " bg-white/50 border border-lavender/20 rounded-lg\\\">\\n            <div class=\\\""
+
+data: "text-xs font-bold text-accent min-w-[60px]\\\">NOV 26</div>\\"
+
+data: "n            <div>\\n              <p class=\\\"text-xs font-semibold\\\">Campaign Assets</p>\\n              "
+
+data: "<p class=\\\"text-[11px] font-light\\\">Winter Smile bilingual landing page live. Early tracking shows"
+
+data: " 8% lift in conversion rate.</p>\\n            </div>\\n          </div>\\n        </div>\\n      </"
+
+data: "section>\\n\\n      <!-- Priorities -->\\n      <section class=\\\"flex-grow\\\">\\n        <h"
+
+data: "2 class=\\\"text-sm mb-4 text-plum\\\">December Priorities</h2>\\n        <div class=\\\"grid"
+
+data: " grid-cols-3 gap-4\\\">\\n          <div class=\\\"bg-plum p-5 rounded-xl"
+
+data: " text-white\\\">\\n            <div class=\\\"text-2xl font-bold text-gold mb-2\\\">0"
+
+data: "1</div>\\n            <p class=\\\"text-xs leading-tight\\\">Scale Arabic TikTok series content to daily frequency"
+
+data: ".</p>\\n            <p class=\\\"text-[10px] text-lavender mt-2 italic\\\">Expected Impact: +1"
+
+data: "5% Lead Vol</p>\\n          </div>\\n          <div class=\\\"bg-plum p-5 rounded-xl text-"
+
+data: "white\\\">\\n            <div class=\\\"text-2xl font-bold text-gold mb-2\\\">02"
+
+data: "</div>\\n            <p class=\\\"text-xs leading-tight\\\">Deployment of Ramadan-ready creative bank across all"
+
+data: " platforms.</p>\\n            <p class=\\\"text-[10px] text-lavender mt-2 italic"
+
+data: "\\\">Brand Awareness Focus</p>\\n          </div>\\n          <div class=\\\"bg-plum p-5 rounded-xl text-"
+
+data: "white\\\">\\n            <div class=\\\"text-2xl font-bold text-gold mb-2\\\">03"
+
+data: "</div>\\n            <p class=\\\"text-xs leading-tight\\\">Refine automated lead scoring to target AED 1"
+
+data: "25 CAC.</p>\\n            <p class=\\\"text-[10px] text-lavender mt-2 italic\\\">Expected"
+
+data: " Impact: -10% CAC</p>\\n          </div>\\n        </div>\\n      </section>\\n\\"
+
+data: "n      <footer class=\\\"pt-8 border-t border-lavender/30 flex justify-between items-end"
+
+data: " text-[10px]\\\">\\n        <div>\\n          <p class=\\\"font-bold\\\">Stellar Media</p>\\n"
+
+data: "          <p>Al Khalidiyah, Abu Dhabi</p>\\n          <p class=\\\"italic\\\">No Fluff"
+
+data: ". High impact. No money wasted.</p>\\n        </div>\\n        <p class=\\\"opacity-40\\\">"
+
+data: "Sample prepared with fictional data</p>\\n      </footer>\\n    </div>\\n  </main>\\n\\n"
+
+data: "  <script>\\n    function initCharts() {\\n      if (typeof Chart === 'undefined') {\\n        setTimeout(init"
+
+data: "Charts, 100);\\n        return;\\n      }\\n      \\n      const ctx = document.getElementById('leadsChart')."
+
+data: "getContext('2d');\\n      new Chart(ctx, {\\n        type: 'bar',\\n        data: {\\n"
+
+data: "          labels: ['W45', 'W46', 'W47', 'W48'],\\"
+
+data: "n          datasets: [\\n            {\\n              label: 'Google Search',\\n              data: [230, 24"
+
+data: "8, 262, 284],\\n              backgroundColor: '#F9CC5A'\\n            },\\n            {\\"
+
+data: "n              label: 'Meta',\\n              data: [112, 118, 12"
+
+data: "9, 139],\\n              backgroundColor: '#956BB3'\\n            },\\n            {\\"
+
+data: "n              label: 'TikTok',\\n              data: [70, 74, 80, "
+
+data: "88],\\n              backgroundColor: '#AE9FBB'\\n            },\\n            {\\n              label: '"
+
+data: "Snapchat',\\n              data: [30, 31, 32, 35],\\n"
+
+data: "              backgroundColor: 'rgba(255, 255, 255, 0.7"
+
+data: ")'\\n            }\\n          ]\\n        },\\n        options: {\\n          responsive: true,\\n          "
+
+data: "maintainAspectRatio: false,\\n          plugins: {\\n            legend: {\\n              position: 'bottom',\\n              labels: {\\"
+
+data: "n                color: '#E9E4F0',\\n                font: { family: 'Poppins', size:"
+
+data: " 10 }\\n              }\\n            }\\n          },\\n          scales: {\\n            x: {\\n              stacked"
+
+data: ": true,\\n              grid: { display: false },\\n              ticks: { color: '#E9E"
+
+data: "4F0' }\\n            },\\n            y: {\\n              stacked: true,\\n              grid: {"
+
+data: " color: 'rgba(255,255,255,0.1)' },\\n"
+
+data: "              ticks: { color: '#E9E4F0' }\\n            }\\n          }\\n        }\\"
+
+data: "n      });\\n    }\\n    \\n    window.onload = initCharts;\\n    document.getElementById('"
+
+data: "print-button').addEventListener('click', () => window.print());\\n  </script>\\n</body>\\n</html>\",\n    "
+
+data: "\"edits\": [],\n    \"final_message\": \"I've created the 2-page Monthly Performance Report for Pearl Coast Dental"
+
+data: " Clinics. \\n\\n- **Page 1 (Galaxy Theme):** Features high-impact KPI cards, a bilingual executive summary ("
+
+data: "English and Arabic), and a stacked bar chart analyzing weekly lead generation by channel.\\n- **Page 2 (Strategy"
+
+data: " Theme):** Includes a detailed channel performance table, a strategic decision log documenting optimization steps, and priorities for the coming month.\\n"
+
+data: "\\nThe document uses your signature Stellar Media styling with a dark space-themed first page and a professional light-themed second page,"
+
+data: " both set in the brand's 'Kanit' and 'Cairo' fonts.\",\n    \"remove\": false\n  }"
+
+data: "\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"4","prompt":"Create a 2-page A4 MONTHLY RETAINER PERFORMANCE REPORT for 'Pearl Coast Dental Clinics'. \n\nPAGE 1 (Galaxy Theme):\n- Header: Stellar Media logo (http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg), 'MONTHLY PERFORMANCE REPORT' in Kanit, 'NOVEMBER 2026'.\n- KPI Grid (3x2 Plum Cards): Media spend (AED 84.5k +6%), Leads (1,962 +18%), Appointments (612 +22%), CAC (AED 138 -9%), CLTV (AED 4,850), ROI (5.7x +0.6x).\n- Executive Summary (Bilingual columns): EN on left, AR (Cairo) on right summarizing +18% leads and WhatsApp booking impact.\n- Chart: Stacked bar chart (Chart.js or SVG) of weekly leads W45-W48 by channel (Google #F9CC5A, Meta #956BB3, TikTok #AE9FBB, Snap #FFFFFF).\n\nPAGE 2 (Light #F4F0F8 Theme):\n- Table: Channel performance (Spend, Leads, CPL, Share) for Google, Meta, TikTok, Snap.\n- Decisions Log: Table with dates (Nov 4, 12, 19, 26) showing budget shifts, Arabic TikTok launch, WhatsApp integration, and Landing Page launch.\n- December Priorities: 3 plum cards with gold numbers (Scale AR TikTok, Ramadan creative, CAC target AED 125).\n- Footer: Stellar Media address and 'No Fluff. High impact. No money wasted.' with sample line.","model":"Cocktail","userPromptId":3,"datetime":"2026-11-30T20:11:39.360Z","output":{"tool":"document_writer_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/bc72eb20-1e1a-4b69-b22d-fcfefdb261e5_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Build a bilingual (Arabic + English) campaign landing page for 'Pearl Coast Dental Clinics' under the 'Stellar Media' agency brand. \n\nBRANDING & STYLE:\n- Background: Deep space galaxy (#1D193B) with #956BB3 nebula glows and a CSS starfield.\n- UI: Plum cards (#3D2847 at 85% opacity, 14px radius, 1px border).\n- Fonts: 'Kanit' (Headings), 'Poppins' (Body), 'Playfair Display' (Italics), 'Cairo' (Arabic).\n- Colors: Gold #F9CC5A for highlights and primary buttons; white for dark-bg text.\n- Logo: http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg (56px square).\n- Signature motifs: 4-point sparkle SVG icons, thin white frames for labels.\n\nPAGE SECTIONS:\n1. NAV: Logo, client name, links (Offer, Clinics, Reviews, Book), EN|AR toggle, Gold 'Book now' button.\n2. HERO (split 50/50): \n   - Left (EN): 'Your winter smile, in one visit.' subline: 'Whitening + check-up for AED 399. Three clinics across Abu Dhabi.' Gold 'Book on WhatsApp' button.\n   - Right (AR - Cairo, RTL): 'ابتسامة الشتاء… في زيارة واحدة' subline: 'تبييض الأسنان مع فحص شامل بـ 399 درهم. ثلاث عيادات في أبوظبي.' Gold 'احجز عبر واتساب' button.\n   - Center: Large gold sparkle icon.\n3. WHY PEARL COAST: 3 plum cards with white icons (sparkle, clock, map pin) for Same-week appointments, Male/Female dentists, 3 Abu Dhabi locations.\n4. CLINICS (Light band #F4F0F8): 3 location cards (Al Khalidiyah, Al Reem, Khalifa City) with Sat-Thu 9:00-21:00 hours.\n5. FOOTER: Navy background, logos, agency tagline 'No Fluff. High impact.', sample data disclaimer.","project":"pearl_coast_retainer_nov2026","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page A4 MONTHLY RETAINER PERFORMANCE REPORT for 'Pearl Coast Dental Clinics'. \n\nPAGE 1 (Galaxy Theme):\n- Header: Stellar Media logo (http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg), 'MONTHLY PERFORMANCE REPORT' in Kanit, 'NOVEMBER 2026'.\n- KPI Grid (3x2 Plum Cards): Media spend (AED 84.5k +6%), Leads (1,962 +18%), Appointments (612 +22%), CAC (AED 138 -9%), CLTV (AED 4,850), ROI (5.7x +0.6x).\n- Executive Summary (Bilingual columns): EN on left, AR (Cairo) on right summarizing +18% leads and WhatsApp booking impact.\n- Chart: Stacked bar chart (Chart.js or SVG) of weekly leads W45-W48 by channel (Google #F9CC5A, Meta #956BB3, TikTok #AE9FBB, Snap #FFFFFF).\n\nPAGE 2 (Light #F4F0F8 Theme):\n- Table: Channel performance (Spend, Leads, CPL, Share) for Google, Meta, TikTok, Snap.\n- Decisions Log: Table with dates (Nov 4, 12, 19, 26) showing budget shifts, Arabic TikTok launch, WhatsApp integration, and Landing Page launch.\n- December Priorities: 3 plum cards with gold numbers (Scale AR TikTok, Ramadan creative, CAC target AED 125).\n- Footer: Stellar Media address and 'No Fluff. High impact. No money wasted.' with sample line.","project":"pearl_coast_retainer_nov2026","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 16:9 MONTHLY RETAINER REVIEW deck on a galaxy background (#1D193B).\n\nSLIDES:\n1. COVER: 'NOVEMBER REVIEW' in a white frame, client name, 'Retainer month 11', Playfair italic 'Accelerate your brand's growth.'\n2. MONTH IN NUMBERS: 6 KPI tiles (Media spend AED 84,500, Leads 1,962, Appts 612, CAC AED 138, CLTV AED 4,850, ROI 5.7x) with gold delta pills.\n3. LEAD SOURCES: Stacked weekly lead chart + 3 takeaways with gold sparkle bullets.\n4. STRATEGY: Timeline of 4 key decisions (Budget move, Arabic TikTok, WhatsApp booking, Landing page launch).\n5. ARABIC SUMMARY (Cairo, RTL): Title 'ملخص الشهر'. 4 bullets for Leads, CAC, Appts, and ROI. Agency tagline 'بدون مبالغة. أثر كبير. بلا هدر.'\n6. NEXT STEPS: 3 priorities for December with impact goals. Closing message 'No Fluff. High impact. No money wasted.' in a white frame.\n\nBRANDING: Use logo (http://localhost:3011/local-files/files/1/6f316201-b27d-4970-b097-f473a7090d00_logo.jpg) top-left on all slides. Gold #F9CC5A for accents.","project":"pearl_coast_retainer_nov2026","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":3,"interactionId":14,"_toolMetadata":{"durationMs":23914,"modelVersion":"gemini-3-flash-preview","responseId":"e9gNa7vzBdysuMYPmfDv2Q8","promptTokenCount":11571,"candidatesTokenCount":6462,"totalTokenCount":18033,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":8,"type":"documents","project":"pearl_coast_retainer_nov2026","version":1,"entry":"performance_report.html","files":["performance_report.html"],"chatId":4,"hasThumbnail":false,"deleted":false,"createdAt":"2026-11-30T20:12:03.418Z","updatedAt":"2026-11-30T20:12:03.418Z"}}
+
+event: end
+data: {}
+

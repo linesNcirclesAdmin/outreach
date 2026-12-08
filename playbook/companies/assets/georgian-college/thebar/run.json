@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "21",
+  "userPromptId": 20,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/6b785a4a-a5e1-40b7-ad80-65f702e98859_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page PROGRAM LANDING PAGE for 'Frontline Supervisor Leadership' for Georgian Corporate Training. \n\nBRANDING:\n- Font: 'Lato' (Google Fonts). \n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70, Near-black #121212, Light grey #F4F4F4, White #FFFFFF.\n- Logo: Use the image at http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (40px height).\n- Look: Clean, 8px rounded corners, simple flat icons, no shadows (1px borders only).\n\nSECTIONS:\n1. Header: White background, Georgian logo left, nav links (Programs, Process, Results, Contact), solid blue button 'Book a needs analysis'.\n2. Hero: Solid #004B87 block, white heading 'Frontline Supervisor Leadership', subline 'Empower your team. Accelerate your organization.' Buttons: 'See the curriculum' (white outline) and 'Book a needs analysis' (white filled, dark text).\n3. Problem Strip: White background with three stat cards: '62% of supervisors promoted with no formal training', '2.4 of 5 average rating on giving feedback', '12 weeks to build the skills'.\n4. Curriculum: 3x2 grid of 6 numbered module cards. Modules: Leading a team, Giving feedback, Shift handovers, Coaching new operators, Safety conversations, Measuring what you lead.\n5. Process: Five-step horizontal row with Georgian process icons: Consult and collaborate -> Needs analysis -> Design curriculum -> Training delivery -> Evaluate and follow up.\n6. Results: Bar chart using Chart.js showing baseline average 2.6 vs target 4.25 (85% at target).\n7. Footer: Georgian Corporate Training logo and 'Sample prepared with fictional data'.",
+            "project": "northern_ridge_leadership_program",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready TRAINING NEEDS ANALYSIS SUMMARY (US Letter portrait) for Northern Ridge Manufacturing.\n\nBRANDING:\n- Font: 'Lato' (Google Fonts).\n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70.\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png.\n\nCONTENT PAGE 1:\n- Header: Logo left, 'NEEDS ANALYSIS · SUMMARY' (small caps) right, #004B87 rule.\n- Title: 'Frontline Supervisor Leadership' with subtitle 'Northern Ridge Manufacturing · Training needs analysis'.\n- Recommendation Box: Blue background, text 'Recommendation: a 6-module, 12-week program for 22 supervisors in three cohorts.'\n- Key Stats: 4 bordered boxes (22 supervisors, 62% promoted without training, 85% target by June 2027, CAD 48,000 total).\n- Gap Analysis: Horizontal bar chart of gap ratings: Giving feedback (2.4/5), Shift handovers (2.7/5), Coaching new operators (2.9/5).\n\nCONTENT PAGE 2:\n- Program Design: Table with modules, weeks, and outcomes.\n- Investment Table: Rows for Design (CAD 9,000), Delivery (CAD 31,000), Evaluation (CAD 8,000). Add a line for Ontario-funded grant (CAD 18,000) and net cost (CAD 30,000).\n- Measurement: Numbered list of evaluation methods (pre/post competency check, 90-day manager survey, shift handover error log).\n- Footer: Georgian Corporate Training and 'Sample prepared with fictional data'.",
+            "project": "northern_ridge_leadership_program",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide PROPOSAL DECK (16:9) for Northern Ridge Manufacturing leadership team.\n\nBRANDING:\n- Font: 'Lato'. Colors: #004B87 (Primary), #121212 (Text), #5BB000 (Accent).\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (top-left on every slide).\n\nSLIDES:\n1. Cover: Solid #004B87 slide, white text 'Frontline Supervisor Leadership' and 'Proposal for Northern Ridge Manufacturing · February 2027'.\n2. The Gap: Large '62%' stat highlighting supervisors promoted without training.\n3. What We'll Build: Two-column list of the 6 modules (Leading a team, Giving feedback, etc.).\n4. How It Runs: SVG timeline of 12 weeks showing 3 cohorts.\n5. The Investment: Donut chart showing CAD 48,000 total cost breakdown and CAD 18,000 grant.\n6. Closing: 'Empower your team. Accelerate your organization.' text with #004B87 underline and fictional data disclaimer.",
+            "project": "northern_ridge_leadership_program",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "northern_ridge_leadership_program",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "northern_ridge_proposal.html"
+      ],
+      "creation": {
+        "id": 57,
+        "project": "northern_ridge_leadership_program",
+        "version": 2,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "needs_analysis_summary.html"
+      ],
+      "creation": {
+        "id": 58,
+        "project": "northern_ridge_leadership_program",
+        "version": 2,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 59,
+        "project": "northern_ridge_leadership_program",
+        "version": 2,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 37
+}

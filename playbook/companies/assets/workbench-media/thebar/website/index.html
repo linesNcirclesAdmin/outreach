@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverbend Roofing Co. | London, Ontario</title>
+    <meta name="description" content="Family-owned roofing experts since 1998 serving London, St. Thomas, and Strathroy.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: #3A3537;
+        }
+        h1, h2, h3 {
+            font-family: 'Urbanist', sans-serif;
+            letter-spacing: -0.02em;
+        }
+        .brand-orange { color: #E25F36; }
+        .bg-brand-orange { background-color: #E25F36; }
+        .bg-brand-charcoal { background-color: #262123; }
+        .bg-brand-grey-dark { background-color: #2F2B2C; }
+        .bg-brand-grey-light { background-color: #EEEEEE; }
+        .border-brand-orange { border-color: #E25F36; }
+        .pill-btn {
+            border-radius: 999px;
+            transition: all 0.3s ease;
+        }
+        .shingle-pattern {
+            background-color: #262123;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 20 L20 20 L20 0 L40 0 L40 20 L20 20 L20 40 L0 40 Z' fill='%232F2B2C' fill-opacity='0.4'/%3E%3C/svg%3E");
+        }
+        .hero-svg-overlay {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50%;
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- 1. Top Utility Bar -->
+    <div id="utility-bar" class="bg-brand-grey-light py-2 px-6 text-sm font-semibold flex justify-between items-center">
+        <div class="flex space-x-4">
+            <span>London, Ontario</span>
+            <span class="brand-orange">/</span>
+            <span>(519) 555-0142</span>
+        </div>
+        <div class="hidden md:block">
+            Emergency leak? Call 24/7
+        </div>
+    </div>
+
+    <!-- 2. Header -->
+    <header id="main-header" class="bg-brand-charcoal py-4 px-6 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div id="brand-logo" class="flex items-baseline">
+                <span class="text-white text-2xl font-extrabold tracking-tighter uppercase">Riverbend Roofing <span class="text-xs font-bold opacity-70">CO.</span></span>
+            </div>
+            <nav id="nav-menu" class="hidden lg:flex space-x-8 text-white font-semibold text-sm uppercase tracking-wide">
+                <a href="#" class="hover:text-brand-orange">Roofing</a>
+                <a href="#" class="hover:text-brand-orange">Repairs</a>
+                <a href="#" class="hover:text-brand-orange">Eavestroughs</a>
+                <a href="#" class="hover:text-brand-orange">Reviews</a>
+            </nav>
+            <a href="#quote-form" class="bg-brand-orange pill-btn px-6 py-2.5 text-white font-semibold text-sm hover:brightness-110">
+                Get a free quote
+            </a>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section -->
+    <section id="hero" class="bg-brand-charcoal shingle-pattern py-20 px-6 relative overflow-hidden">
+        <!-- Roofline SVG Visual -->
+        <svg class="hero-svg-overlay" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 300 L250 100 L450 300" stroke="white" stroke-width="2" />
+            <path d="M0 250 L150 150 L300 250" stroke="white" stroke-width="1" />
+        </svg>
+
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 z-10 text-center lg:text-left">
+                <h1 class="text-white text-5xl md:text-7xl font-extrabold leading-none mb-6">
+                    Roofs Built to Last in <span class="brand-orange uppercase">London</span>
+                </h1>
+                <p class="text-white text-lg md:text-xl font-semibold mb-8">
+                    Family-owned since 1998 <span class="brand-orange mx-2">/</span> 4.9★ from 186 Google reviews
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#quote-form" class="bg-brand-orange pill-btn px-10 py-4 text-white font-bold text-lg hover:brightness-110 text-center">
+                        Get a free quote
+                    </a>
+                    <a href="tel:5195550142" class="border-2 border-white text-white pill-btn px-10 py-4 font-bold text-lg hover:bg-white hover:text-brand-charcoal text-center">
+                        Call (519) 555-0142
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 w-full max-w-md">
+                <div id="quote-form" class="bg-white p-8 rounded-xl shadow-2xl">
+                    <h3 class="text-brand-charcoal text-2xl font-extrabold mb-6 uppercase tracking-tight">Request my quote</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-brand-grey-dark uppercase mb-1">Your Name</label>
+                            <input type="text" class="w-full bg-brand-grey-light p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-orange" placeholder="Full Name">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-brand-grey-dark uppercase mb-1">Phone Number</label>
+                            <input type="tel" class="w-full bg-brand-grey-light p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-orange" placeholder="(519) 000-0000">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-brand-grey-dark uppercase mb-1">Service Needed</label>
+                            <select class="w-full bg-brand-grey-light p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-orange appearance-none">
+                                <option>Roof Replacement</option>
+                                <option>Roof Repair</option>
+                                <option>Eavestroughs</option>
+                                <option>Emergency Leak</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-orange pill-btn py-4 text-white font-bold uppercase tracking-wider hover:brightness-110">
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Row -->
+    <section id="services" class="py-24 px-6 bg-brand-grey-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-brand-charcoal mb-4 uppercase">Our Service <span class="brand-orange">Lineup</span></h2>
+                <div class="w-24 h-1 bg-brand-orange mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border-b-4 border-brand-orange hover:-translate-y-2 transition-transform duration-300">
+                    <div class="mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/house-chimney.svg" class="w-10 h-10" alt="Roofing" />
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-charcoal mb-3 uppercase">Roof Replacement</h4>
+                    <p class="text-sm text-brand-grey-dark">Full-scale tear-off and new installations designed for Ontario weather.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border-b-4 border-brand-orange hover:-translate-y-2 transition-transform duration-300">
+                    <div class="mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/hammer.svg" class="w-10 h-10" alt="Repair" />
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-charcoal mb-3 uppercase">Repairs</h4>
+                    <p class="text-sm text-brand-grey-dark">Fixing leaks, missing shingles, and structural damage before they spread.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border-b-4 border-brand-orange hover:-translate-y-2 transition-transform duration-300">
+                    <div class="mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/droplet.svg" class="w-10 h-10" alt="Eavestroughs" />
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-charcoal mb-3 uppercase">Eavestroughs</h4>
+                    <p class="text-sm text-brand-grey-dark">Premium gutter systems and leaf guards to protect your home's foundation.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border-b-4 border-brand-orange hover:-translate-y-2 transition-transform duration-300">
+                    <div class="mb-6">
+                        <img src="https://api.iconify.design/fa6-solid/triangle-exclamation.svg" class="w-10 h-10" alt="Emergency" />
+                    </div>
+                    <h4 class="text-xl font-extrabold text-brand-charcoal mb-3 uppercase">Emergency Leaks</h4>
+                    <p class="text-sm text-brand-grey-dark">Available 24/7. We respond fast to secure your home during a crisis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Trust Band -->
+    <section id="trust-band" class="bg-white py-12 px-6 border-y border-brand-grey-light">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-2xl md:text-3xl font-extrabold text-brand-charcoal uppercase tracking-tighter">
+                Serving London <span class="brand-orange mx-2">/</span> St. Thomas <span class="brand-orange mx-2">/</span> Strathroy
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer id="footer" class="bg-brand-charcoal py-16 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <p class="text-white font-bold mb-4 uppercase tracking-widest text-sm opacity-50">Website by</p>
+                <img src="http://localhost:3011/local-files/files/1/9288edc8-fbcd-4077-a560-1157186d7113_logo.png" alt="Workbench Media" style="height: 48px; width: auto;">
+                <p class="text-brand-grey-light text-xs mt-4 opacity-40">Sample prepared with fictional data.</p>
+            </div>
+            <div class="text-right">
+                <p class="text-white font-bold text-xl uppercase mb-2">Riverbend Roofing Co.</p>
+                <p class="text-brand-grey-light opacity-70 mb-4">(519) 555-0142 | London, Ontario</p>
+                <div class="flex space-x-4 justify-center md:justify-end">
+                    <a href="#"><img src="https://api.iconify.design/fa6-brands/facebook.svg" class="w-6 h-6 invert" /></a>
+                    <a href="#"><img src="https://api.iconify.design/fa6-brands/instagram.svg" class="w-6 h-6 invert" /></a>
+                    <a href="#"><img src="https://api.iconify.design/fa6-brands/google.svg" class="w-6 h-6 invert" /></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

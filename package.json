@@ -1,0 +1,27 @@
+{
+  "name": "thebar-email-outreach",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local cold-outreach system: leads, follow-up sequences, reply detection over IMAP, sending through your own mailbox (SMTP).",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings --env-file-if-exists=.env server.js",
+    "test": "node --no-warnings test/smoke.test.js && node --no-warnings test/oauth.test.js",
+    "samples": "node --no-warnings tools/make_samples.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^7.2.3",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.0",
+    "nodemailer": "^10.6.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "smtp-server": "^3.21.7"
+  }
+}

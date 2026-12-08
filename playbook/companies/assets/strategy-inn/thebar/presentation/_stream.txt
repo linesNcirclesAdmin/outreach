@@ -1,0 +1,309 @@
+data: {"interaction_started":62}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting up the 'Strategy Inn' brand identity and tech-focused theme\", \"project_name\": \"maple_mortar_"
+
+data: "growth_2027\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\":"
+
+data: " [], \"final_message\": \"\"},\n  {\"message\": \"Designing the dark-mode cover and closing slides with dot"
+
+data: "-grid texture\", \"project_name\": \"maple_mortar_growth_2027\", \"version"
+
+data: "\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\":"
+
+data: " \"\"},\n  {\"message\": \"Building the data visualization slides for ROI and performance\", \"project_name\": \""
+
+data: "maple_mortar_growth_2027\", \"version\": 1, \"file_name\": \"\","
+
+data: " \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Mapping the"
+
+data: " 2027 quarterly roadmap and investment details\", \"project_name\": \"maple_mortar_growth_2027"
+
+data: "\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final"
+
+data: "_message\": \"\"},\n  {\"message\": \"Finalizing the deck\", \"project_name\": \"maple_mortar_growth"
+
+data: "_2027\", \"version\": 1, \"file_name\": \"growth_proposal_deck.html\", \"code\":"
+
+data: " \"<!DOCTYPE html><html lang=\\\"en\\\"><head><meta charset=\\\"UTF-8\\\"><meta name=\\\"viewport\\\""
+
+data: " content=\\\"width=device-width, initial-scale=1.0\\\"><title>2027 Growth"
+
+data: " Proposal | Strategy Inn</title><meta name=\\\"description\\\" content=\\\"Growth strategy and ROI roadmap for Maple & Mortar Home"
+
+data: " Goods.\\\"><script src=\\\"https://cdn.tailwindcss.com\\\"></script><script src=\\\"https://orchestrator-"
+
+data: "server-cd8au.ondigitalocean.app/api/deck/v1/deck.js\\"
+
+data: "\"></script><link href=\\\"https://fonts.googleapis.com/css2?family=Poppins:wght@400;"
+
+data: "500;600;700;800&display=swap\\\" rel=\\\"stylesheet\\"
+
+data: "\"><style>body{font-family:'Poppins',sans-serif;color:#3A3A3A}.bg"
+
+data: "-dark{background-color:#1E1E1E}.bg-light{background-color:#F2F6FF}.text"
+
+data: "-blue{color:#0783FF}.bg-blue{background-color:#0783FF}.border"
+
+data: "-blue{border-color:#0783FF}.dot-grid{background-image:radial-gradient(circle"
+
+data: ",#3A3A3A 1px,transparent 1px);background-size:24px 24px}."
+
+data: "badge-logo{background:white;padding:6px;border-radius:8px;height:48"
+
+data: "px;width:auto}.pill{border-radius:999px;padding:12px 32px;display:"
+
+data: "inline-flex;align-items:center;gap:8px;font-weight:500;transition:all 0."
+
+data: "2s}.pill-primary{background:#0783FF;color:white}.pill-outline{border"
+
+data: ":1px solid #E3E8F2;color:#1E1E1E}.check-icon"
+
+data: "{width:28px;height:28px;background:#0783FF;border-radius:5"
+
+data: "0%;display:inline-flex;align-items:center;justify-content:center;color:white;font"
+
+data: "-weight:bold;font-size:16px;flex-shrink:0}.slide{position:relative;overflow"
+
+data: ":hidden}.header-logo{position:absolute;top:48px;left:48px;display:flex;"
+
+data: "align-items:center;gap:12px;z-index:20}</style></head><body><main class=\\\"deck"
+
+data: "\\\"><section class=\\\"slide bg-dark dot-grid flex flex-col justify-center p-24 text"
+
+data: "-white\\\" id=\\\"slide-1\\\"><div class=\\\"header-logo\\\"><img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/80cfde51-ae7c"
+
+data: "-4095-a540-5d20527f447b_"
+
+data: "logo.png\\\" class=\\\"badge-logo\\\" alt=\\\"Logo\\\"><span class=\\\"text-3xl font-bold\\\">Strategy"
+
+data: " Inn</span></div><div class=\\\"mt-20\\\"><div class=\\\"inline-block bg-blue text-white text"
+
+data: "-xl font-semibold px-6 py-2 rounded-full mb-8\\\">Lets Talk Marketing</div><h1 class=\\\"text-"
+
+data: "8xl font-extrabold leading-tight mb-8\\\">Let's grow Maple & Mortar in 2027."
+
+data: "</h1><p class=\\\"text-3xl text-gray-400\\\">Growth proposal &middot; Strategy Inn &"
+
+data: "middot; December 2026</p></div></section><section class=\\\"slide bg-white p-24\\\""
+
+data: " id=\\\"slide-2\\\"><div class=\\\"header-logo\\\"><img src=\\\"http://localhost:30"
+
+data: "11/local-files/files/1/80cfde51-ae7c-4095"
+
+data: "-a540-5d20527f447b_logo.png\\\" class=\\\"badge-logo"
+
+data: " shadow-sm\\\" alt=\\\"Logo\\\"><span class=\\\"text-3xl font-bold text-[#1E1E1E"
+
+data: "]\\\">Strategy Inn</span></div><div class=\\\"h-full flex flex-col justify-center\\\"><h2 class=\\\"text"
+
+data: "-5xl font-extrabold text-[#1E1E1E] mb-16\\\">Where you are now</h2>"
+
+data: "<div class=\\\"grid grid-cols-2 gap-12\\\"><div class=\\\"p-12 bg"
+
+data: "-light rounded-3xl border border-[#E3E8F2]\\\"><p class=\\\"text-2xl text-gray-5"
+
+data: "00 mb-4\\\">November Revenue</p><p class=\\\"text-7xl font-extrabold text-blue\\\">"
+
+data: "CAD 182,300</p></div><div class=\\\"p-12 bg-light"
+
+data: " rounded-3xl border border-[#E3E8F2]\\\"><p class=\\\"text-2xl text-gray-500"
+
+data: " mb-4\\\">Blended ROAS</p><p class=\\\"text-7xl font-extrabold text"
+
+data: "-blue\\\">6.2x</p></div><div class=\\\"p-12 bg-light rounded-"
+
+data: "3xl border border-[#E3E8F2]\\\"><p class=\\\"text-2xl text-gray-"
+
+data: "500 mb-4\\\">Top 10 Keywords</p><p class=\\\"text-7xl font-"
+
+data: "extrabold text-blue\\\">312</p></div><div class=\\\"p-12 bg-"
+
+data: "light rounded-3xl border border-[#E3E8F2]\\\"><p class=\\\"text-2xl text"
+
+data: "-gray-500 mb-4\\\">Conversion Rate</p><p class=\\\"text-7xl font-"
+
+data: "extrabold text-blue\\\">3.30%</p></div></div></div></section><section class=\\\""
+
+data: "slide bg-white p-24\\\" id=\\\"slide-3\\\"><div class=\\\"header-logo\\\"><"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/80cfde"
+
+data: "51-ae7c-4095-a540-5d20527f447b"
+
+data: "_logo.png\\\" class=\\\"badge-logo shadow-sm\\\" alt=\\\"Logo\\\"><span class=\\\"text-"
+
+data: "3xl font-bold text-[#1E1E1E]\\\">Strategy Inn</span></div><div class=\\\"h"
+
+data: "-full flex flex-col justify-center\\\"><h2 class=\\\"text-5xl font-extrabold"
+
+data: " text-[#1E1E1E] mb-16\\\">2027 Goals</h2><div class=\\\""
+
+data: "grid grid-cols-3 gap-8\\\"><div class=\\\"p-10 border-2 border-blue rounded-3"
+
+data: "xl flex flex-col items-center text-center\\\"><div class=\\\"w-16 h-16 bg-blue"
+
+data: " rounded-full mb-6 flex items-center justify-center\\\"><img src=\\\"https://api.iconify.design"
+
+data: "/fa6-solid/chart-line.svg?color=white\\\" class=\\\"w-8\\\" /></div><p class=\\\""
+
+data: "text-2xl mb-4\\\">Annual Revenue</p><p class=\\\"text-5xl font-extrabold\\\">CAD 2"
+
+data: ".6M</p><p class=\\\"text-xl text-blue font-semibold mt-4\\\">+35% YoY"
+
+data: "</p></div><div class=\\\"p-10 border-2 border-blue rounded-3xl flex flex-col items-center"
+
+data: " text-center\\\"><div class=\\\"w-16 h-16 bg-blue rounded-full mb-"
+
+data: "6 flex items-center justify-center\\\"><img src=\\\"https://api.iconify.design/fa6"
+
+data: "-solid/bullseye.svg?color=white\\\" class=\\\"w-8\\\" /></div><p class=\\\"text-2xl mb"
+
+data: "-4\\\">Blended ROAS</p><p class=\\\"text-5xl font-extrabold\\\">&ge; 6."
+
+data: "0x</p><p class=\\\"text-xl text-blue font-semibold mt-4\\\">Maintain Efficiency</p></div><"
+
+data: "div class=\\\"p-10 border-2 border-blue rounded-3xl flex flex-col items-center"
+
+data: " text-center\\\"><div class=\\\"w-16 h-16 bg-blue rounded-full mb-"
+
+data: "6 flex items-center justify-center\\\"><img src=\\\"https://api.iconify.design/fa6"
+
+data: "-solid/magnifying-glass.svg?color=white\\\" class=\\\"w-8\\\" /></div><p class=\\\""
+
+data: "text-2xl mb-4\\\">Organic Reach</p><p class=\\\"text-5xl font-extrabold\\\">50"
+
+data: "0+</p><p class=\\\"text-xl text-blue font-semibold mt-4\\\">Keywords in Top 10</"
+
+data: "p></div></div></div></section><section class=\\\"slide bg-white p-20\\\" id=\\\"slide-4"
+
+data: "\\\"><div class=\\\"header-logo\\\"><img src=\\\"http://localhost:3011/local-"
+
+data: "files/files/1/80cfde51-ae7c-4095-a54"
+
+data: "0-5d20527f447b_logo.png\\\" class=\\\"badge-logo"
+
+data: " shadow-sm\\\" alt=\\\"Logo\\\"><span class=\\\"text-3xl font-bold text-[#1E1"
+
+data: "E1E]\\\">Strategy Inn</span></div><div class=\\\"h-full flex flex-col pt-32\\\"><h2 class"
+
+data: "=\\\"text-5xl font-extrabold text-[#1E1E1E] mb-12\\\">"
+
+data: "The 2027 Roadmap</h2><div class=\\\"grid grid-cols-4 gap-4 h-full pb"
+
+data: "-12\\\"><div class=\\\"bg-light p-8 rounded-2xl border-t-8 border-blue flex"
+
+data: " flex-col\\\"><span class=\\\"text-blue font-extrabold text-3xl mb-4\\\">Q1</span><h"
+
+data: "3 class=\\\"text-2xl font-bold mb-4 uppercase tracking-wider\\\">Foundation</h3><p class=\\\"text-xl text"
+
+data: "-gray-600 leading-relaxed\\\">Site speed optimization & SEO content hub launch. Technical audits.</p></div><div class"
+
+data: "=\\\"bg-light p-8 rounded-2xl border-t-8 border-blue flex flex-col\\"
+
+data: "\"><span class=\\\"text-blue font-extrabold text-3xl mb-4\\\">Q2</span><"
+
+data: "h3 class=\\\"text-2xl font-bold mb-4 uppercase tracking-wider\\\">Scale</h3><p class"
+
+data: "=\\\"text-xl text-gray-600 leading-relaxed\\\">Meta creative testing & TikTok channel launch. Expand"
+
+data: " top-funnel reach.</p></div><div class=\\\"bg-light p-8 rounded-2xl border-t-8 border"
+
+data: "-blue flex flex-col\\\"><span class=\\\"text-blue font-extrabold text-3xl mb"
+
+data: "-4\\\">Q3</span><h3 class=\\\"text-2xl font-bold mb-4 uppercase tracking-"
+
+data: "wider\\\">Retain</h3><p class=\\\"text-xl text-gray-600 leading-relaxed\\\">Email"
+
+data: " & SMS automation overhaul. Loyalty program integration.</p></div><div class=\\\"bg-light p-8 rounded-2xl"
+
+data: " border-t-8 border-blue flex flex-col\\\"><span class=\\\"text-blue font-extrab"
+
+data: "old text-3xl mb-4\\\">Q4</span><h3 class=\\\"text-2xl font-bold"
+
+data: " mb-4 uppercase tracking-wider\\\">Peak</h3><p class=\\\"text-xl text-gray-600 leading-relaxed"
+
+data: "\\\">Holiday campaign peak execution. Aggressive Google Shopping scaling.</p></div></div></div></section><section class=\\\"slide bg-white p-"
+
+data: "24\\\" id=\\\"slide-5\\\"><div class=\\\"header-logo\\\"><img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/80cfde51-ae7c"
+
+data: "-4095-a540-5d20527f447b_logo.png\\\" class"
+
+data: "=\\\"badge-logo shadow-sm\\\" alt=\\\"Logo\\\"><span class=\\\"text-3xl font-bold text"
+
+data: "-[#1E1E1E]\\\">Strategy Inn</span></div><div class=\\\"h-full flex flex-col"
+
+data: " justify-center\\\"><div class=\\\"grid grid-cols-2 gap-16\\\"><div class=\\\"space"
+
+data: "-y-8\\\"><h2 class=\\\"text-5xl font-extrabold text-[#1E1"
+
+data: "E1E]\\\">Investment</h2><div class=\\\"p-10 bg-dark rounded-3xl text-white\\\"><p class"
+
+data: "=\\\"text-xl text-blue font-bold uppercase mb-2\\\">Monthly Retainer</p><p class=\\\"text-"
+
+data: "7xl font-extrabold\\\">CAD 4,500</p></div><div class=\\\"p"
+
+data: "-10 border-2 border-[#E3E8F2] rounded-3xl\\\"><p class=\\\"text-"
+
+data: "xl font-bold uppercase text-gray-400 mb-4\\\">Expected Return</p><p class=\\\"text-2"
+
+data: "xl italic\\\">&ldquo;Targeting a blended ROAS of 6.0x+ to maximize Shopify profitability during"
+
+data: " high-growth periods.&rdquo;</p></div></div><div class=\\\"flex flex-col justify-center\\\"><h3 class"
+
+data: "=\\\"text-3xl font-bold mb-8\\\">Full-Service Management</h3><ul class=\\\"space-y-"
+
+data: "6\\\"><li class=\\\"flex items-center gap-4 text-2xl text-gray-700\\\"><div class"
+
+data: "=\\\"check-icon\\\">✓</div> Comprehensive SEO Strategy</li><li class=\\\"flex items-center gap-4 text-2xl text-gray"
+
+data: "-700\\\"><div class=\\\"check-icon\\\">✓</div> Multi-channel PPC (Google/Meta)"
+
+data: "</li><li class=\\\"flex items-center gap-4 text-2xl text-gray-700\\"
+
+data: "\"><div class=\\\"check-icon\\\">✓</div> Social Media Content & Engagement</li><li class=\\\"flex items-center gap-4"
+
+data: " text-2xl text-gray-700\\\"><div class=\\\"check-icon\\\">✓</div> Email &"
+
+data: " SMS Lifecycle Marketing</li><li class=\\\"flex items-center gap-4 text-2xl text-gray-700"
+
+data: "\\\"><div class=\\\"check-icon\\\">✓</div> Detailed Monthly Performance ROI Reporting</li></ul></div></div></div></section><section class=\\\""
+
+data: "slide bg-dark dot-grid p-24 flex flex-col justify-center text-white\\\" id=\\\"slide"
+
+data: "-6\\\"><div class=\\\"header-logo\\\"><img src=\\\"http://localhost:3011/"
+
+data: "local-files/files/1/80cfde51-ae7c-4095-"
+
+data: "a540-5d20527f447b_logo.png\\\" class=\\\""
+
+data: "badge-logo\\\" alt=\\\"Logo\\\"><span class=\\\"text-3xl font-bold\\\">Strategy Inn</span></div>"
+
+data: "<div class=\\\"text-center space-y-12\\\"><h2 class=\\\"text-8xl font-extrabold"
+
+data: "\\\">Pickup the call or Send us a DM.</h2><a href=\\\"#\\\" class=\\\"pill pill-primary text"
+
+data: "-3xl py-6 px-12\\\">Book your strategy call &nearr;</a></div><div class"
+
+data: "=\\\"absolute bottom-12 right-12 text-gray-500 text-xl\\\">Sample prepared with fictional data</div>"
+
+data: "</section></main></body></html>\", \"edits\": [], \"final_message\": \"I've completed the 2"
+
+data: "027 Growth Proposal deck for Maple & Mortar. It features 6 professional slides including your November KPIs, "
+
+data: "2027 goals, a quarterly roadmap, and the investment overview, all styled with Strategy Inn's dark tech"
+
+data: " aesthetic and electric blue accents.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"16","prompt":"Create a 6-slide 2027 GROWTH PROPOSAL deck for 'Maple & Mortar Home Goods'. \n\nBRANDING:\n- Look: Dark/techy #1E1E1E backgrounds with dot-grid texture for cover/closing slides; light slides for data.\n- Logo: http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png on a white badge + 'Strategy Inn' top-left on every slide.\n- Colors: Electric blue #0783FF, Periwinkle #5B6EF5.\n- Fonts: Poppins 800/600/400.\n\nSLIDES:\n1. Cover (Dark): 'Let's grow Maple & Mortar in 2027.' Growth proposal · Strategy Inn · December 2026. Blue pill tag 'Lets Talk Marketing'.\n2. Where you are now: 4 big blue numbers on white: Revenue CAD 182,300, ROAS 6.2x, 312 top-10 keywords, 3.30% conversion.\n3. 2027 Goals: 3 goal cards: CAD 2.6M revenue, ROAS ≥ 6.0x, 500 top-10 keywords.\n4. The Plan (4 columns Q1-Q4): Q1 Site speed/SEO; Q2 Meta/TikTok; Q3 Email/SMS; Q4 Holiday peak.\n5. Investment: Retainer CAD 4,500/month. Blue-check list: SEO, PPC, social, email, reporting. 'Expected return' box.\n6. Closing (Dark): Huge white 'Pickup the call or Send us a DM.' Blue pill 'Book your strategy call ↗'. Small footer: 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":15,"datetime":"2026-12-01T14:48:39.352Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/6ee6d9ea-9c49-4922-92d4-c0426dbf845a_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page Shopify-style HOLIDAY COLLECTION landing page for 'Maple & Mortar Home Goods'. \n\nBRANDING & STYLE:\n- Background: Near-black #1E1E1E with a dot-grid texture (CSS radial-gradient dots).\n- Colors: Electric blue #0783FF (buttons, panels), Periwinkle #5B6EF5, Charcoal #2B2B2B, White.\n- Fonts: Poppins (800 for huge headlines, 500 for buttons/subheads).\n- Logo: Use 'http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png' (48px tall). On dark backgrounds, place the icon on a small white rounded badge (8px radius).\n- Footer Credit: 'Built by Strategy Inn' with the logo badge.\n\nSECTIONS:\n1. Header: Client name 'MAPLE & MORTAR' (white, Poppins 800), Nav links (Shop, Holiday, Gifts, Our Story), and a blue pill button 'Shop the collection ↗'.\n2. Hero: Huge white 'Warm Homes. Holiday Ready.' subline 'Hand-picked decor that ships across Canada in 2-4 days.' Large blue pill 'Shop holiday ↗' and outline pill 'Gift guide ↗'. Include a tall electric-blue vertical panel on the left with rotated text 'Free shipping over CAD 75'.\n3. The Collection: 4 white cards with blue 'Add to cart' pills. Products (use SVG shapes): 'Ember' soy candle CAD 32, 'Linen Dune' throw CAD 89, 'Stoneware Vase' CAD 46, 'Cedar & Smoke' gift box CAD 79.\n4. Trust Row: Blue check-circle icons with text: 'Free returns', 'Ships from Ontario', '4.8★ from 2,100 reviews'.\n5. Footer: Include Strategy Inn branding and the line 'Sample prepared with fictional data'.","project":"maple_mortar_campaign","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready MONTHLY SEO & PPC PERFORMANCE REPORT for November 2026 for the client 'Maple & Mortar Home Goods'. \n\nBRANDING:\n- Strategy Inn brand: #1E1E1E header band with logo (http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png on white badge) and name 'Strategy Inn'.\n- Headlines: Poppins 800 (charcoal). Accents: Electric blue #0783FF.\n\nPAGE 1:\n- Header: Logo badge + 'Strategy Inn' left, 'SEO & PPC REPORT · NOVEMBER 2026' right. Blue hairline under.\n- Title: 'Maple & Mortar Home Goods' (Poppins 800, charcoal) and subtitle 'Monthly performance · prepared by Strategy Inn'.\n- KPI Grid (3x2): Sessions 64,800 (+22%); Orders 2,140 (+31%); Revenue CAD 182,300 (+28%); Blended ROAS 6.2x; Conv Rate 3.30%; Top-10 Keywords 312 (+48). Use blue numbers and pink delta tags.\n- Revenue by Week: A blue bar chart (Chart.js or SVG) for W45-W48: 31,900; 38,600; 52,400; 59,400.\n\nPAGE 2:\n- Channel Performance Table: Columns for Channel, Spend, Revenue, ROAS. Data: Google Ads (18,400 / 96,200 / 5.2x), Meta Ads (10,900 / 61,000 / 5.6x), Organic (— / 25,100 / —). Add a bold total row.\n- Wins: Use blue check icons for: Black Friday Shopping campaign (7.4x ROAS); 'holiday candles' ranking #3; Abandoned-cart recovery (CAD 9,800).\n- Next Month: 3 numbered actions with impact. \n- Footer: 'Strategy Inn · Lets Talk Marketing' and 'Sample prepared with fictional data'.","project":"maple_mortar_campaign","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 2027 GROWTH PROPOSAL deck for 'Maple & Mortar Home Goods'. \n\nBRANDING:\n- Look: Dark/techy #1E1E1E backgrounds with dot-grid texture for cover/closing slides; light slides for data.\n- Logo: http://localhost:3011/local-files/files/1/80cfde51-ae7c-4095-a540-5d20527f447b_logo.png on a white badge + 'Strategy Inn' top-left on every slide.\n- Colors: Electric blue #0783FF, Periwinkle #5B6EF5.\n- Fonts: Poppins 800/600/400.\n\nSLIDES:\n1. Cover (Dark): 'Let's grow Maple & Mortar in 2027.' Growth proposal · Strategy Inn · December 2026. Blue pill tag 'Lets Talk Marketing'.\n2. Where you are now: 4 big blue numbers on white: Revenue CAD 182,300, ROAS 6.2x, 312 top-10 keywords, 3.30% conversion.\n3. 2027 Goals: 3 goal cards: CAD 2.6M revenue, ROAS ≥ 6.0x, 500 top-10 keywords.\n4. The Plan (4 columns Q1-Q4): Q1 Site speed/SEO; Q2 Meta/TikTok; Q3 Email/SMS; Q4 Holiday peak.\n5. Investment: Retainer CAD 4,500/month. Blue-check list: SEO, PPC, social, email, reporting. 'Expected return' box.\n6. Closing (Dark): Huge white 'Pickup the call or Send us a DM.' Blue pill 'Book your strategy call ↗'. Small footer: 'Sample prepared with fictional data'.","project":"maple_mortar_campaign","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":15,"interactionId":62,"_toolMetadata":{"durationMs":14396,"modelVersion":"gemini-3-flash-preview","responseId":"R94Oa_2RKbSi5NoPtLblgAk","promptTokenCount":10365,"candidatesTokenCount":3819,"totalTokenCount":14184,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":43,"type":"presentations","project":"maple_mortar_campaign","version":1,"entry":"growth_proposal_deck.html","files":["growth_proposal_deck.html"],"chatId":16,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T14:48:53.928Z","updatedAt":"2026-12-01T14:48:53.928Z"}}
+
+event: end
+data: {}
+

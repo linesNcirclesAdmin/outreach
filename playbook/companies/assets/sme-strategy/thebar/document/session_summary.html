@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Planning Session Summary - Lakeshore Community Credit Union</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        body { margin: 0; background: #f3f4f6; font-family: 'Montserrat', sans-serif; color: #3A3F4A; }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { width: 215.9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; padding: 0.6in; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+        
+        .brand-slate { background-color: #2B303B; }
+        .brand-blue { color: #3994BC; }
+        .bg-brand-blue { background-color: #3994BC; }
+        .text-brand-slate { color: #2B303B; }
+        
+        h1, h2, h3 { color: #2B303B; font-weight: 600; }
+        .divider { width: 40px; height: 3px; background-color: #3994BC; margin-top: 8px; margin-bottom: 16px; }
+        
+        .stat-card { border-left: 4px solid #3994BC; padding-left: 16px; }
+        
+        table { width: 100%; border-collapse: collapse; }
+        th { background-color: #2B303B; color: white; text-align: left; padding: 12px; font-weight: 500; font-size: 0.9rem; }
+        td { padding: 12px; border-bottom: 1px solid #E5E7EB; font-size: 0.9rem; }
+        
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        .print-btn { position: fixed; bottom: 20px; right: 20px; padding: 12px 24px; background: #3994BC; color: white; border-radius: 9999px; font-weight: 600; cursor: pointer; border: none; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 100; }
+    </style>
+</head>
+<body>
+
+<main class="sheets">
+    <!-- PAGE 1 -->
+    <div class="sheet" id="page-1">
+        <div class="flex justify-between items-start mb-8">
+            <img src="http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png" alt="SME Strategy" style="height: 40px; width: auto;">
+            <div class="text-right text-gray-400 font-semibold tracking-widest text-xs">SESSION SUMMARY</div>
+        </div>
+
+        <h1 class="text-3xl mb-1">Strategic Planning Session 2027-2029</h1>
+        <div class="divider"></div>
+        <p class="text-sm mb-8 text-gray-600">Lakeshore Community Credit Union Leadership Alignment</p>
+
+        <div class="brand-slate p-8 rounded-lg mb-10 text-white">
+            <div class="uppercase text-xs font-semibold tracking-widest mb-2 opacity-70">One Destination</div>
+            <div class="text-2xl font-medium italic">"The first choice for local families and small businesses by 2029."</div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-8 mb-12">
+            <div class="stat-card">
+                <div class="text-3xl font-bold text-brand-slate">18</div>
+                <div class="text-xs uppercase font-semibold text-gray-500 tracking-wider">Leadership Team Participants</div>
+            </div>
+            <div class="stat-card">
+                <div class="text-3xl font-bold text-brand-slate">112</div>
+                <div class="text-xs uppercase font-semibold text-gray-500 tracking-wider">Staff Survey Responses</div>
+            </div>
+            <div class="stat-card">
+                <div class="text-3xl font-bold text-brand-slate">41%</div>
+                <div class="text-xs uppercase font-semibold text-gray-500 tracking-wider">Priority Awareness Today</div>
+            </div>
+        </div>
+
+        <div class="flex-grow flex flex-col">
+            <h2 class="text-xl mb-4">Strategic Awareness Gap</h2>
+            <div class="flex-grow relative min-h-[300px]">
+                <canvas id="awarenessChart"></canvas>
+            </div>
+            <p class="mt-4 text-sm text-gray-500 italic text-center">Alignment goal: Raise staff awareness from 41% to 85% by Q4 2027.</p>
+        </div>
+
+        <div class="mt-auto pt-4 flex justify-between items-end text-[10px] text-gray-400 border-t border-gray-100">
+            <div>Lakeshore Community Credit Union</div>
+            <div>Page 1 of 2</div>
+        </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="sheet" id="page-2">
+        <div class="flex justify-between items-start mb-8">
+            <img src="http://localhost:3011/local-files/files/1/d8bd791d-8979-4274-ae16-7183db587956_logo.png" alt="SME Strategy" style="height: 40px; width: auto;">
+            <div class="text-right text-gray-400 font-semibold tracking-widest text-xs uppercase">Strategic Framework</div>
+        </div>
+
+        <h2 class="text-2xl mb-2">Strategic Priorities</h2>
+        <div class="divider"></div>
+        
+        <table class="mb-12">
+            <thead>
+                <tr>
+                    <th>Strategic Priority / Measure</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Owner</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="font-medium">Small Business Membership</td>
+                    <td>1,200</td>
+                    <td class="font-bold">1,800</td>
+                    <td>VP Member Growth</td>
+                </tr>
+                <tr>
+                    <td class="font-medium">Loan Decision Time (Days)</td>
+                    <td>9 Days</td>
+                    <td class="font-bold">3 Days</td>
+                    <td>VP Operations</td>
+                </tr>
+                <tr>
+                    <td class="font-medium">Staff Engagement Score</td>
+                    <td>68</td>
+                    <td class="font-bold">80</td>
+                    <td>VP People</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="text-2xl mb-2">Execution Cadence</h2>
+        <div class="divider"></div>
+        <p class="text-sm mb-6">How we stay on track to ensure the plan becomes a reality.</p>
+
+        <div class="space-y-4">
+            <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                <div class="w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                </div>
+                <div>
+                    <div class="font-bold">Monthly Priority Check-in</div>
+                    <div class="text-sm text-gray-600">Status updates on specific tactics and roadblocks.</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                <div class="w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div>
+                    <div class="font-bold">Quarterly Strategy Review</div>
+                    <div class="text-sm text-gray-600">Assessing progress against key metrics and adjusting course.</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-lg">
+                <div class="w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"></path><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+                </div>
+                <div>
+                    <div class="font-bold">Annual Strategy Refresh</div>
+                    <div class="text-sm text-gray-600">Full review of the Destination and resetting Priorities for the year ahead.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-auto">
+            <div class="bg-brand-blue/10 p-6 rounded-lg text-center">
+                <p class="text-brand-slate font-medium">"Align your team to move forward on your most important priorities"</p>
+            </div>
+            
+            <div class="pt-4 flex justify-between items-end text-[10px] text-gray-400 border-t border-gray-100 mt-8">
+                <div>Sample prepared with fictional data</div>
+                <div>Page 2 of 2</div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<button class="print-btn no-print" id="printButton">Print Summary</button>
+
+<script>
+    document.getElementById('printButton').onclick = () => window.print();
+
+    function initChart() {
+        if (typeof Chart === 'undefined') {
+            setTimeout(initChart, 100);
+            return;
+        }
+
+        const ctx = document.getElementById('awarenessChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Priority Awareness Today', 'Strategic Target'],
+                datasets: [{
+                    label: 'Awareness %',
+                    data: [41, 85],
+                    backgroundColor: ['#A9D2E3', '#3994BC'],
+                    borderRadius: 8,
+                    barThickness: 80
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: { callback: value => value + '%' }
+                    }
+                }
+            }
+        });
+    }
+    
+    initChart();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+data: {"interaction_started":116}
+
+data: "[\n  {"
+
+data: "\n    \"message\": \"Initializing the Brightwater People Roadmap project with Castle HR brand guidelines.\",\n    \"project_name\": \""
+
+data: "brightwater_people_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\":"
+
+data: " \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    "
+
+data: "\"message\": \"Setting up the custom color palette and typography.\",\n    \"project_name\": \"brightwater_people"
+
+data: "_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\":"
+
+data: " \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    "
+
+data: "\"message\": \"Building the interactive performance and target cards.\",\n    \"project_name\": \"brightwater_people_roadmap\",\n    "
+
+data: "\"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"ed"
+
+data: "its\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Draft"
+
+data: "ing the quarterly roadmap and finalizing the responsive layout.\",\n    \"project_name\": \"brightwater_people_roadmap"
+
+data: "\",\n    \"version\": 1,\n    \"file_name\": \"index.html\",\n    \""
+
+data: "code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n    <meta charset=\\\"UTF"
+
+data: "-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1"
+
+data: ".0\\\">\\n    <title>People Roadmap | Brightwater Software x Castle HR</title>\\n    <script"
+
+data: " src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis"
+
+data: ".com\\\">\\n    <link rel=\\\"preconnect\\\" href=\\\"https://fonts.gstatic.com\\\" crossorigin>\\n    <link"
+
+data: " href=\\\"https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0"
+
+data: ",400;0,700;1,400&family=Merriweather:ital"
+
+data: ",wght@0,400;0,700;1,400&display=swap"
+
+data: "\\\" rel=\\\"stylesheet\\\">\\n    <script>\\n        tailwind.config = {\\n            theme: {\\n                extend"
+
+data: ": {\\n                    colors: {\\n                        castleBlue: '#0061B5',\\n                        castleOrange: '#E4"
+
+data: "5126',\\n                        castleLightOrange: '#F2A27F',\\n                        textGrey:"
+
+data: " '#5F5F5F',\\n                        lightGrey: '#F5F5F5',\\n                    },\\n                    font"
+
+data: "Family: {\\n                        heading: ['Merriweather', 'serif'],\\n                        body: ['Lato', '"
+
+data: "sans-serif'],\\n                    },\\n                    borderRadius: {\\n                        'castle': '6px',\\n                    }\\n                }\\"
+
+data: "n            }\\n        }\\n    </script>\\n    <style>\\n        body { font-family: 'Lato"
+
+data: "', sans-serif; color: #5F5F5F; }\\n        h1, h2,"
+
+data: " h3, h4 { font-family: 'Merriweather', serif; }\\n        .roadmap-card { transition"
+
+data: ": transform 0.2s ease; }\\n        .roadmap-card:hover { transform: translateY(-4"
+
+data: "px); }\\n    </style>\\n</head>\\n<body class=\\\"bg-white\\\">\\n\\n    <!-- Header -->\\"
+
+data: "n    <header class=\\\"sticky top-0 z-50 bg-white border-b border-gray-1"
+
+data: "00\\\">\\n        <div class=\\\"max-w-[1440px] mx-auto px-6"
+
+data: " h-[80px] flex items-center justify-between\\\">\\n            <img src=\\\"http://localhost:3011"
+
+data: "/local-files/files/1/a38004b1-35c6-4"
+
+data: "92a-875f-3e1b2096ecef_logo.png\\\""
+
+data: " \\n                 alt=\\\"Castle HR Logo\\\" \\n                 class=\\\"h-[36px] w-auto self"
+
+data: "-start\\\">\\n            \\n            <nav class=\\\"hidden md:flex items-center space-x-8 text-sm"
+
+data: " font-bold\\\">\\n                <a href=\\\"#roadmap\\\" class=\\\"hover:text-castleBlue transition\\\">Roadmap</a>\\n                "
+
+data: "<a href=\\\"#targets\\\" class=\\\"hover:text-castleBlue transition\\\">Targets</a>\\n                <a"
+
+data: " href=\\\"#team\\\" class=\\\"hover:text-castleBlue transition\\\">Team</a>\\n            </nav>\\n"
+
+data: "\\n            <button class=\\\"bg-castleBlue text-white px-6 py-3 rounded-castle font"
+
+data: "-bold text-sm hover:opacity-90 transition\\\">\\n                Talk to an HR expert\\n            </button>\\"
+
+data: "n        </div>\\n    </header>\\n\\n    <!-- Hero Section -->\\n    <section class=\\\""
+
+data: "py-20 bg-white\\\">\\n        <div class=\\\"max-w-[1440px] mx-auto px-"
+
+data: "6 text-center\\\">\\n            <span class=\\\"text-castleOrange font-bold tracking-widest text-xs uppercase mb-4"
+
+data: " block\\\">Brightwater Software Roadmap</span>\\n            <h1 class=\\\"text-4xl md:text-6"
+
+data: "xl text-castleBlue font-bold leading-tight mb-6\\\">\\n                People systems that scale <br class"
+
+data: "=\\\"hidden md:block\\\"> with Brightwater.\\n            </h1>\\n            <p class=\\\"text-xl text"
+
+data: "-textGrey max-w-2xl mx-auto mb-10\\\">\\n                Senior Expert, Not a"
+
+data: " Junior Hire. We're building the infrastructure for your next 8 hires and beyond.\\n            </p>\\n            "
+
+data: "<div class=\\\"flex justify-center\\\">\\n                <a href=\\\"#roadmap\\\" class=\\\"bg-castleOrange text-white"
+
+data: " px-8 py-4 rounded-castle font-bold text-lg shadow-lg hover:shadow-xl transition\\\">\\"
+
+data: "n                    View 2027 Roadmap\\n                </a>\\n            </div>\\n        </div>\\n    "
+
+data: "</section>\\n\\n    <!-- Stats / Targets Section -->\\n    <section id=\\\"targets\\\" class=\\\"py-2"
+
+data: "0 bg-lightGrey\\\">\\n        <div class=\\\"max-w-[1440px] mx-"
+
+data: "auto px-6\\\">\\n            <div class=\\\"mb-12\\\">\\n                <h2 class=\\\"text-3xl font"
+
+data: "-bold text-castleBlue mb-2\\\">Key Performance Targets</h2>\\n                <p class=\\\"text-textGrey"
+
+data: "\\\">Tracking our progress from 32 staff to the 2027 growth target.</p>\\n            </div>\\n            \\"
+
+data: "n            <div class=\\\"grid grid-cols-1 md:grid-cols-3 gap-8\\\">\\n"
+
+data: "                <!-- Stat Card 1 -->\\n                <div class=\\\"bg-white p-8 rounded-castle shadow"
+
+data: "-sm border border-gray-100\\\">\\n                    <h3 class=\\\"text-sm font-bold uppercase tracking"
+
+data: "-wider mb-4\\\">Voluntary Turnover</h3>\\n                    <div class=\\\"flex items-end space-x-4 mb-"
+
+data: "2\\\">\\n                        <span class=\\\"text-5xl font-bold text-castleBlue\\\">19%</span>"
+
+data: "\\n                        <span class=\\\"text-textGrey pb-1 text-sm\\\">Current</span>\\n                    </div>\\n"
+
+data: "                    <div class=\\\"w-full bg-gray-100 h-2 rounded-full mb-6\\\">\\n                        <"
+
+data: "div class=\\\"bg-castleBlue h-2 rounded-full\\\" style=\\\"width: 19%\\\"></div>\\n                    </div>"
+
+data: "\\n                    <div class=\\\"flex justify-between items-center text-sm font-bold\\\">\\n                        <span class=\\\""
+
+data: "text-textGrey\\\">2027 Target</span>\\n                        <span class=\\\"text-castleOrange\\\">1"
+
+data: "0%</span>\\n                    </div>\\n                </div>\\n\\n                <!-- Stat Card 2 -->\\n"
+
+data: "                <div class=\\\"bg-white p-8 rounded-castle shadow-sm border border-gray-10"
+
+data: "0\\\">\\n                    <h3 class=\\\"text-sm font-bold uppercase tracking-wider mb-4\\\">Time"
+
+data: " to Hire</h3>\\n                    <div class=\\\"flex items-end space-x-4 mb-2\\\">\\n"
+
+data: "                        <span class=\\\"text-5xl font-bold text-castleBlue\\\">58</span>\\n                        <"
+
+data: "span class=\\\"text-textGrey pb-1 text-sm\\\">Days (Current)</span>\\n                    </div>\\n                    <div"
+
+data: " class=\\\"w-full bg-gray-100 h-2 rounded-full mb-6\\\">\\n                        "
+
+data: "<div class=\\\"bg-castleBlue h-2 rounded-full\\\" style=\\\"width: 80%\\\"></div>\\n"
+
+data: "                    </div>\\n                    <div class=\\\"flex justify-between items-center text-sm font-bold\\\">\\n"
+
+data: "                        <span class=\\\"text-textGrey\\\">2027 Target</span>\\n                        <span class=\\\"text-castleOrange\\\">3"
+
+data: "5 Days</span>\\n                    </div>\\n                </div>\\n\\n                <!-- Stat Card 3 -->\\n"
+
+data: "                <div class=\\\"bg-white p-8 rounded-castle shadow-sm border border-gray-10"
+
+data: "0\\\">\\n                    <h3 class=\\\"text-sm font-bold uppercase tracking-wider mb-4\\\">Manager"
+
+data: " 1-on-1s</h3>\\n                    <div class=\\\"flex items-end space-x-4"
+
+data: " mb-2\\\">\\n                        <span class=\\\"text-5xl font-bold text-castleBlue\\\">3/"
+
+data: "7</span>\\n                        <span class=\\\"text-textGrey pb-1 text-sm\\\">Managers</span>\\n                    </div>\\"
+
+data: "n                    <div class=\\\"w-full bg-gray-100 h-2 rounded-full mb-"
+
+data: "6\\\">\\n                        <div class=\\\"bg-castleBlue h-2 rounded-full\\\" style=\\\"width: "
+
+data: "42.8%\\\"></div>\\n                    </div>\\n                    <div class=\\\"flex justify-between items-center text-sm font"
+
+data: "-bold\\\">\\n                        <span class=\\\"text-textGrey\\\">2027 Target</span>\\n                        <span class=\\\""
+
+data: "text-castleOrange\\\">7/7 (100%)</span>\\n                    </div>\\n                </div>\\n            </div>\\n"
+
+data: "        </div>\\n    </section>\\n\\n    <!-- Roadmap Section -->\\n    <section id=\\\"roadmap"
+
+data: "\\\" class=\\\"py-24 bg-white\\\">\\n        <div class=\\\"max-w-[1440"
+
+data: "px] mx-auto px-6\\\">\\n            <div class=\\\"text-center mb-16\\\">\\n                <h2 class"
+
+data: "=\\\"text-4xl font-bold text-castleBlue mb-4\\\">People Systems Roadmap</h2>\\n                <p class=\\\"text"
+
+data: "-xl text-textGrey max-w-2xl mx-auto\\\">Four quarters of focused growth to stabilize and scale Brightwater Software"
+
+data: ".</p>\\n            </div>\\n\\n            <div class=\\\"grid grid-cols-1 md:grid"
+
+data: "-cols-2 lg:grid-cols-4 gap-6\\\">\\n                <!-- Q1 -->\\n                <div"
+
+data: " class=\\\"roadmap-card bg-lightGrey p-8 rounded-castle border-t-4 border-castleBlue"
+
+data: "\\\">\\n                    <span class=\\\"text-castleBlue font-bold block mb-2 uppercase text-xs tracking-tighter\\\">Quarter"
+
+data: " 01</span>\\n                    <h3 class=\\\"text-xl font-bold text-textGrey mb-4"
+
+data: "\\\">Foundation</h3>\\n                    <ul class=\\\"space-y-3 text-sm\\\">\\n                        <li class=\\\""
+
+data: "flex items-start\\\">\\n                            <span class=\\\"text-castleOrange mr-2 font-bold\\\">•</span>"
+
+data: "\\n                            Hiring scorecards for all roles\\n                        </li>\\n                        <li class=\\\"flex items-start\\\">\\n                            "
+
+data: "<span class=\\\"text-castleOrange mr-2 font-bold\\\">•</span>\\n                            Onboarding system automation"
+
+data: "\\n                        </li>\\n                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-"
+
+: ping
+
+data: "castleOrange mr-2 font-bold\\\">•</span>\\n                            Team baseline assessment\\n                        </li>\\n                    </ul>\\n                </div>"
+
+data: "\\n\\n                <!-- Q2 -->\\n                <div class=\\\"roadmap-card bg-lightGrey p"
+
+data: "-8 rounded-castle border-t-4 border-castleOrange\\\">\\n                    <span class=\\\"text-castle"
+
+data: "Orange font-bold block mb-2 uppercase text-xs tracking-tighter\\\">Quarter 02</span>\\n"
+
+data: "                    <h3 class=\\\"text-xl font-bold text-textGrey mb-4\\\">Manager Coaching</h3>\\n                    <"
+
+data: "ul class=\\\"space-y-3 text-sm\\\">\\n                        <li class=\\\"flex items-start\\\">\\n"
+
+data: "                            <span class=\\\"text-castleBlue mr-2 font-bold\\\">•</span>\\n                            1-on"
+
+data: "-1 training frameworks\\n                        </li>\\n                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text"
+
+data: "-castleBlue mr-2 font-bold\\\">•</span>\\n                            Feedback loop implementation\\n                        </li>\\n"
+
+data: "                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-castleBlue mr-2 font"
+
+data: "-bold\\\">•</span>\\n                            Leadership sync cycles\\n                        </li>\\n                    </ul>\\n                </div>\\n\\n                <!--"
+
+data: " Q3 -->\\n                <div class=\\\"roadmap-card bg-lightGrey p-8 rounded-castle border"
+
+data: "-t-4 border-castleBlue\\\">\\n                    <span class=\\\"text-castleBlue font-bold block mb"
+
+data: "-2 uppercase text-xs tracking-tighter\\\">Quarter 03</span>\\n                    <h3 class=\\\""
+
+data: "text-xl font-bold text-textGrey mb-4\\\">Performance</h3>\\n                    <ul class=\\\"space-y-3"
+
+data: " text-sm\\\">\\n                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-castle"
+
+data: "Orange mr-2 font-bold\\\">•</span>\\n                            Performance review cycle\\n                        </li>\\n                        <"
+
+data: "li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-castleOrange mr-2 font-bold"
+
+data: "\\\">•</span>\\n                            KPI alignment workshop\\n                        </li>\\n                        <li class=\\\"flex items-start\\\">\\n                            "
+
+data: "<span class=\\\"text-castleOrange mr-2 font-bold\\\">•</span>\\n                            Career pathing architecture\\n                        </li>\\"
+
+data: "n                    </ul>\\n                </div>\\n\\n                <!-- Q4 -->\\n                <div class=\\\"roadmap"
+
+data: "-card bg-lightGrey p-8 rounded-castle border-t-4 border-castleOrange\\\">\\n                    "
+
+data: "<span class=\\\"text-castleOrange font-bold block mb-2 uppercase text-xs tracking-tighter\\\">"
+
+data: "Quarter 04</span>\\n                    <h3 class=\\\"text-xl font-bold text-textGrey mb"
+
+data: "-4\\\">Rewards & Scales</h3>\\n                    <ul class=\\\"space-y-3 text-sm\\\">\\n"
+
+data: "                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-castleBlue mr-2 font"
+
+data: "-bold\\\">•</span>\\n                            Compensation band design\\n                        </li>\\n                        <li class=\\\"flex items-start\\\">\\n                            "
+
+data: "<span class=\\\"text-castleBlue mr-2 font-bold\\\">•</span>\\n                            Retention bonus structures\\n                        </li>\\"
+
+data: "n                        <li class=\\\"flex items-start\\\">\\n                            <span class=\\\"text-castleBlue mr-2"
+
+data: " font-bold\\\">•</span>\\n                            2028 Strategic people plan\\n                        </li>\\n                    </ul>\\n                </div>"
+
+data: "\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Team Callout -->\\n    <section"
+
+data: " id=\\\"team\\\" class=\\\"py-20 bg-castleBlue text-white\\\">\\n        <div class=\\\"max"
+
+data: "-w-[1440px] mx-auto px-6 flex flex-col md:flex-row items-center justify"
+
+data: "-between\\\">\\n            <div class=\\\"max-w-xl mb-10 md:mb-0\\\">\\n                <h2"
+
+data: " class=\\\"text-3xl font-bold mb-4\\\">Your Fractional HR Team</h2>\\n                <p class=\\\"text-lg opacity"
+
+data: "-90\\\">\\n                    At Brightwater Software, we aren't just consultants. We're your senior HR department"
+
+data: ", providing the systems you need to focus on building great products while we build a great team.\\n                </p>\\n            </div>\\"
+
+data: "n            <div class=\\\"bg-white rounded-castle p-6 text-castleBlue flex items-center shadow"
+
+data: "-2xl\\\">\\n                <img src=\\\"https://api.iconify.design/fa6-solid/user-tie"
+
+data: ".svg\\\" class=\\\"w-12 h-12 mr-4\\\" />\\n                <div>\\n                    <p class"
+
+data: "=\\\"font-bold\\\">Senior Lead Assigned</p>\\n                    <p class=\\\"text-sm text-textGrey\\\">"
+
+data: "15+ Years SaaS HR Experience</p>\\n                </div>\\n            </div>\\n        </div>\\n    </section>\\n\\"
+
+data: "n    <!-- Footer -->\\n    <footer class=\\\"bg-white py-12 border-t border-gray-"
+
+data: "100\\\">\\n        <div class=\\\"max-w-[1440px] mx-auto px"
+
+data: "-6 text-center\\\">\\n            <div class=\\\"flex justify-center mb-8\\\">\\n                <img"
+
+data: " src=\\\"http://localhost:3011/local-files/files/1/a38004b1-3"
+
+data: "5c6-492a-875f-3e1b2096ecef"
+
+data: "_logo.png\\\" \\n                     alt=\\\"Castle HR\\\" \\n                     class=\\\"h-[32px] w-"
+
+data: "auto\\\">\\n            </div>\\n            <p class=\\\"text-textGrey text-xs tracking-widest uppercase mb-4\\\">\\"
+
+data: "n                Senior Expert, Not a Junior Hire\\n            </p>\\n            <p class=\\\"text-gray"
+
+data: "-400 text-[10px] italic\\\">\\n                Sample prepared with fictional data for Brightwater Software ("
+
+data: "32 staff).\\n            </p>\\n        </div>\\n    </footer>\\n\\n</body>\\n</html>\","
+
+data: "\n    \"edits\": [],\n    \"final_message\": \"The Brightwater People Roadmap website is complete. It"
+
+data: " features the Castle HR branding, high-impact stat cards for turnover and hiring metrics, and a detailed 4-quarter roadmap section"
+
+data: ". The design is fully responsive and uses the exact brand colors, fonts, and logo provided.\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"30","prompt":"Create a one-page PEOPLE ROADMAP website for 'Brightwater Software' in the Castle HR brand. \n- Brand: Clean white look, light grey #F5F5F5 bands, 6px corners. Colors: blue #0061B5, orange #E45126, light orange #F2A27F, text grey #5F5F5F. Fonts: 'Merriweather' (headings), 'Lato' (body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' (36px tall) in a white header. \n- Layout: Nav (Roadmap, Targets, Team), Button 'Talk to an HR expert'. Hero: 'People systems that scale with Brightwater'. \n- Data: Show 3 stat cards (Turnover: 19% today vs 10% target; Time to Hire: 58 days today vs 35 target; 1-on-1s: 3/7 today vs 7/7 target). \n- Roadmap Section: 4 cards for Q1 (Hiring scorecards/onboarding), Q2 (Manager coaching), Q3 (Performance reviews), Q4 (Comp bands). \n- Voice: Direct, founder-friendly. Include footer 'Sample prepared with fictional data'. Desktop-first 1440px, Tailwind CSS.","model":"Cocktail","userPromptId":29,"datetime":"2026-12-02T20:13:00.878Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/d0932ff1-97cf-4271-a232-7ac569ce2c72_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page PEOPLE ROADMAP website for 'Brightwater Software' in the Castle HR brand. \n- Brand: Clean white look, light grey #F5F5F5 bands, 6px corners. Colors: blue #0061B5, orange #E45126, light orange #F2A27F, text grey #5F5F5F. Fonts: 'Merriweather' (headings), 'Lato' (body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' (36px tall) in a white header. \n- Layout: Nav (Roadmap, Targets, Team), Button 'Talk to an HR expert'. Hero: 'People systems that scale with Brightwater'. \n- Data: Show 3 stat cards (Turnover: 19% today vs 10% target; Time to Hire: 58 days today vs 35 target; 1-on-1s: 3/7 today vs 7/7 target). \n- Roadmap Section: 4 cards for Q1 (Hiring scorecards/onboarding), Q2 (Manager coaching), Q3 (Performance reviews), Q4 (Comp bands). \n- Voice: Direct, founder-friendly. Include footer 'Sample prepared with fictional data'. Desktop-first 1440px, Tailwind CSS.","project":"brightwater_people_systems","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready 'PEOPLE SYSTEMS REVIEW' document for 'Brightwater Software'. US Letter portrait, 0.6in margins.\n- Brand: Castle HR style. Colors: blue #0061B5, orange #E45126. Fonts: 'Merriweather' (headings), 'Lato' (body).\n- Logo: 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' on page 1 header.\n- Page 1: Title 'PEOPLE SYSTEMS REVIEW'. Key stats: 19% turnover, 58 day hire time, 3/7 manager 1-on-1s. Bar chart of 5 scores (Hiring 2.4, Onboarding 2.1, Manager coaching 2.0, Performance reviews 2.6, Policies 3.4). Use HTML/CSS bars.\n- Page 2: Targets table (Today vs Target). Quarterly Roadmap (Q1-Q4). Footer: 'Sample prepared with fictional data'. \n- Voice: 'Senior Expert, Not a Junior Hire'. No lorem ipsum.","project":"brightwater_people_systems","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 'QUARTERLY PEOPLE REVIEW' presentation for Brightwater Software. 16:9 format.\n- Brand: Castle HR (Blue #0061B5, Orange #E45126). Fonts: 'Merriweather' and 'Lato'. \n- Logo: 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' on every slide (on white badge if background is dark).\n- Slide 1: Cover - 'Quarterly People Review' for Brightwater Software.\n- Slide 2: Big '19%' Turnover stat with 10% target.\n- Slide 3: Five scores chart (Hiring 2.4, Onboarding 2.1, Coaching 2.0, Reviews 2.6, Policies 3.4) using plain HTML/CSS bars.\n- Slide 4: Today vs Target table (Hire time 58 vs 35; 1-on-1s 3/7 vs 7/7).\n- Slide 5: Roadmap (Q1-Q4 steps).\n- Slide 6: Closing - 'Senior Expert, Not a Junior Hire'. \n- Voice: Direct, founder-friendly. Footer 'Sample prepared with fictional data' on all slides.","project":"brightwater_people_systems","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":29,"interactionId":116,"_toolMetadata":{"durationMs":19675,"modelVersion":"gemini-3-flash-preview","responseId":"y3sQa6fIL5Oio_UPqdufgQc","promptTokenCount":6904,"candidatesTokenCount":4076,"totalTokenCount":10980,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":84,"type":"websites","project":"brightwater_people_systems","version":1,"entry":"index.html","files":["index.html"],"chatId":30,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T20:13:20.645Z","updatedAt":"2026-12-02T20:13:20.645Z"}}
+
+event: end
+data: {}
+

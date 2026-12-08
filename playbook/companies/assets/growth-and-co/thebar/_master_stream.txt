@@ -1,0 +1,145 @@
+data: {"interaction_started":51}
+
+data: {"thought":"**Developing Campaign Pages**\n\nI'm currently focused on developing three distinct items for Maplewood Community Food Hub, all adhering to the Growth & Co. brand. First up is the one-page capital campaign website, Room to Grow. I'm prioritizing its structure and content to effectively drive donations.\n\n\n"}
+
+data: {"thought":"**Defining Brand Identity**\n\nI've been working on solidifying the brand identity for the Maplewood Community Food Hub campaign materials. I've defined the visual look as clean, bright, friendly, and practical, using a white background with near-black text and lime green accents. I've also established a specific color palette and font guidelines (Lato for headlines and Lora for body text), and I'm designing buttons with clear style specifications, including the use of the provided logo. A standard footer is planned.\n\n\n"}
+
+data: {"thought":"**Outlining Fundraising Goals**\n\nI'm now outlining key fundraising goals and tools. I've broken down specific funding requests, like the kitchen ($250k) and teaching station ($25k), and I'm updating the 2027 plan with a target of $1.65M, including sources like individual, major, and corporate donations. Key moves are a monthly drive and year-end appeal. The plan includes using a `the website builder`, `the document writer`, and `the presentation maker` using `maplewood_fundraising_kit`. The plan will include these tools in parallel blocks.\n\n\n\n"}
+
+data: "{\n  \"blocks\": [\n    {\n      \"type\": \"markdown"
+
+data: "\",\n      \"content\": \"I'm on it. I'll create the **\\\"Room to Grow\\\" Capital"
+
+data: " Campaign website**, the **Case for Support document**, and the **2027 Fundraising Plan presentation** for Maplewood Community Food"
+
+data: " Hub, all perfectly aligned with the Growth & Co. brand identity.\\n\\nI will use your logo, the specific"
+
+data: " hex codes, and typography (Lato and Lora) to ensure a professional, donor-ready look across all three deliverables.\"\n    "
+
+data: "}\n  ],\n  \"chatTitle\": \"Maplewood Fundraising Campaign Kit\",\n  \"projectName\": \"maplewood_fund"
+
+data: "raising_kit\",\n  \"executionPlan\": {\n    \"TYPE\": \"SEQUENTIAL\",\n    \"EXEC"
+
+data: "UTION\": [\n      {\n        \"TYPE\": \"PARALLEL\",\n        \"TOOLS\": [\n          "
+
+data: "{\n            \"name\": \"website_builder\",\n            \"prompt\": \"Create a high-quality one-"
+
+data: "page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\\n\\n- BRAND"
+
+data: ": Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #"
+
+data: "030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD,"
+
+data: " light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 ("
+
+data: "headlines), 'Lora' 400 (serif body).\\n- LOGO: Include the logo (URL: http://localhost:3"
+
+data: "011/local-files/files/1/9de1ba9b-c313-"
+
+data: "4a17-87d6-c9d43c1a8aa0_logo.png)"
+
+data: " in the header and footer.\\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub'"
+
+data: " (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to"
+
+data: " the campaign'.\\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow"
+
+data: ".' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and"
+
+data: " no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 78"
+
+data: "0,000 raised of CAD 1,200,000', a thick lime green progress bar at 6"
+
+data: "5%, and '412 donors · 9 leadership gifts'.\\n- IMPACT SECTION: Row of three light"
+
+data: "-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600"
+
+data: " food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\\"
+
+data: "n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,0"
+
+data: "00), Cold storage room (CAD 100,000), Teaching station (CAD 25"
+
+data: ",000), Community table (CAD 5,000), Brick (CAD 500).\\"
+
+data: "n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'."
+
+data: "\",\n            \"project\": \"maplewood_fundraising_kit\"\n          },\n          {\n            "
+
+data: "\"name\": \"document_writer_tool\",\n            \"prompt\": \"Create a 2-page print-ready Case for Support document"
+
+data: " for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\\n\\n- FORMAT: US Letter portrait"
+
+data: ", 0.7in margins.\\n- BRAND: Colors #8CC63F and #03040"
+
+data: "5. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/"
+
+data: "9de1ba9b-c313-4a17-87d6-c9"
+
+data: "d43c1a8aa0_logo.png.\\n- PAGE 1: Header with client name left ("
+
+data: "Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.'"
+
+data: " with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section"
+
+data: " 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers"
+
+data: " (14,600 hampers, 3,200 people, 96 classes). 'With"
+
+data: " your help' table showing before/after for storage, classes, and youth training.\\n- PAGE 2: '"
+
+: ping
+
+data: "Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000"
+
+data: " of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($"
+
+data: "500 to $250,000). 'Why give now' section with 3 points and"
+
+data: " green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co"
+
+data: ". · Fundraising Intelligence' with small logo and sample disclaimer.\",\n            \"project\": \"maplewood_fundraising_kit\"\n          "
+
+data: "},\n          {\n            \"name\": \"presentation_maker_tool\",\n            \"prompt\": \"Create a"
+
+data: " 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\\n\\n- BRAND"
+
+data: ": Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/"
+
+data: "Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1"
+
+data: "ba9b-c313-4a17-87d6-c9d43c1"
+
+data: "a8aa0_logo.png) top-left on every slide.\\n- SLIDE 1: Cover -"
+
+data: " '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board"
+
+data: " of Directors · January 2027', green bar accent.\\n- SLIDE 2: 'The goal' - Giant green"
+
+data: " 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2"
+
+data: "026'.\\n- SLIDE 3: 'Where it will come from' - Donut chart ("
+
+data: "using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300"
+
+data: "k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\\n-"
+
+data: " SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and '"
+
+data: "Monthly donors 214 → 300'.\\n- SLIDE 5: 'Key moves for"
+
+data: " 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings"
+
+data: "/grants; Q4 Matching-gift appeal.\\n- SLIDE 6: Closing - Headline 'How much money are you"
+
+data: " leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and"
+
+data: " disclaimer in bottom right.\",\n            \"project\": \"maplewood_fundraising_kit\"\n          }\n        "
+
+data: "]\n      }\n    ]\n  }\n}"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"USER","chatId":"14","prompt":"I'm part of Growth & Co. — Fundraising Intelligence — a fundraising training, coaching and consulting firm for Canadian charities. Our lines are \"Fundraising training, coaching, and consulting.\" and \"How much money are you leaving on the table? Raise more funds with our simple and proven processes.\" We run the Fundraising Intelligence Program and the Fundraising Foundations Course, and offer custom consulting (fundraising plans, audits, cases for support). I've attached our logo (logo.png: green circle with a growth line, \"Growth & Co.\" and \"Fundraising Intelligence\", transparent background) and a screenshot of our homepage (homepage.jpg) so you can match our look exactly.\n\nMake THREE things at the same time, all in our brand, for our client \"Maplewood Community Food Hub\" (a fictional Ontario charity that runs a food bank, a community kitchen and cooking classes; all numbers below are fictional sample data):\n1) a website: a one-page CAPITAL CAMPAIGN page for their \"Room to Grow\" campaign\n2) a document: a 2-page CASE FOR SUPPORT for the \"Room to Grow\" campaign\n3) a presentation: a 6-slide 2027 FUNDRAISING PLAN deck for their board\n\n=== OUR BRAND (use these exact values in all three) ===\n- Look: clean, bright, friendly and practical, like our homepage: white pages, near-black text, lime green accents, simple green line icons (calendar-check, people, dollar sign), thin light-grey bordered boxes in rows of three.\n- Colours: lime green #8CC63F (buttons, icons, highlights, progress fills, chart series 1); near-black #030405 (headings, text, chart series 2); dark green #5A8A1F (hover/secondary, chart series 3); light grey borders #DDDDDD; very light green tint #F2F8E9 for highlight bands; body text #333333.\n- Fonts (Google Fonts): 'Lato' 700/900 for headlines (large, bold, sentence case, like \"Fundraising training, coaching, and consulting.\"); 'Lora' 400 (serif) for body text and sub-lines.\n- Buttons: solid lime green #8CC63F with WHITE Lato 700 text and 3px corners (like \"Book a call\"); secondary: white with a 2px near-black border and near-black text (like \"Sign up for our newsletter\").\n- LOGO: use the attached logo.png image file itself as an <img> (its uploaded URL), 40-56px tall, width auto, on white. Never redraw, recolour or replace it.\n- Voice: encouraging, practical, money-focused. Echo: \"Raise more funds with simple and proven processes\", \"How much money are you leaving on the table?\", \"Fundraising Intelligence\".\n- Quality: production quality, like real fundraising deliverables. No lorem ipsum, no placeholder boxes, no stock photos, no external images other than our logo. Charts in inline SVG or Chart.js from cdn.jsdelivr.net using the exact numbers below. Readable even as a small thumbnail. Currency CAD. Put a small grey line \"Sample prepared with fictional data\" in each footer.\n\n=== THE DATA (fictional) ===\nCampaign \"Room to Grow\": goal CAD 1,200,000 to build a new community kitchen and a cold-storage warehouse by fall 2027. Raised so far CAD 780,000 (65%) from 412 donors, including 9 leadership gifts totalling CAD 520,000. Board giving: 100% participation.\nImpact today: 14,600 food hampers a year; 3,200 people served monthly; 96 cooking classes a year. With the new space: double cold storage (rescuing 180,000 kg more food a year), 3x cooking classes, a paid kitchen training program for 40 youth a year.\nGift opportunities: Naming the kitchen CAD 250,000 · Cold storage room CAD 100,000 · Teaching station CAD 25,000 · Community table CAD 5,000 · Brick on the giving wall CAD 500.\n2027 fundraising plan: revenue goal CAD 1,650,000 (2026: CAD 1,310,000; +26%). By source: Individual giving CAD 620,000 · Major gifts CAD 450,000 · Foundations CAD 300,000 · Corporate CAD 180,000 · Events CAD 100,000. Donor retention 58% → target 65%. Monthly donors 214 → target 300. Key moves: monthly-giving drive in March; 40 major-donor meetings; 2 new foundation grants; a year-end appeal with a matching gift.\n\n=== 1) WEBSITE: \"ROOM TO GROW\" CAPITAL CAMPAIGN PAGE (desktop-first at 1440px, responsive, Tailwind from CDN) ===\n- Header: white, client name \"Maplewood Community Food Hub\" (Lato 900) left, links (The Campaign, Impact, Ways to Give, Contact), green button \"Give to the campaign\".\n- Hero (above the fold): a soft light-green #F2F8E9 band; headline \"Room to Grow.\" (Lato 900, huge, near-black) with the Lora line \"A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.\"; green button \"Give to the campaign\" and outlined \"See the plans\". On the right, a large white card: \"CAD 780,000 raised of CAD 1,200,000\", a thick green progress bar at 65%, \"412 donors · 9 leadership gifts\".\n- A row of three bordered boxes with green line icons: \"14,600 food hampers a year\", \"3,200 people served monthly\", \"96 cooking classes a year\".\n- \"Ways to give\": the 5 gift opportunities as clean cards with green prices.\n- Footer: \"Campaign counsel: Growth & Co.\" with our logo, and the sample line.\n\n=== 2) DOCUMENT: CASE FOR SUPPORT — \"ROOM TO GROW\" (US Letter portrait, print-ready, exactly 2 pages, 0.7in margins) ===\nPage 1:\n- Header: client name left in Lato 900; right small caps \"CASE FOR SUPPORT · ROOM TO GROW\"; a thin green rule.\n- Big headline \"Room to Grow.\" with a Lora subline \"Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.\"\n- \"The need\": 2 short Lora paragraphs (demand up, food wasted for lack of cold storage).\n- \"Our impact today\": 3 big green numbers (14,600 hampers · 3,200 people a month · 96 classes).\n- \"With your help\": a before → after table (cold storage, classes, youth training).\nPage 2:\n- \"Campaign progress\": a large green progress bar at 65% (CAD 780,000 of CAD 1,200,000) with 412 donors and 100% board giving.\n- \"Gift opportunities\": a table of the 5 opportunities with amounts and what each names/funds.\n- \"Why give now\": 3 short reasons with green check icons.\n- A closing call to action box with green border: \"Make a gift that keeps on feeding.\" and contact details (fictional).\n- Footer: \"Prepared with Growth & Co. · Fundraising Intelligence\" with our small logo, and the sample line.\n\n=== 3) PRESENTATION: 2027 FUNDRAISING PLAN (16:9, 6 slides, white slides; logo top-left on every slide) ===\n1. Cover: \"2027 Fundraising Plan\" (Lato 900, huge), Lora line \"Maplewood Community Food Hub · Board of Directors · January 2027\", a green bar accent.\n2. \"The goal\": a giant green \"CAD 1.65M\" with \"up 26% from CAD 1.31M in 2026\".\n3. \"Where it will come from\": a donut chart of the 5 sources (greens and near-black) with amounts and percentages listed beside it. Keep it fully inside the slide with generous margins.\n4. \"Keeping donors\": two big before → after numbers (Retention 58% → 65%; Monthly donors 214 → 300) in bordered boxes.\n5. \"Key moves for 2027\": the 4 moves as a quarter-by-quarter timeline (Q1 monthly-giving drive; Q2-Q3 major-donor meetings and foundation grants; Q4 matching-gift appeal).\n6. Closing: \"How much money are you leaving on the table?\" in Lato 900, a Lora line \"Simple, proven processes — every quarter.\", and the sample line small at the bottom right.","model":"Cocktail","datetime":"2026-12-01T14:07:37.059Z","context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/d600d168-ed41-49e0-849f-fe462170c7f7_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a high-quality one-page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\n\n- BRAND: Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD, light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 (headlines), 'Lora' 400 (serif body).\n- LOGO: Include the logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) in the header and footer.\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub' (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to the campaign'.\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow.' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 780,000 raised of CAD 1,200,000', a thick lime green progress bar at 65%, and '412 donors · 9 leadership gifts'.\n- IMPACT SECTION: Row of three light-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600 food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,000), Cold storage room (CAD 100,000), Teaching station (CAD 25,000), Community table (CAD 5,000), Brick (CAD 500).\n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"_plan":{"planId":"pro","planName":"Pro","credits":{"left":3367,"renewsOn":"2026-12-30T04:59:59.999Z"},"window":null,"windows":{"free":{"requests":2,"hours":5}},"plans":[{"id":"free","name":"Free","features":["Limited usage per month","Access to the Juice and Cocktail models","Limited access to the Elixir model","Chat and browsing","Files saved locally","Use desktop browser","Free publishing to our website"]},{"id":"plus","name":"Plus","features":["Everything in Free","1,500 credits per month","Unlimited access to the Elixir model","Unlimited edits within the same context","Standard support"]},{"id":"pro","name":"Pro","features":["Everything in Plus","3,500 credits per month","Adds the Exotic model, our most capable","Priority support","Early access to beta features"]},{"id":"enterprise","name":"Enterprise","features":["Custom credits and model access","On-premise deployment","Custom data retention policies","Custom legal terms","Dedicated account manager","24/7 premium support"]}],"tools":[]},"promptId":13,"userPromptId":13,"interactionId":51,"_chatCreations":[],"output":{"blocks":[{"type":"markdown","content":"I'm on it. I'll create the **\"Room to Grow\" Capital Campaign website**, the **Case for Support document**, and the **2027 Fundraising Plan presentation** for Maplewood Community Food Hub, all perfectly aligned with the Growth & Co. brand identity.\n\nI will use your logo, the specific hex codes, and typography (Lato and Lora) to ensure a professional, donor-ready look across all three deliverables."}],"chatTitle":"Maplewood Fundraising Campaign Kit","projectName":"maplewood_fundraising_kit","executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a high-quality one-page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\n\n- BRAND: Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD, light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 (headlines), 'Lora' 400 (serif body).\n- LOGO: Include the logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) in the header and footer.\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub' (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to the campaign'.\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow.' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 780,000 raised of CAD 1,200,000', a thick lime green progress bar at 65%, and '412 donors · 9 leadership gifts'.\n- IMPACT SECTION: Row of three light-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600 food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,000), Cold storage room (CAD 100,000), Teaching station (CAD 25,000), Community table (CAD 5,000), Brick (CAD 500).\n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false}]}]}},"_toolMetadata":{"durationMs":17150,"modelVersion":"gemini-3-flash-preview","responseId":"qdQOa9eIE_KeuMYPstqxsAQ","promptTokenCount":13423,"candidatesTokenCount":1657,"totalTokenCount":16126,"thoughtsTokenCount":1046,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+event: end
+data: {}
+

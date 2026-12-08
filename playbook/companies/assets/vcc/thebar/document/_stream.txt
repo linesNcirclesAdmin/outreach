@@ -1,0 +1,359 @@
+data: {"interaction_started":125}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting up document style with VCC brand colors and typography\", \"project_name\": \"vcc_fraser_delta_proposal\","
+
+data: " \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_"
+
+data: "message\": \"\", \"remove\": false},\n  {\"message\": \"Designing page 1: Proposal summary and pre-"
+
+data: "program assessment\", \"project_name\": \"vcc_fraser_delta_proposal\", \"version\": 1"
+
+data: ", \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\", \"remove"
+
+data: "\": false},\n  {\"message\": \"Creating the pre-program self-rating bar chart\", \"project_name\": \"v"
+
+data: "cc_fraser_delta_proposal\", \"version\": 1, \"file_name\": \"\", \"code\":"
+
+data: " \"\", \"edits\": [], \"final_message\": \"\", \"remove\": false},\n  {\"message\": \"Structuring"
+
+data: " page 2: Training schedule and investment details\", \"project_name\": \"vcc_fraser_delta_proposal\","
+
+data: " \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_"
+
+data: "message\": \"\", \"remove\": false},\n  {\"message\": \"Finalizing the 2-page training proposal\","
+
+data: " \"project_name\": \"vcc_fraser_delta_proposal\", \"version\": 1, \"file"
+
+data: "_name\": \"training_proposal.html\", \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en"
+
+data: "\\\">\\n<head>\\n    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content"
+
+data: "=\\\"width=device-width, initial-scale=1.0\\\">\\n    <title>Training Proposal - Workplace"
+
+data: " Communication for Team Leads</title>\\n    <link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com"
+
+data: "\\\">\\n    <link rel=\\\"preconnect\\\" href=\\\"https://fonts.gstatic.com\\\" crossorigin>\\n    <"
+
+data: "link href=\\\"https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0"
+
+data: ",400;0,700;1,400&family=Prompt:wght@600&"
+
+data: "display=swap\\\" rel=\\\"stylesheet\\\">\\n    <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <"
+
+data: "style>\\n        @page { size: 215.9mm 279.4mm; margin: 0;"
+
+data: " }\\n        :root {\\n            --vcc-deep-green: #043D2B;\\n"
+
+data: "            --vcc-light-green: #ADF979;\\n            --vcc-grey-blue: #3A"
+
+data: "4150;\\n            --vcc-light-grey: #F7F8F8;\\n"
+
+data: "        }\\n        body {\\n            margin: 0;\\n            background: #e5e7eb;\\"
+
+data: "n            font-family: 'Noto Sans', sans-serif;\\n            color: var(--vcc-grey"
+
+data: "-blue);\\n        }\\n        h1, h2, h3 {\\n            font-family: 'Prompt', sans-serif"
+
+data: ";\\n            color: var(--vcc-deep-green);\\n            text-transform: uppercase;\\n            letter-spacing:"
+
+data: " -0.02em;\\n        }\\n        .sheets {\\n            display: flex;\\n            flex-direction:"
+
+data: " column;\\n            align-items: center;\\n            align-items: safe center;\\n            gap: "
+
+data: "24px;\\n            padding: 24px;\\n        }\\n        .sheet {\\n            width"
+
+data: ": 215.9mm;\\n            height: 279.4mm;\\n            box"
+
+data: "-sizing: border-box;\\n            flex-shrink: 0;\\n            overflow: hidden;\\n            "
+
+data: "position: relative;\\n            background: #fff;\\n            padding: 0.6in;\\n            box-shadow: 0"
+
+data: " 4px 16px rgba(0,0,0,.12);\\n            display: flex;\\n            "
+
+data: "flex-direction: column;\\n        }\\n        .vcc-bar-container {\\n            display: flex;\\n            align"
+
+data: "-items: center;\\n            margin-bottom: 12px;\\n        }\\n        .vcc-bar"
+
+data: "-label {\\n            width: 200px;\\n            font-weight: 700;\\n            font"
+
+data: "-size: 14px;\\n            padding-right: 16px;\\n        }\\n        .vcc-"
+
+data: "bar-track {\\n            flex-grow: 1;\\n            background: var(--vcc-light-"
+
+data: "grey);\\n            height: 24px;\\n            position: relative;\\n        }\\n        .v"
+
+data: "cc-bar-fill {\\n            height: 100%;\\n            background: var(--vcc"
+
+data: "-deep-green);\\n        }\\n        .vcc-bar-value {\\n            position: absolute;\\"
+
+data: "n            right: -30px;\\n            top: 0;\\n            line-height: 2"
+
+data: "4px;\\n            font-weight: 700;\\n            color: var(--vcc-deep-green);\\n"
+
+data: "        }\\n        table {\\n            width: 100%;\\n            border-collapse: collapse;\\"
+
+data: "n        }\\n        th {\\n            background: var(--vcc-deep-green);\\n            color: #"
+
+data: "fff;\\n            text-align: left;\\n            padding: 12px;\\n            font-family: 'Prompt', sans"
+
+data: "-serif;\\n            font-size: 13px;\\n        }\\n        td {\\n            padding"
+
+data: ": 10px 12px;\\n            border-bottom: 1px solid #e5e"
+
+data: "7eb;\\n            font-size: 14px;\\n        }\\n        tr:nth-child("
+
+data: "even) { background: var(--vcc-light-grey); }\\n        .footer-line {\\n            margin"
+
+data: "-top: auto;\\n            padding-top: 12px;\\n            border-top: 1"
+
+data: "px solid #e5e7eb;\\n            font-size: 10px;\\n            color:"
+
+data: " #9ca3af;\\n            text-align: center;\\n        }\\n        .print-btn {\\n            position: fixed"
+
+data: ";\\n            bottom: 24px;\\n            right: 24px;\\n            background: var(--v"
+
+data: "cc-light-green);\\n            color: var(--vcc-deep-green);\\n            font-family"
+
+data: ": 'Prompt', sans-serif;\\n            font-weight: 600;\\n            padding: "
+
+data: "12px 24px;\\n            border: none;\\n            cursor: pointer;\\n            z-index: 10"
+
+data: "0;\\n            box-shadow: 0 4px 6px rgba(0,0,0,0.1);\\n"
+
+data: "        }\\n        @media print {\\n            body, .sheets { background: none; margin: 0; padding:"
+
+data: " 0; gap: 0; }\\n            .sheet { box-shadow: none; margin: 0"
+
+data: "; break-after: page; }\\n            .sheet:last-child { break-after: auto; }\\n            "
+
+data: ".no-print { display: none !important; }\\n            * { -webkit-print-color-adjust"
+
+data: ": exact; print-color-adjust: exact; }\\n        }\\n    </style>\\n</head>\\n<body>\\n"
+
+data: "    <button class=\\\"no-print print-btn\\\" id=\\\"print-button\\\">PRINT PROPOSAL</button>\\n\\"
+
+data: "n    <main class=\\\"sheets\\\">\\n        <!-- PAGE 1 -->\\n        <div class=\\\"sheet\\\""
+
+data: " id=\\\"page-1\\\">\\n            <img src=\\\"http://localhost:3011/local-files/files/1"
+
+data: "/40b921ad-a5cd-444b-a8c3-f64"
+
+data: "fc093e28d_logo.png\\\" alt=\\\"VCC Logo\\\" style=\\\"height: 48px;"
+
+data: " width: auto; align-self: flex-start;\\\">\\n            \\n            <div class=\\\"mt-12"
+
+data: " mb-8\\\">\\n                <p class=\\\"text-sm font-bold text-gray-500 mb"
+
+data: "-1 tracking-widest uppercase\\\">Training Proposal</p>\\n                <h1 class=\\\"text-5xl leading-tight"
+
+data: "\\\">Workplace Communication for Team Leads</h1>\\n                <div class=\\\"h-2 w-24 bg-[#"
+
+data: "ADF979] mt-4\\\"></div>\\n            </div>\\n\\n            <div class=\\\"grid"
+
+data: " grid-cols-2 gap-12 mb-12\\\">\\n                <div>\\n                    <h2 class"
+
+data: "=\\\"text-xl mb-4 underline decoration-[#ADF979] decoration-4 underline-offset-8"
+
+data: "\\\">Objectives</h2>\\n                    <ul class=\\\"space-y-3 text-sm\\\">\\n                        <li class=\\\"flex gap-"
+
+data: "2\\\"><span class=\\\"text-[#ADF979] font-bold\\\">•</span> Standardize instruction delivery across Fraser"
+
+data: " Delta Foods production lines.</li>\\n                        <li class=\\\"flex gap-2\\\"><span class=\\\"text-[#"
+
+data: "ADF979] font-bold\\\">•</span> Equip 18 team leads with conflict de-escalation tools."
+
+data: "</li>\\n                        <li class=\\\"flex gap-2\\\"><span class=\\\"text-[#ADF979"
+
+data: "] font-bold\\\">•</span> Professionalize internal written reporting and team updates.</li>\\n                        <li class=\\\"flex gap-"
+
+data: "2\\\"><span class=\\\"text-[#ADF979] font-bold\\\">•</span> Improve the efficiency and"
+
+data: " engagement of daily team huddles.</li>\\n                    </ul>\\n                </div>\\n                <div class=\\\"bg-[#"
+
+data: "F7F8F8] p-6\\\">\\n                    <h3 class=\\\"text-sm font-bold mb-2\\\">"
+
+data: "Prepared For:</h3>\\n                    <p class=\\\"font-bold text-lg\\\">Fraser Delta Foods</p>\\n                    "
+
+data: "<p class=\\\"text-sm mt-4 italic\\\">\\\"Practical, accessible training aligned with real workplace challenges.\\\"</p>\\n                </div>"
+
+data: "\\n            </div>\\n\\n            <div class=\\\"mt-8\\\">\\n                <h2 class=\\\""
+
+data: "text-xl mb-6 underline decoration-[#ADF979] decoration-4 underline-offset-8\\\">Current"
+
+data: " Baseline: Pre-Program Self-Rating</h2>\\n                <p class=\\\"text-sm mb-8\\\">Average self-assessment score"
+
+data: " from 18 team leads (Out of 5.0)</p>\\n                \\n                <div class=\\\"space"
+
+data: "-y-6\\\">\\n                    <div class=\\\"vcc-bar-container\\\">\\n                        <div class=\\\""
+
+data: "vcc-bar-label\\\">Giving clear instructions</div>\\n                        <div class=\\\"vcc-bar-track"
+
+data: "\\\"><div class=\\\"vcc-bar-fill\\\" style=\\\"width: 54%\\\"></div><div class=\\\"vcc"
+
+data: "-bar-value\\\">2.7</div></div>\\n                    </div>\\n                    <div class=\\\"vcc-"
+
+data: "bar-container\\\">\\n                        <div class=\\\"vcc-bar-label\\\">Handling disagreement</div>\\n                        <"
+
+data: "div class=\\\"vcc-bar-track\\\"><div class=\\\"vcc-bar-fill\\\" style=\\\"width"
+
+data: ": 44%\\\"></div><div class=\\\"vcc-bar-value\\\">2.2</div></div>\\"
+
+data: "n                    </div>\\n                    <div class=\\\"vcc-bar-container\\\">\\n                        <div class=\\\"v"
+
+data: "cc-bar-label\\\">Written updates</div>\\n                        <div class=\\\"vcc-bar-track\\\"><"
+
+data: "div class=\\\"vcc-bar-fill\\\" style=\\\"width: 50%\\\"></div><div class=\\\""
+
+data: "vcc-bar-value\\\">2.5</div></div>\\n                    </div>\\n                    <div class=\\\"v"
+
+data: "cc-bar-container\\\">\\n                        <div class=\\\"vcc-bar-label\\\">Running a team huddle"
+
+data: "</div>\\n                        <div class=\\\"vcc-bar-track\\\"><div class=\\\"vcc-bar-"
+
+data: "fill\\\" style=\\\"width: 60%\\\"></div><div class=\\\"vcc-bar-value\\\">3"
+
+data: ".0</div></div>\\n                    </div>\\n                </div>\\n                \\n                <div class=\\\"mt-"
+
+data: "12 p-4 border-l-4 border-[#043D2B] bg-[#F7F8F8]"
+
+data: " text-sm italic\\\">\\n                    These ratings identify the specific communication gaps we will target through hands-on practice labs and peer"
+
+data: "-review sessions.\\n                </div>\\n            </div>\\n\\n            <div class=\\\"footer-line uppercase"
+
+data: " tracking-widest mt-auto\\\">\\n                Vancouver Community College | Page 1 of 2\\n            </div>\\n        </div>\\"
+
+data: "n\\n        <!-- PAGE 2 -->\\n        <div class=\\\"sheet\\\" id=\\\"page-2\\\">\\"
+
+data: "n            <img src=\\\"http://localhost:3011/local-files/files/1/40b92"
+
+data: "1ad-a5cd-444b-a8c3-f64fc093"
+
+data: "e28d_logo.png\\\" alt=\\\"VCC Logo\\\" style=\\\"height: 48px;"
+
+data: " width: auto; align-self: flex-start;\\\">\\n            \\n            <div class=\\\"mt-"
+
+data: "8 mb-8\\\">\\n                <h2 class=\\\"text-xl underline decoration-[#ADF979] decoration-4 underline"
+
+data: "-offset-8 mb-6\\\">Program Curriculum</h2>\\n                <table>\\n                    <thead>\\n                        <tr>\\n                            "
+
+data: "<th style=\\\"width: 15%\\\">WEEK</th>\\n                            <th style=\\\"width: 6"
+
+data: "0%\\\">MODULE TOPIC</th>\\n                            <th style=\\\"width: 25%\\\">MODE</th>\\n                        </tr>\\"
+
+data: "n                    </thead>\\n                    <tbody>\\n                        <tr><td>Week 1</td><td>Clear Instructions and Goal Setting</td><td>On-Site"
+
+data: "</td></tr>\\n                        <tr><td>Week 2</td><td>Active Listening in High-Stress Environments</td><td>On-Site</td></tr>\\n"
+
+data: "                        <tr><td>Week 3</td><td>Constructive Feedback Loops</td><td>Virtual</td></tr>\\n                        <tr><td>Week "
+
+data: "4</td><td>Handling Disagreement and De-escalation</td><td>On-Site</td></tr>\\n                        <tr><td>Week 5"
+
+data: "</td><td>Professional Written Updates and Reporting</td><td>Virtual</td></tr>\\n                        <tr><td>Week 6</td><td>Efficiency in"
+
+data: " Daily Team Huddles</td><td>On-Site</td></tr>\\n                        <tr><td>Week 7</td><td>Communication Practice"
+
+data: " Lab</td><td>Virtual</td></tr>\\n                        <tr><td>Week 8</td><td>Program Review and Leadership Next Steps</td><td>On-"
+
+data: "Site</td></tr>\\n                    </tbody>\\n                </table>\\n            </div>\\n\\n            <div class=\\\""
+
+data: "grid grid-cols-2 gap-8 mt-4\\\">\\n                <div class=\\\"bg-[#043D2B"
+
+data: "] text-white p-8\\\">\\n                    <h2 class=\\\"text-[#ADF979] text"
+
+data: "-lg mb-2\\\">Total Investment</h2>\\n                    <p class=\\\"text-4xl font-bold\\\">$14"
+
+data: ",400 <span class=\\\"text-sm font-normal\\\">CAD</span></p>\\n                    <p"
+
+data: " class=\\\"text-sm mt-4 opacity-80 underline\\\">Investment includes:</p>\\n                    <ul class=\\\"text-xs"
+
+data: " mt-2 space-y-1 opacity-80\\\">\\n                        <li>• 18 Total Participants (2 cohorts of 9)"
+
+data: "</li>\\n                        <li>• All materials and digital resources</li>\\n                        <li>• Professional instruction by VCC faculty</li>\\n                        <li>•"
+
+data: " Certificate of Completion for all leads</li>\\n                    </ul>\\n                </div>\\n                <div class=\\\"p-"
+
+data: "4 flex flex-col justify-center\\\">\\n                    <h3 class=\\\"text-deep-green font-bold text"
+
+data: "-sm mb-4\\\">PROGRAM SCHEDULE</h3>\\n                    <p class=\\\"text-sm\\\"><strong>Start Date:</strong> April"
+
+data: " 6, 2027</p>\\n                    <p class=\\\"text-sm\\\"><strong>Duration:"
+
+data: "</strong> 8 Consecutive Weeks</p>\\n                    <p class=\\\"text-sm\\\"><strong>Frequency:</strong> (1) 3-hour"
+
+data: " session per week</p>\\n                </div>\\n            </div>\\n\\n            <div class=\\\"mt-"
+
+data: "12\\\">\\n                <h2 class=\\\"text-xl underline decoration-[#ADF979] decoration-4 underline"
+
+data: "-offset-8 mb-6\\\">Next Steps</h2>\\n                <div class=\\\"grid grid-cols-3 gap-4"
+
+data: "\\\">\\n                    <div class=\\\"border p-4\\\">\\n                        <div class=\\\"text-[#043D2B"
+
+data: "] font-bold text-2xl mb-2\\\">01</div>\\n                        <p class=\\\"text-xs\\\">Confirm participant"
+
+data: " names and cohort assignments by March 15.</p>\\n                    </div>\\n                    <div class=\\\"border p-4"
+
+data: "\\\">\\n                        <div class=\\\"text-[#043D2B] font-bold text-2xl mb"
+
+data: "-2\\\">02</div>\\n                        <p class=\\\"text-xs\\\">Logistical walk-through for on-site sessions"
+
+data: " at Fraser Delta HQ.</p>\\n                    </div>\\n                    <div class=\\\"border p-4\\\">\\n                        <div class=\\\""
+
+data: "text-[#043D2B] font-bold text-2xl mb-2\\\">03</div>\\"
+
+data: "n                        <p class=\\\"text-xs\\\">Onboarding emails sent to all 18 team lead participants.</p>\\n                    "
+
+data: "</div>\\n                </div>\\n            </div>\\n\\n            <div class=\\\"mt-auto\\\">\\n                <div class=\\\""
+
+data: "bg-[#F7F8F8] p-4 text-center text-xs text-[#3A4150] font"
+
+data: "-bold italic\\\">\\n                    Practical, accessible training aligned with real workplace challenges.\\n                </div>\\n                <div class=\\\""
+
+data: "footer-line uppercase tracking-widest mt-4\\\">\\n                    Sample prepared with fictional data | Page 2 of 2\\"
+
+data: "n                </div>\\n            </div>\\n        </div>\\n    </main>\\n\\n    <script>\\"
+
+data: "n        document.getElementById('print-button').addEventListener('click', () => window.print());\\n    </script>\\n</body>\\"
+
+data: "n</html>\", \"edits\": [], \"final_message\": \"I have created the 2-page Training Proposal for Vancouver"
+
+data: " Community College and Fraser Delta Foods. \\n\\nKey features:\\n- **Page 1**: Includes the V"
+
+data: "CC branding, program objectives, and a professional bar chart visualizing the pre-program self-rating scores for the 18 team leads.\\n"
+
+data: "- **Page 2**: Details the 8-week curriculum (blended delivery), investment summary, and program schedule.\\n"
+
+data: "- **Design**: Uses the requested VCC color palette (#043D2B and #ADF97"
+
+data: "9), typography, and the provided logo.\\n- **Print-Ready**: Formatted for US Letter (8.5\\\""
+
+data: " x 11\\\") with a floating print button for easy PDF generation.\", \"remove\": false},\n  {\"message\": \""
+
+data: "All done\", \"project_name\": \"vcc_fraser_delta_proposal\", \"version\": 1"
+
+data: ", \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"I have"
+
+data: " created the 2-page Training Proposal for Vancouver Community College and Fraser Delta Foods. \\n\\nKey features:\\"
+
+: ping
+
+data: "n- **Page 1**: Includes the VCC branding, program objectives, and a professional bar chart visualizing the pre"
+
+data: "-program self-rating scores for the 18 team leads.\\n- **Page 2**: Details the "
+
+data: "8-week curriculum (blended delivery), investment summary, and program schedule.\\n- **Design**: Uses the requested"
+
+data: " VCC color palette (#043D2B and #ADF979), typography, and the provided"
+
+data: " logo.\\n- **Print-Ready**: Formatted for US Letter (8.5\\\" x 11\\\")"
+
+data: " with a floating print button for easy PDF generation.\", \"remove\": false}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"32","prompt":"Create a 2-page TRAINING PROPOSAL document (US Letter, 0.6in margins).\n\n=== BRAND ===\n- Look: VCC brand. Colors: #043D2B (deep green), #ADF979 (light green), #3A4150 (grey-blue text), #F7F8F8 (light grey background sections).\n- Fonts: 'Prompt' for headings, 'Noto Sans' for body.\n- Logo: 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' (48px tall).\n- Voice: Practical and clear: \"practical, accessible training aligned with real workplace challenges\".\n\n=== CONTENT ===\n- Page 1: Logo, Header \"TRAINING PROPOSAL\", Title \"Workplace Communication for Team Leads\", Program objectives. Include a bar chart showing pre-program self-ratings (Giving instructions 2.7, Handling disagreement 2.2, Written updates 2.5, Team huddles 3.0) using VCC colors.\n- Page 2: A table of the 8 modules with week and mode (Weeks 1-8; 5 on-site, 3 virtual). Investment section (Total CAD 14,400). Next steps. Footer with sample disclaimer.","model":"Cocktail","userPromptId":31,"datetime":"2026-12-02T20:28:03.881Z","output":{"tool":"document_writer_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/f7cff640-9cc4-4b88-b299-6859bf9046ed_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page PROGRAM PAGE for team leads at Fraser Delta Foods. \n\n=== BRAND ===\n- Look: VCC style with deep green blocks (#043D2B), bright light-green accents (#ADF979), square corners, white sections, and bold headings.\n- Fonts: 'Prompt' 600 (headings), 'Noto Sans' (body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' (48px tall, width auto, align-self: flex-start).\n- Components: Square light-green buttons with deep green text. Small grey footer line \"Sample prepared with fictional data\".\n\n=== CONTENT ===\n- Header: Logo, Nav (Modules, Schedule, Contact), Button \"Save your place\".\n- Hero: Deep green block with program name \"Workplace Communication for Team Leads\".\n- Stats: 3 cards showing '18 Team Leads', '8 Weeks', '2 Cohorts'.\n- Modules: 8 cards for the modules (Clear instructions, Listening, Feedback, Handling disagreement, Written updates, Team huddles, Practice lab, Review and next steps).\n- Schedule Info: Starts 6 April 2027. Blended delivery (5 on-site, 3 virtual).","project":"vcc_fraser_delta_training","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page TRAINING PROPOSAL document (US Letter, 0.6in margins).\n\n=== BRAND ===\n- Look: VCC brand. Colors: #043D2B (deep green), #ADF979 (light green), #3A4150 (grey-blue text), #F7F8F8 (light grey background sections).\n- Fonts: 'Prompt' for headings, 'Noto Sans' for body.\n- Logo: 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' (48px tall).\n- Voice: Practical and clear: \"practical, accessible training aligned with real workplace challenges\".\n\n=== CONTENT ===\n- Page 1: Logo, Header \"TRAINING PROPOSAL\", Title \"Workplace Communication for Team Leads\", Program objectives. Include a bar chart showing pre-program self-ratings (Giving instructions 2.7, Handling disagreement 2.2, Written updates 2.5, Team huddles 3.0) using VCC colors.\n- Page 2: A table of the 8 modules with week and mode (Weeks 1-8; 5 on-site, 3 virtual). Investment section (Total CAD 14,400). Next steps. Footer with sample disclaimer.","project":"vcc_fraser_delta_training","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide PROGRAM KICKOFF deck (16:9 ratio).\n\n=== BRAND ===\n- Look: VCC brand. Deep green (#043D2B) backgrounds for key slides, white sections, light green (#ADF979) accents.\n- Logo: 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' on every slide (48px tall).\n\n=== SLIDES ===\n1. Cover: Deep green background, logo on a white badge, title \"Workplace Communication for Team Leads\".\n2. Where we are today: Self-rating chart (Instructions 2.7, Disagreement 2.2, Updates 2.5, Huddles 3.0).\n3. The Eight Modules: Grid layout of the 8 training topics.\n4. How it runs: Details on the 2 cohorts of 9 and the blended schedule (8 weeks starting April 6).\n5. What to bring and next steps.\n6. Closing: Feature the voice line: \"practical, accessible training aligned with real workplace challenges\".","project":"vcc_fraser_delta_training","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":31,"interactionId":125,"_toolMetadata":{"durationMs":15285,"modelVersion":"gemini-3-flash-preview","responseId":"Un8Qa63QNfeu5NoPpp2OgQE","promptTokenCount":8071,"candidatesTokenCount":4420,"totalTokenCount":12491,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":89,"type":"documents","project":"vcc_fraser_delta_training","version":1,"entry":"training_proposal.html","files":["training_proposal.html"],"chatId":32,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T20:28:19.275Z","updatedAt":"2026-12-02T20:28:19.275Z"}}
+
+event: end
+data: {}
+

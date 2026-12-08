@@ -1,0 +1,164 @@
+{
+  "company_slug": "the-governance360-innovations-corp",
+  "extracted_at": "2026-12-01T13:29:39.346Z",
+  "url": "https://thegovernance360.ca (bot-protected; design from Wayback 2026-08-12)",
+  "title": "Governance 360 | Board Governance, Compliance & Corporate Secretarial Services Canada",
+  "site_name": "Governance 360",
+  "description": "Governance 360 advises boards, founders, charities, not-for-profits, foreign subsidiaries, and regulated entities on governance, compliance, corporate secretarial work, board effectiveness, and Imagine Canada accreditation support.",
+  "logo": {
+    "file": "logo_wordmark.png",
+    "png": "logo_wordmark.png",
+    "onsite": "logo_wordmark.png",
+    "kind": "img",
+    "text": "Governance 360",
+    "source": "phone screenshot supplied by Mohamed (2026-12-01), background removed",
+    "on_dark_background": false
+  },
+  "og_image": "https://thegovernance360.ca/og-image.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://thegovernance360.ca/favicon.svg"
+    },
+    {
+      "rel": "shortcut icon",
+      "sizes": "",
+      "href": "https://thegovernance360.ca/favicon.svg"
+    }
+  ],
+  "palette": {
+    "background": "#fafbfc",
+    "text": "#6b7280",
+    "heading": "#243651",
+    "primary": "#c76a3d",
+    "secondary": "#243651",
+    "button": "#c76a3d",
+    "link": "#243651",
+    "darkSurface": null,
+    "allAccents": [
+      "#c76a3d",
+      "#243651"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Inter",
+    "body": "Inter",
+    "stacks": {
+      "body": "Inter, system-ui, -apple-system, sans-serif",
+      "loaded": [
+        "Inter"
+      ],
+      "h1": "Inter, system-ui, -apple-system, sans-serif",
+      "h2": "Inter, system-ui, -apple-system, sans-serif",
+      "nav": "Inter, system-ui, -apple-system, sans-serif",
+      "button": "Inter, system-ui, -apple-system, sans-serif"
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    ]
+  },
+  "button_radius": "8px",
+  "copy": {
+    "h1": [
+      "Strong governance today. Navigating tomorrow."
+    ],
+    "h2": [
+      "Integrated governance. One connected system.",
+      "Board minute-taking, drafted by governance professionals.",
+      "Governance isn't a document. It's a system.",
+      "We work where governance matters most.",
+      "An introduction to how we work.",
+      "Governance, plainly spoken.",
+      "Long-form thinking on governance, plainly written.",
+      "Field notes from the governance frontline."
+    ],
+    "nav": [
+      "Services",
+      "Approach",
+      "Who we serve",
+      "About",
+      "Podcast",
+      "Insights",
+      "Let's talk →"
+    ],
+    "buttons": [
+      "Let's talk →",
+      "Speak with an expert →",
+      "Explore services",
+      "— 01 Founder-led & Growth-Stage",
+      "— 02 Not-for-Profits & Charities",
+      "— 03 Foreign Subsidiaries",
+      "— 04 Regulated & Listed Entities",
+      "Subscribe"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#fafbfc",
+      "weight": 5423,
+      "roles": [
+        "background",
+        "link",
+        "page"
+      ]
+    },
+    {
+      "hex": "#c76a3d",
+      "weight": 839,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#243651",
+      "weight": 725,
+      "roles": [
+        "link",
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#f1efeb",
+      "weight": 122,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#6b7280",
+      "weight": 118,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#e5e7eb",
+      "weight": 8,
+      "roles": [
+        "border"
+      ]
+    },
+    {
+      "hex": "#eef0f4",
+      "weight": 4,
+      "roles": [
+        "border"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 3,
+      "roles": [
+        "background"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "grid_slides": "1,2,5",
+  "display_name": "Governance 360"
+}

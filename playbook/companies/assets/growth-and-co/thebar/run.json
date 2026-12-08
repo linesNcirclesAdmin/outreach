@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "14",
+  "userPromptId": 13,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/d600d168-ed41-49e0-849f-fe462170c7f7_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a high-quality one-page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\n\n- BRAND: Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD, light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 (headlines), 'Lora' 400 (serif body).\n- LOGO: Include the logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) in the header and footer.\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub' (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to the campaign'.\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow.' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 780,000 raised of CAD 1,200,000', a thick lime green progress bar at 65%, and '412 donors · 9 leadership gifts'.\n- IMPACT SECTION: Row of three light-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600 food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,000), Cold storage room (CAD 100,000), Teaching station (CAD 25,000), Community table (CAD 5,000), Brick (CAD 500).\n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'.",
+            "project": "maplewood_fundraising_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.",
+            "project": "maplewood_fundraising_kit",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.",
+            "project": "maplewood_fundraising_kit",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "maplewood_fundraising_kit",
+  "results": [
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "fundraising_plan_deck.html"
+      ],
+      "creation": {
+        "id": 36,
+        "project": "maplewood_fundraising_kit",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 37,
+        "project": "maplewood_fundraising_kit",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "case_for_support.html"
+      ],
+      "creation": {
+        "id": 38,
+        "project": "maplewood_fundraising_kit",
+        "version": 1,
+        "type": "documents"
+      }
+    }
+  ],
+  "seconds": 49
+}

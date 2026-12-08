@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "30",
+  "userPromptId": 29,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/d0932ff1-97cf-4271-a232-7ac569ce2c72_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page PEOPLE ROADMAP website for 'Brightwater Software' in the Castle HR brand. \n- Brand: Clean white look, light grey #F5F5F5 bands, 6px corners. Colors: blue #0061B5, orange #E45126, light orange #F2A27F, text grey #5F5F5F. Fonts: 'Merriweather' (headings), 'Lato' (body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' (36px tall) in a white header. \n- Layout: Nav (Roadmap, Targets, Team), Button 'Talk to an HR expert'. Hero: 'People systems that scale with Brightwater'. \n- Data: Show 3 stat cards (Turnover: 19% today vs 10% target; Time to Hire: 58 days today vs 35 target; 1-on-1s: 3/7 today vs 7/7 target). \n- Roadmap Section: 4 cards for Q1 (Hiring scorecards/onboarding), Q2 (Manager coaching), Q3 (Performance reviews), Q4 (Comp bands). \n- Voice: Direct, founder-friendly. Include footer 'Sample prepared with fictional data'. Desktop-first 1440px, Tailwind CSS.",
+            "project": "brightwater_people_systems",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready 'PEOPLE SYSTEMS REVIEW' document for 'Brightwater Software'. US Letter portrait, 0.6in margins.\n- Brand: Castle HR style. Colors: blue #0061B5, orange #E45126. Fonts: 'Merriweather' (headings), 'Lato' (body).\n- Logo: 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' on page 1 header.\n- Page 1: Title 'PEOPLE SYSTEMS REVIEW'. Key stats: 19% turnover, 58 day hire time, 3/7 manager 1-on-1s. Bar chart of 5 scores (Hiring 2.4, Onboarding 2.1, Manager coaching 2.0, Performance reviews 2.6, Policies 3.4). Use HTML/CSS bars.\n- Page 2: Targets table (Today vs Target). Quarterly Roadmap (Q1-Q4). Footer: 'Sample prepared with fictional data'. \n- Voice: 'Senior Expert, Not a Junior Hire'. No lorem ipsum.",
+            "project": "brightwater_people_systems",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide 'QUARTERLY PEOPLE REVIEW' presentation for Brightwater Software. 16:9 format.\n- Brand: Castle HR (Blue #0061B5, Orange #E45126). Fonts: 'Merriweather' and 'Lato'. \n- Logo: 'http://localhost:3011/local-files/files/1/a38004b1-35c6-492a-875f-3e1b2096ecef_logo.png' on every slide (on white badge if background is dark).\n- Slide 1: Cover - 'Quarterly People Review' for Brightwater Software.\n- Slide 2: Big '19%' Turnover stat with 10% target.\n- Slide 3: Five scores chart (Hiring 2.4, Onboarding 2.1, Coaching 2.0, Reviews 2.6, Policies 3.4) using plain HTML/CSS bars.\n- Slide 4: Today vs Target table (Hire time 58 vs 35; 1-on-1s 3/7 vs 7/7).\n- Slide 5: Roadmap (Q1-Q4 steps).\n- Slide 6: Closing - 'Senior Expert, Not a Junior Hire'. \n- Voice: Direct, founder-friendly. Footer 'Sample prepared with fictional data' on all slides.",
+            "project": "brightwater_people_systems",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "brightwater_people_systems",
+  "results": [
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "people_systems_review.html"
+      ],
+      "creation": {
+        "id": 83,
+        "project": "brightwater_people_systems",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 84,
+        "project": "brightwater_people_systems",
+        "version": 1,
+        "type": "websites"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "quarterly_people_review.html"
+      ],
+      "creation": {
+        "id": 85,
+        "project": "brightwater_people_systems",
+        "version": 1,
+        "type": "presentations"
+      }
+    }
+  ],
+  "seconds": 37
+}

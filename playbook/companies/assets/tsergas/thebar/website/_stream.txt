@@ -1,0 +1,329 @@
+data: {"interaction_started":108}
+
+data: "[\n  {\n    "
+
+data: "\"message\": \"Setting up the TSERGAS brand design system and Montserrat typography.\",\n    \"project_name\": \"map"
+
+data: "le_harbour_fractional_hr\",\n    \"version\": 1,\n    \"file_name"
+
+data: "\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Developing the high-performance hero section with the TSERGAS voice line.\",\n    \"project_name\": \"maple_harbour_fractional_hr\",\n    \"version\": "
+
+data: "1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Building the clinic audit stats"
+
+data: " and voluntary turnover comparison cards.\",\n    \"project_name\": \"maple_harbour_fractional_hr\",\n    \""
+
+data: "version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits"
+
+data: "\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Structuring the 6-month fractional"
+
+data: " HR roadmap and rate panels.\",\n    \"project_name\": \"maple_harbour_fractional_hr"
+
+data: "\",\n    \"version\": 1,\n    \"file_name\": \"index.html\",\n    \"code\": \"<!DOCTYPE"
+
+data: " html>\\n<html lang=\\\"en\\\">\\n<head>\\n    <meta charset=\\\"UTF-8\\\">\\n    <"
+
+data: "meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n    <"
+
+data: "title>Fractional HR Support | Maple Harbour Veterinary Group</title>\\n    <meta name=\\\"description\\\" content=\\\""
+
+data: "Specialized Fractional HR Support by TSERGAS Human Capital for Maple Harbour Veterinary Group.\\\">\\n    <script src=\\\""
+
+data: "https://cdn.tailwindcss.com\\\"></script>\\n    <link href=\\\"https://fonts.googleapis.com/css"
+
+data: "2?family=Montserrat:wght@400;500;700;800&display=swap"
+
+data: "\\\" rel=\\\"stylesheet\\\">\\n    <style>\\n        body {\\n            font-family: 'Montserrat', sans-serif;\\n"
+
+data: "            color: #000000;\\n            background-color: #FFFFFF;\\n        }\\n"
+
+data: "        .brand-crimson { color: #C8102E; }\\n        .bg-brand"
+
+data: "-crimson { background-color: #C8102E; }\\n        .brand-grey {"
+
+data: " color: #68717D; }\\n        .bg-brand-light-grey { background-"
+
+data: "color: #F4F6F8; }\\n        .heading-crimson {\\n            color: #C810"
+
+data: "2E;\\n            text-transform: uppercase;\\n            letter-spacing: 0.1em;\\n"
+
+data: "            font-weight: 800;\\n        }\\n        .rounded-brand {\\n            border-radius"
+
+data: ": 6px;\\n        }\\n        .btn-crimson {\\n            background-color: #C8"
+
+data: "102E;\\n            color: #FFFFFF;\\n            padding: 12px 24px;\\n            border"
+
+data: "-radius: 6px;\\n            font-weight: 700;\\n            text-transform:"
+
+data: " uppercase;\\n            letter-spacing: 0.05em;\\n            transition: background-color 0.3s ease;\\"
+
+data: "n        }\\n        .btn-crimson:hover {\\n            background-color: #A00D"
+
+data: "25;\\n        }\\n        .logo-img {\\n            height: 44px;\\n            "
+
+data: "width: auto;\\n            align-self: flex-start;\\n        }\\n        .stat-card {\\n            background"
+
+data: ": #FFFFFF;\\n            border-radius: 6px;\\n            padding: 2rem;\\n            box-shadow"
+
+data: ": 0 4px 6px -1px rgba(0, 0, 0, 0"
+
+data: ".1);\\n        }\\n        .timeline-dot {\\n            width: 12px;\\n            height: 1"
+
+data: "2px;\\n            background-color: #C8102E;\\n            border-radius: "
+
+data: "50%;\\n            position: absolute;\\n            left: -6px;\\n            top: 24"
+
+data: "px;\\n        }\\n    </style>\\n</head>\\n<body class=\\\"antialiased\\\">\\n\\"
+
+data: "n    <!-- Header -->\\n    <header class=\\\"sticky top-0 z-50 bg-white border-b border-gray"
+
+data: "-100\\\">\\n        <div class=\\\"max-w-[1440px] mx-auto px-6"
+
+data: " lg:px-12 h-20 flex items-center justify-between\\\">\\n            <img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/693be9a4-62"
+
+data: "7a-43ad-be3f-26d87dbf8cad_logo.png\\\" alt"
+
+data: "=\\\"TSERGAS Logo\\\" class=\\\"logo-img\\\">\\n            <nav class=\\\"hidden md:flex items-center space-x-"
+
+data: "10\\\">\\n                <a href=\\\"#support\\\" class=\\\"text-sm font-bold uppercase tracking-wid"
+
+data: "est hover:text-[#C8102E]\\\">Support</a>\\n                <a href=\\\"#plan\\\" class=\\\"text-"
+
+data: "sm font-bold uppercase tracking-widest hover:text-[#C8102E]\\\">Plan</a>\\"
+
+data: "n                <a href=\\\"#rates\\\" class=\\\"text-sm font-bold uppercase tracking-widest hover:"
+
+data: "text-[#C8102E]\\\">Rates</a>\\n                <button class=\\\"btn-crimson text"
+
+data: "-sm\\\">Book a consultation</button>\\n            </nav>\\n        </div>\\n    </header>\\n"
+
+data: "\\n    <!-- Hero Section -->\\n    <section class=\\\"bg-brand-light-grey py-2"
+
+data: "0 lg:py-32\\\">\\n        <div class=\\\"max-w-[1440px]"
+
+data: " mx-auto px-6 lg:px-12\\\">\\n            <div class=\\\"max-w-4"
+
+data: "xl\\\">\\n                <h1 class=\\\"text-4xl lg:text-6xl font-extrabold leading"
+
+data: "-tight mb-8\\\">\\n                    People are complicated. <br/>\\n                    <span class=\\\"brand-crimson\\\">"
+
+data: "Your HR support doesn't have to be.</span>\\n                </h1>\\n                <p class=\\\"brand-grey text-xl lg"
+
+data: ":text-2xl leading-relaxed mb-10\\\">\\n                    Dedicated fractional HR expertise for Maple Harbour Veterinary Group."
+
+data: " Professional management for your 45-person team across all three clinics.\\n                </p>\\n                <div class=\\\"flex space"
+
+data: "-x-4\\\">\\n                    <a href=\\\"#support\\\" class=\\\"btn-crimson inline-block\\\">Explore"
+
+data: " Support</a>\\n                </div>\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!--"
+
+data: " Stats Section -->\\n    <section class=\\\"py-20 bg-white\\\">\\n        <div class=\\\"max-w"
+
+data: "-[1440px] mx-auto px-6 lg:px-12\\\">\\n            <div"
+
+data: " class=\\\"grid grid-cols-1 md:grid-cols-3 gap-8\\\">\\n                <div class"
+
+data: "=\\\"stat-card border-t-4 border-[#C8102E]\\\">\\n                    <p class=\\\"text-sm"
+
+data: " font-bold uppercase tracking-widest brand-grey mb-2\\\">Current Audit Score</p>\\n                    <h"
+
+data: "3 class=\\\"text-5xl font-extrabold\\\">2.8<span class=\\\"text-xl text"
+
+data: "-gray-400\\\">/5.0</span></h3>\\n                    <p class=\\\"mt-4 text"
+
+data: "-sm brand-grey leading-relaxed\\\">Overall health of policies, documentation, and compliance processes.</p>\\n                </div>"
+
+data: "\\n                <div class=\\\"stat-card border-t-4 border-black\\\">\\n                    <p class=\\\"text-sm font"
+
+data: "-bold uppercase tracking-widest brand-grey mb-2\\\">Voluntary Turnover</p>\\n                    <h"
+
+data: "3 class=\\\"text-5xl font-extrabold brand-crimson\\\">21%</h3>\\n                    <"
+
+data: "p class=\\\"mt-4 text-sm brand-grey leading-relaxed\\\">Annualized turnover rate for the last fiscal year across"
+
+data: " all locations.</p>\\n                </div>\\n                <div class=\\\"stat-card border-t-4 border"
+
+data: "-[#C8102E]\\\">\\n                    <p class=\\\"text-sm font-bold uppercase tracking-"
+
+data: "widest brand-grey mb-2\\\">Retention Target</p>\\n                    <h3 class=\\\"text-5"
+
+data: "xl font-extrabold\\\">12%</h3>\\n                    <p class=\\\"mt-4 text-sm brand"
+
+data: "-grey leading-relaxed\\\">Strategic goal for staff retention by the end of 2027.</p>\\n                </div>\\"
+
+data: "n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- What is Included -->\\n    <section id"
+
+data: "=\\\"support\\\" class=\\\"py-24 bg-brand-light-grey\\\">\\n        <div class=\\\"max-w-["
+
+data: "1440px] mx-auto px-6 lg:px-12\\\">\\n            <div class"
+
+data: "=\\\"flex flex-col lg:flex-row gap-16\\\">\\n                <div class=\\\"lg:w-1/3"
+
+data: "\\\">\\n                    <h2 class=\\\"heading-crimson text-3xl mb-6\\\">What is Included</h2>\\n                    "
+
+data: "<div class=\\\"h-1 w-20 bg-black mb-8\\\"></div>\\n                    <p class=\\\""
+
+data: "brand-grey leading-relaxed mb-8\\\">\\n                        Our fractional model provides the high-level expertise of an HR Director without the full"
+
+data: "-time overhead, tailored specifically for veterinary practices.\\n                    </p>\\n                </div>\\n                <div class=\\\"lg"
+
+data: ":w-2/3 grid grid-cols-1 md:grid-cols-2 gap-10\\\">\\n                    <div"
+
+data: " class=\\\"bg-white p-8 rounded-brand shadow-sm\\\">\\n                        <h4 class=\\\"font-bold text"
+
+data: "-lg mb-4 uppercase tracking-wider\\\">12 Hours Support</h4>\\n                        <p class=\\\"brand-grey text-sm leading"
+
+data: "-relaxed\\\">Monthly dedicated time for leadership advisory, employee relations, and strategic planning.</p>\\n                    </div>\\n                    <div class"
+
+data: "=\\\"bg-white p-8 rounded-brand shadow-sm\\\">\\n                        <h4 class=\\\"font-bold"
+
+data: " text-lg mb-4 uppercase tracking-wider\\\">Compliance & Risk</h4>\\n                        <p class=\\\"brand-grey text"
+
+data: "-sm leading-relaxed\\\">Ongoing auditing of the 18 core policies to ensure no clinic falls behind regulatory standards.</p>\\n                    "
+
+data: "</div>\\n                    <div class=\\\"bg-white p-8 rounded-brand shadow-sm\\\">\\n                        <"
+
+data: "h4 class=\\\"font-bold text-lg mb-4 uppercase tracking-wider\\\">Performance Culture</h4>\\n                        <p"
+
+data: " class=\\\"brand-grey text-sm leading-relaxed\\\">Design and launch of structured performance check-ins to replace informal"
+
+data: " processes.</p>\\n                    </div>\\n                    <div class=\\\"bg-white p-8 rounded-brand shadow"
+
+data: "-sm\\\">\\n                        <h4 class=\\\"font-bold text-lg mb-4 uppercase tracking-wider\\\">"
+
+: ping
+
+data: "Onboarding Systems</h4>\\n                        <p class=\\\"brand-grey text-sm leading-relaxed\\\">Standardizing the first"
+
+data: " 90 days to reduce early-stage turnover and improve clinical integration.</p>\\n                    </div>\\n                </div>\\n"
+
+data: "            </div>\\n        </div>\\n    </section>\\n\\n    <!-- 6-Month Plan -->\\"
+
+data: "n    <section id=\\\"plan\\\" class=\\\"py-24 bg-white\\\">\\n        <div class=\\\""
+
+data: "max-w-[1440px] mx-auto px-6 lg:px-12\\\">\\n"
+
+data: "            <h2 class=\\\"heading-crimson text-3xl mb-12 text-center\\\">The "
+
+data: "6-Month Roadmap</h2>\\n            <div class=\\\"max-w-4xl mx-auto space-y"
+
+data: "-0\\\">\\n                <!-- Month 1 -->\\n                <div class=\\\"relative pl-8 pb-12 border-l"
+
+data: "-2 border-gray-100\\\">\\n                    <div class=\\\"timeline-dot\\\"></div>\\n                    <h"
+
+data: "3 class=\\\"text-xl font-extrabold uppercase mb-2\\\">Month 1: Policy Infrastructure</h3>\\n                    <p"
+
+data: " class=\\\"brand-grey\\\">Complete update of all 18 core policies, addressing the 7 currently out of date to"
+
+data: " ensure legal compliance.</p>\\n                </div>\\n                <!-- Month 2 -->\\n                <div class=\\\"relative pl-"
+
+data: "8 pb-12 border-l-2 border-gray-100\\\">\\n                    <div class=\\\""
+
+data: "timeline-dot\\\"></div>\\n                    <h3 class=\\\"text-xl font-extrabold uppercase mb-"
+
+data: "2\\\">Month 2: Documentation Audit</h3>\\n                    <p class=\\\"brand-grey\\\">Remediating all"
+
+data: " 12 employee files missing signed agreements and standardizing digital record keeping.</p>\\n                </div>\\n                <!-- Month "
+
+data: "3 -->\\n                <div class=\\\"relative pl-8 pb-12 border-l-2 border-"
+
+data: "gray-100\\\">\\n                    <div class=\\\"timeline-dot\\\"></div>\\n                    <h3 class"
+
+data: "=\\\"text-xl font-extrabold uppercase mb-2\\\">Month 3: Performance Launch</h3>\\n                    "
+
+data: "<p class=\\\"brand-grey\\\">Implementation of written performance management frameworks and clinic-wide manager training.</p>\\n                "
+
+data: "</div>\\n                <!-- Month 6 -->\\n                <div class=\\\"relative pl-8\\\">\\n                    <"
+
+data: "div class=\\\"timeline-dot\\\"></div>\\n                    <h3 class=\\\"text-xl font-extrabold"
+
+data: " uppercase mb-2\\\">Month 6: Strategic Review</h3>\\n                    <p class=\\\"brand-grey\\\">Full"
+
+data: " progress audit and turnover analysis to verify we are on track for the 12% retention target.</p>\\n                "
+
+data: "</div>\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Rate Panel -->\\"
+
+data: "n    <section id=\\\"rates\\\" class=\\\"py-24 bg-black text-white\\\">\\n        <"
+
+data: "div class=\\\"max-w-[1440px] mx-auto px-6 lg:px-1"
+
+data: "2 text-center\\\">\\n            <h2 class=\\\"text-sm font-bold uppercase tracking-[0.3em] text"
+
+data: "-[#C8102E] mb-6\\\">Investment</h2>\\n            <div class=\\\"max-w-2"
+
+data: "xl mx-auto bg-white text-black p-12 rounded-brand\\\">\\n                <p class=\\\"text-"
+
+data: "lg font-bold uppercase mb-4\\\">Fractional HR Support Plan</p>\\n                <div class=\\\"flex items"
+
+data: "-center justify-center mb-6\\\">\\n                    <span class=\\\"text-2xl font-bold mr-2\\\">CAD"
+
+data: "</span>\\n                    <span class=\\\"text-6xl font-extrabold\\\">2,400</span>\\n                    "
+
+data: "<span class=\\\"text-xl brand-grey ml-2 font-bold\\\">/ month</span>\\n                </div>\\n                <"
+
+data: "ul class=\\\"text-left space-y-4 mb-10\\\">\\n                    <li class=\\\"flex items-center space-"
+
+data: "x-3\\\">\\n                        <span class=\\\"w-5 h-5 bg-[#C8102E"
+
+data: "] flex items-center justify-center rounded-full text-white text-[10px]\\\">✓</span>\\n                        "
+
+data: "<span class=\\\"brand-grey\\\">12 Hours of Dedicated Consulting</span>\\n                    </li>\\n                    <li class=\\\"flex"
+
+data: " items-center space-x-3\\\">\\n                        <span class=\\\"w-5 h-5 bg-[#C"
+
+data: "8102E] flex items-center justify-center rounded-full text-white text-[10px"
+
+data: "]\\\">✓</span>\\n                        <span class=\\\"brand-grey\\\">Unlimited Policy Hotline Access</span>\\n                    </li>"
+
+data: "\\n                    <li class=\\\"flex items-center space-x-3\\\">\\n                        <span class=\\\"w"
+
+data: "-5 h-5 bg-[#C8102E] flex items-center justify-center rounded-full"
+
+data: " text-white text-[10px]\\\">✓</span>\\n                        <span class=\\\"brand-grey\\\">Monthly"
+
+data: " Compliance Reporting</span>\\n                    </li>\\n                </ul>\\n                <button class=\\\"btn-crimson w-"
+
+data: "full\\\">Select This Plan</button>\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Footer -->"
+
+data: "\\n    <footer class=\\\"py-12 bg-white\\\">\\n        <div class=\\\"max-w"
+
+data: "-[1440px] mx-auto px-6 lg:px-12\\\">\\n            <div"
+
+data: " class=\\\"flex flex-col md:flex-row items-center justify-between border-t border-gray-"
+
+data: "100 pt-8\\\">\\n                <div class=\\\"mb-4 md:mb-0\\\">\\n                    <img src"
+
+data: "=\\\"http://localhost:3011/local-files/files/1/693be9a"
+
+data: "4-627a-43ad-be3f-26d87dbf8cad"
+
+data: "_logo.png\\\" alt=\\\"Logo\\\" class=\\\"h-8 w-auto grayscale opacity-50\\\">\\n                </div>\\n                "
+
+data: "<p class=\\\"text-xs text-gray-400 font-medium italic\\\">\\n                    Sample prepared with"
+
+data: " fictional data\\n                </p>\\n                <p class=\\\"text-xs brand-grey font-bold uppercase"
+
+data: " tracking-widest\\\">\\n                    © 2026 TSERGAS Human Capital\\n                </p>\\n            </div>\\n"
+
+data: "        </div>\\n    </footer>\\n\\n    <script>\\n        // Smooth scroll for nav links\\n        "
+
+data: "document.querySelectorAll('a[href^=\\\"#\\\"]').forEach(anchor => {\\n            anchor.addEventListener('click', function (e"
+
+data: ") {\\n                e.preventDefault();\\n                document.querySelector(this.getAttribute('href')).scrollIntoView({\\"
+
+data: "n                    behavior: 'smooth'\\n                });\\n            });\\n        });\\n    </script>\\"
+
+data: "n</body>\\n</html>\",\n    \"edits\": [],\n    \"final_message\": \"The fractional HR support website for Maple"
+
+data: " Harbour Veterinary Group is complete. It features the TSERGAS brand identity, including crimson accents, Montserrat typography, and the requested 6-month"
+
+data: " roadmap and rate panel.\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"28","prompt":"Create a one-page FRACTIONAL HR SUPPORT website for Maple Harbour Veterinary Group using TSERGAS Human Capital branding. \n\n=== BRAND ===\n- Colors: Crimson #C8102E, Black #000000, Grey #68717D, Light Grey #F4F6F8, White #FFFFFF.\n- Font: Montserrat (Google Fonts).\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height, width auto, only on white background).\n- Style: Uppercase crimson headings with letter spacing, 6px rounded corners, black blocks for accents.\n- Voice: \"People are complicated. Your HR support doesn't have to be.\"\n\n=== CONTENT ===\n- Header: White bg, logo, nav (Support, Plan, Rates), 'Book a consultation' button (Crimson).\n- Hero: Light grey bg, voice line as main headline.\n- Stats Section: Three cards showing: 2.8 Audit Score, 21% Voluntary Turnover, 12% Target Turnover.\n- Sections: 'What is Included' (12 hours/mo fractional support), '6-Month Plan' (Month 1: Policies, Month 2: Files, Month 3: Performance, Month 6: Review), 'Rate Panel' (CAD 2,400/month).\n- Footer: Small grey line \"Sample prepared with fictional data\".\n\n=== TECH ===\n- Desktop-first 1440px, Tailwind CSS, responsive.","model":"Cocktail","userPromptId":27,"datetime":"2026-12-02T19:59:24.516Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/7688c2bb-1901-4263-8e29-e7e69e5dbf27_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page FRACTIONAL HR SUPPORT website for Maple Harbour Veterinary Group using TSERGAS Human Capital branding. \n\n=== BRAND ===\n- Colors: Crimson #C8102E, Black #000000, Grey #68717D, Light Grey #F4F6F8, White #FFFFFF.\n- Font: Montserrat (Google Fonts).\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height, width auto, only on white background).\n- Style: Uppercase crimson headings with letter spacing, 6px rounded corners, black blocks for accents.\n- Voice: \"People are complicated. Your HR support doesn't have to be.\"\n\n=== CONTENT ===\n- Header: White bg, logo, nav (Support, Plan, Rates), 'Book a consultation' button (Crimson).\n- Hero: Light grey bg, voice line as main headline.\n- Stats Section: Three cards showing: 2.8 Audit Score, 21% Voluntary Turnover, 12% Target Turnover.\n- Sections: 'What is Included' (12 hours/mo fractional support), '6-Month Plan' (Month 1: Policies, Month 2: Files, Month 3: Performance, Month 6: Review), 'Rate Panel' (CAD 2,400/month).\n- Footer: Small grey line \"Sample prepared with fictional data\".\n\n=== TECH ===\n- Desktop-first 1440px, Tailwind CSS, responsive.","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page HR AUDIT SUMMARY document for Maple Harbour Veterinary Group. US Letter portrait, 0.6in margins.\n\n=== BRAND ===\n- TSERGAS Brand: Crimson #C8102E headings, Montserrat font, 6px corners.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' (44px height).\n\n=== PAGE 1 ===\n- Header: Logo left, 'HR AUDIT · SUMMARY' (Crimson, uppercase) right.\n- Content: Overall score box (2.8/5). \n- Chart: Horizontal bar chart of five scores: Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance management 2.5, Health and safety 4.1. Labels must be at least 170px wide. Axis 0 to 5.\n\n=== PAGE 2 ===\n- Content: Three Gaps: 7/18 policies out of date, 12 files missing agreements, no performance process. \n- Action Table: Month 1-6 plan.\n- Footer: \"Sample prepared with fictional data\".","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide PEOPLE PLAN presentation for Maple Harbour Veterinary Group (16:9 format).\n\n=== BRAND ===\n- TSERGAS Style: Montserrat, Crimson #C8102E, Black #000000.\n- Logo: Use 'http://localhost:3011/local-files/files/1/693be9a4-627a-43ad-be3f-26d87dbf8cad_logo.png' on every slide. On black slides, put logo on a white rounded badge.\n\n=== SLIDES ===\n1. Cover (Black): 'People Plan 2027' and 'Maple Harbour Veterinary Group'.\n2. Turnover: Giant '21%' turnover stat.\n3. Audit Chart: Bar chart of audit scores (Policies 2.3, Documentation 2.0, Onboarding 2.9, Performance 2.5, H&S 4.1). Axis 0-5. Labels must be clear and not clipped.\n4. Gaps: List of the 3 key gaps identified.\n5. Roadmap: 6-month implementation plan table.\n6. Closing: Logo and the line \"People are complicated. Your HR support doesn't have to be.\"\n\n=== TECH ===\n- Fit fully inside 16:9, generous margins, logo proportions must be natural (align-self: flex-start).","project":"maple_harbour_hr_launch","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":27,"interactionId":108,"_toolMetadata":{"durationMs":20635,"modelVersion":"gemini-3-flash-preview","responseId":"m3gQa8LdJe3W0_gPydGduQk","promptTokenCount":7333,"candidatesTokenCount":4097,"totalTokenCount":11430,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":80,"type":"websites","project":"maple_harbour_hr_launch","version":1,"entry":"index.html","files":["index.html"],"chatId":28,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T19:59:45.274Z","updatedAt":"2026-12-02T19:59:45.274Z"}}
+
+event: end
+data: {}
+

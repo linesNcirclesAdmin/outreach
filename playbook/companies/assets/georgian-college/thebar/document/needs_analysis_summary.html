@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Needs Analysis Summary - Northern Ridge Manufacturing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        body { margin: 0; background: #e5e7eb; font-family: 'Lato', sans-serif; color: #121212; }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { width: 215.9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; padding: 15.24mm; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+        
+        .primary-blue { color: #004B87; }
+        .bg-primary-blue { background-color: #004B87; }
+        .secondary-blue { color: #0067BA; }
+        .teal-heading { color: #005F70; }
+        .border-georgian { border-color: #004B87; }
+        .bg-light-grey { background-color: #F4F4F4; }
+
+        h1, h2, h3 { font-weight: 700; }
+        p, td, th { font-weight: 400; }
+
+        .header-rule { height: 3px; background-color: #004B87; margin-top: 8px; }
+        .footer { margin-top: auto; border-top: 1px solid #e5e7eb; padding-top: 8px; font-size: 9pt; color: #666; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        th { text-align: left; background-color: #F4F4F4; padding: 8px; font-size: 10pt; text-transform: uppercase; border-bottom: 2px solid #004B87; }
+        td { padding: 8px; border-bottom: 1px solid #e5e7eb; font-size: 10pt; }
+        .total-row { font-weight: 700; background-color: #f9f9f9; }
+
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        #print-button {
+            position: fixed; top: 20px; right: 20px; background: #004B87; color: white; padding: 10px 20px; border-radius: 8px; cursor: pointer; border: none; font-weight: 700; z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print" id="print-button">Print Report</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <div class="flex justify-between items-end">
+                <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+                <span class="teal-heading text-sm font-bold tracking-widest uppercase">Needs Analysis &middot; Summary</span>
+            </div>
+            <div class="header-rule mb-8"></div>
+
+            <section class="mb-8">
+                <h1 class="text-3xl teal-heading mb-1">Frontline Supervisor Leadership</h1>
+                <p class="text-xl secondary-blue">Northern Ridge Manufacturing &middot; Training needs analysis</p>
+            </section>
+
+            <div class="bg-primary-blue text-white p-6 rounded-lg mb-8">
+                <h2 class="text-lg mb-1 uppercase tracking-wide opacity-80">Recommendation</h2>
+                <p class="text-xl">A 6-module, 12-week program for 22 supervisors delivered in three cohorts, focusing on bridging critical competency gaps.</p>
+            </div>
+
+            <div class="grid grid-cols-4 gap-4 mb-10">
+                <div class="border-2 border-georgian p-4 rounded-lg text-center">
+                    <div class="text-2xl font-bold primary-blue">22</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Supervisors</div>
+                </div>
+                <div class="border-2 border-georgian p-4 rounded-lg text-center">
+                    <div class="text-2xl font-bold primary-blue">62%</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">No Prior Training</div>
+                </div>
+                <div class="border-2 border-georgian p-4 rounded-lg text-center">
+                    <div class="text-2xl font-bold primary-blue">85%</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Target Check</div>
+                </div>
+                <div class="border-2 border-georgian p-4 rounded-lg text-center">
+                    <div class="text-2xl font-bold primary-blue">$48k</div>
+                    <div class="text-xs uppercase font-bold text-gray-500">Total Invest</div>
+                </div>
+            </div>
+
+            <section>
+                <h3 class="text-lg teal-heading mb-4 border-l-4 border-georgian pl-3">Where the gaps are: Baseline Competency Ratings</h3>
+                <div style="height: 250px; position: relative;">
+                    <canvas id="gapChart"></canvas>
+                </div>
+                <p class="text-sm text-gray-500 mt-4 italic">* Ratings based on a 1-5 scale. Industry benchmark for frontline supervisors is typically 4.0.</p>
+            </section>
+
+            <footer class="footer flex justify-between">
+                <div>Georgian Corporate Training &middot; Barrie, Ontario</div>
+                <div class="italic">Sample prepared with fictional data</div>
+            </footer>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <div class="flex justify-between items-end">
+                <img src="http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png" alt="Georgian Logo" style="height: 40px; width: auto;">
+                <span class="teal-heading text-sm font-bold tracking-widest uppercase">Program Specification</span>
+            </div>
+            <div class="header-rule mb-8"></div>
+
+            <section class="mb-8">
+                <h3 class="text-lg teal-heading mb-2 border-l-4 border-georgian pl-3 uppercase tracking-tight">Program Design</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Module</th>
+                            <th>Focus Area</th>
+                            <th>Primary Outcome</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1. Leading a Team</td><td>Self-Awareness</td><td>Identify personal leadership style and impact.</td></tr>
+                        <tr><td>2. Giving Feedback</td><td>Performance</td><td>Deliver constructive feedback using the SBI model.</td></tr>
+                        <tr><td>3. Shift Handovers</td><td>Ops Continuity</td><td>Standardize communication to reduce shift errors.</td></tr>
+                        <tr><td>4. Coaching New Operators</td><td>Skills Transfer</td><td>Apply the 4-step coaching method for faster onboarding.</td></tr>
+                        <tr><td>5. Safety Conversations</td><td>Risk Mgmt</td><td>Master the art of the 'Stop & Correct' conversation.</td></tr>
+                        <tr><td>6. Measuring What You Lead</td><td>Data Literacy</td><td>Correlate supervisor activity with shift metrics.</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="mb-8">
+                <h3 class="text-lg teal-heading mb-2 border-l-4 border-georgian pl-3 uppercase tracking-tight">Investment Summary</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th class="text-right">Amount (CAD)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Curriculum Design & Customization</td><td class="text-right">$9,000.00</td></tr>
+                        <tr><td>Training Delivery & On-Floor Coaching</td><td class="text-right">$31,000.00</td></tr>
+                        <tr><td>Measurement & Evaluation Reporting</td><td class="text-right">$8,000.00</td></tr>
+                        <tr class="font-bold"><td>Total Program Investment</td><td class="text-right">$48,000.00</td></tr>
+                        <tr class="text-green-700"><td>Ontario-funded Training Grant (Estimated)</td><td class="text-right">($18,000.00)</td></tr>
+                        <tr class="total-row text-lg primary-blue"><td>Net Corporate Investment</td><td class="text-right">$30,000.00</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="mb-8">
+                <h3 class="text-lg teal-heading mb-2 border-l-4 border-georgian pl-3 uppercase tracking-tight">How we will measure it</h3>
+                <div class="space-y-3 mt-4">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-primary-blue text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 font-bold">1</div>
+                        <div><p class="font-bold">Pre & Post Competency Checks</p><p class="text-sm text-gray-600">Individual assessment of the 6 core skills before week 1 and after week 12.</p></div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-primary-blue text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 font-bold">2</div>
+                        <div><p class="font-bold">90-Day Manager Survey</p><p class="text-sm text-gray-600">Feedback from Department Managers on sustained behavioral changes in supervisors.</p></div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-primary-blue text-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 font-bold">3</div>
+                        <div><p class="font-bold">Shift Handover Error Log</p><p class="text-sm text-gray-600">Monitoring production data for reduction in handover-related downtime or errors.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer mt-auto flex justify-between">
+                <div>Georgian Corporate Training &middot; Your partner in custom training</div>
+                <div class="italic">Sample prepared with fictional data</div>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+
+        function initChart() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initChart, 100);
+                return;
+            }
+            
+            const ctx = document.getElementById('gapChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Giving Feedback', 'Shift Handovers', 'Coaching New Operators'],
+                    datasets: [{
+                        label: 'Current Rating (Avg)',
+                        data: [2.4, 2.7, 2.9],
+                        backgroundColor: '#004B87',
+                        borderRadius: 4,
+                        barThickness: 40
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        x: {
+                            min: 0,
+                            max: 5,
+                            grid: { display: false },
+                            ticks: { font: { family: 'Lato', size: 12 } }
+                        },
+                        y: {
+                            grid: { display: false },
+                            ticks: { font: { family: 'Lato', weight: 'bold', size: 14 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        initChart();
+    </script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+data: {"interaction_started":72}
+
+data: "[\n  {\""
+
+data: "message\": \"Setting up Reimar Group brand styles\", \"project_name\": \"financial_sustainability_plan\", \"version\": "
+
+data: "1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},"
+
+data: "\n  {\"message\": \"Designing the board presentation cover\", \"project_name\": \"financial_sustainability_plan\", \"version\":"
+
+data: " 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\""
+
+data: "},\n  {\"message\": \"Visualizing revenue risk and diversification charts\", \"project_name\": \"financial_sustainability_"
+
+data: "plan\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \""
+
+data: "final_message\": \"\"},\n  {\"message\": \"Mapping the Bridge Street Bakery sustainability roadmap\", \"project_name"
+
+data: "\": \"financial_sustainability_plan\", \"version\": 1, \"file_name\": \"\", \"code\":"
+
+data: " \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Applying final consultant-grade"
+
+data: " polish\", \"project_name\": \"financial_sustainability_plan\", \"version\": 1, \"file_name\":"
+
+data: " \"financial_sustainability_plan.html\", \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en"
+
+data: "\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <meta name=\\\"viewport\\\" content"
+
+data: "=\\\"width=device-width, initial-scale=1.0\\\">\\n  <title>Financial Sustainability Plan -"
+
+data: " Harbour Bridge</title>\\n  <meta name=\\\"description\\\" content=\\\"A 6-slide financial sustainability plan for Harbour Bridge Community Services.\\"
+
+data: "\">\\n  <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n  <script src=\\\"https://cdn"
+
+data: ".jsdelivr.net/npm/chart.js\\\"></script>\\n  <script src=\\\"https://orchestrator-server-cd"
+
+data: "8au.ondigitalocean.app/api/deck/v1/deck.js\\\"></script>\\"
+
+data: "n  <style>\\n    @import url('https://fonts.googleapis.com/css2?family="
+
+data: "Open+Sans:wght@400;700;800&display=swap');\\n"
+
+data: "    :root {\\n      --crimson: #AE1B23;\\n      --dark-crimson:"
+
+data: " #8A1622;\\n      --black: #111111;\\n      --"
+
+data: "orange: #E8531F;\\n      --amber: #F7A823;\\n"
+
+data: "      --light-grey: #F4F4F4;\\n    }\\n    body { font-family: 'Open"
+
+data: " Sans', sans-serif; }\\n    .slide { background-color: white; overflow: hidden; }\\n    .bg"
+
+data: "-crimson { background-color: var(--crimson); }\\n    .text-crimson { color:"
+
+data: " var(--crimson); }\\n    .border-crimson { border-color: var(--crimson); }\\n    .logo"
+
+data: "-badge { background: white; padding: 12px 20px; border-radius: 0 0 1"
+
+data: "6px 0; position: absolute; top: 0; left: 0; }\\n    .footer-"
+
+data: "line { position: absolute; bottom: 32px; right: 48px; color: #999; font-"
+
+data: "size: 20px; }\\n    .headline { font-weight: 800; line-height: 1."
+
+data: "1; }\\n    .card { border-radius: 8px; padding: 32px; height"
+
+data: ": 100%; display: flex; flex-direction: column; justify-content: center; }\\n  "
+
+data: "</style>\\n</head>\\n<body>\\n  <main class=\\\"deck\\\">\\n    <section class=\\\""
+
+data: "slide bg-crimson p-24 flex flex-col justify-center text-white\\\" id=\\\"slide-1\\\">\\n      "
+
+data: "<div class=\\\"logo-badge shadow-lg\\\">\\n        <img src=\\\"http://localhost:3011/local-"
+
+data: "files/files/1/fdd9ba97-3f07-4801-a"
+
+data: "8d9-b96e78181850_logo.png\\\" alt=\\\"Re"
+
+data: "imar Logo\\\" class=\\\"h-12 w-auto\\\">\\n      </div>\\n      <h1 class=\\\"headline"
+
+data: " text-8xl mb-8 uppercase tracking-tight\\\">Financial<br>Sustainability<br>Plan 2027–"
+
+data: "2029</h1>\\n      <div class=\\\"h-2 w-48 bg-amber mb-1"
+
+data: "2\\\"></div>\\n      <p class=\\\"text-4xl font-light opacity-90\\\">Harbour Bridge Community Services"
+
+data: " &middot; Board of Directors &middot; January 2027</p>\\n    </section>\\n\\"
+
+data: "n    <section class=\\\"slide p-24 flex flex-col justify-center\\\" id=\\\"slide-2"
+
+data: "\\\">\\n      <img src=\\\"http://localhost:3011/local-files/files/1/fdd9ba9"
+
+data: "7-3f07-4801-a8d9-b96e781"
+
+data: "81850_logo.png\\\" alt=\\\"Reimar Logo\\\" class=\\\"h-10 w-auto absolute top-"
+
+data: "12 left-12\\\">\\n      <h2 class=\\\"headline text-7xl mb-16 text-black\\\">\\\"If"
+
+data: " you lost your main funder...\\\"</h2>\\n      <div class=\\\"flex items-baseline gap-8 mb-8"
+
+data: "\\\">\\n        <span class=\\\"text-[180px] font-extrabold text-crimson leading-"
+
+data: "none\\\">62%</span>\\n        <p class=\\\"text-4xl text-black max-w-xl"
+
+data: "\\\">of our revenue comes from one government funder today.</p>\\n      </div>\\n      <div class=\\\""
+
+data: "p-12 bg-light-grey border-l-8 border-crimson\\\">\\n        <p class=\\\""
+
+data: "text-3xl text-black italic italic\\\">Single-source dependency creates significant operational risk for our core youth programs."
+
+data: " True sustainability requires revenue diversification.</p>\\n      </div>\\n    </section>\\n\\n    <section class=\\\""
+
+data: "slide p-12 flex flex-col\\\" id=\\\"slide-3\\\">\\n      <img src=\\\"http://localhost:30"
+
+data: "11/local-files/files/1/fdd9ba97-3f07-4"
+
+data: "801-a8d9-b96e78181850_logo."
+
+data: "png\\\" alt=\\\"Reimar Logo\\\" class=\\\"h-10 w-auto absolute top-12 left-12\\\">\\n      "
+
+data: "<h2 class=\\\"headline text-6xl text-center mt-8 mb-4\\\">Where we're headed"
+
+data: "</h2>\\n      <p class=\\\"text-3xl text-center mb-12 text-slate-6"
+
+data: "00\\\">Target Revenue Mix by 2029</p>\\n      <div class=\\\"flex-1 flex items"
+
+data: "-center justify-around px-12\\\">\\n        <div class=\\\"w-1/2 h-[450px]\\\">\\"
+
+data: "n          <canvas id=\\\"revenueMixChart\\\"></canvas>\\n        </div>\\n        <div class=\\\"w-1"
+
+data: "/3 flex flex-col gap-4\\\">\\n          <div class=\\\"flex items-center gap-4 text-2"
+
+data: "xl\\\"><div class=\\\"w-8 h-8 rounded\\\" style=\\\"background:#AE1B23\\\">"
+
+data: "</div> <strong>45%</strong> Govt Grants</div>\\n          <div class=\\\"flex items-center gap-4 text-2xl"
+
+data: "\\\"><div class=\\\"w-8 h-8 rounded\\\" style=\\\"background:#8A1622\\\">"
+
+data: "</div> <strong>22%</strong> Social Enterprise</div>\\n          <div class=\\\"flex items-center gap-4"
+
+data: " text-2xl\\\"><div class=\\\"w-8 h-8 rounded\\\" style=\\\"background:#E85"
+
+data: "31F\\\"></div> <strong>18%</strong> Individual Donors</div>\\n          <div class=\\\"flex items"
+
+data: "-center gap-4 text-2xl\\\"><div class=\\\"w-8 h-8 rounded\\\" style=\\\""
+
+data: "background:#F7A823\\\"></div> <strong>10%</strong> Foundations</div>\\n          <div class"
+
+data: "=\\\"flex items-center gap-4 text-2xl\\\"><div class=\\\"w-8 h-8 rounded"
+
+data: "\\\" style=\\\"background:#CBD5E1\\\"></div> <strong>5%</strong> Events</div>\\n        </div>\\n      </div>\\"
+
+data: "n    </section>\\n\\n    <section class=\\\"slide p-24 flex flex-col\\\" id"
+
+data: "=\\\"slide-4\\\">\\n      <img src=\\\"http://localhost:3011/local-files/"
+
+data: "files/1/fdd9ba97-3f07-4801-a8d"
+
+data: "9-b96e78181850_logo.png\\\" alt=\\\"Reimar Logo\\\" class=\\\"h-"
+
+data: "10 w-auto absolute top-12 left-12\\\">\\n      <h2 class=\\\"headline text"
+
+data: "-6xl mb-16 mt-8\\\">Bridge Street Bakery</h2>\\n      <div class=\\\"grid grid-cols"
+
+data: "-3 gap-8 flex-1\\\">\\n        <div class=\\\"card bg-crimson text-white\\\">\\n          <"
+
+data: "p class=\\\"text-2xl uppercase tracking-widest mb-4\\\">Year-3 Revenue</p>\\n          "
+
+data: "<p class=\\\"text-6xl font-bold\\\">CAD 610,000</p>\\n"
+
+data: "        </div>\\n        <div class=\\\"card border-2 border-black text-black\\\">\\n          <p class"
+
+data: "=\\\"text-2xl uppercase tracking-widest mb-4\\\">Break-Even</p>\\n          <p class=\\\"text-6"
+
+data: "xl font-bold\\\">Month 20</p>\\n          <p class=\\\"text-xl mt-4 opacity-7"
+
+data: "0 italic font-bold\\\">From Launch</p>\\n        </div>\\n        <div class=\\\"card bg-crimson"
+
+data: " text-white\\\">\\n          <p class=\\\"text-2xl uppercase tracking-widest mb-4\\\">Sur"
+
+data: "plus to Programs</p>\\n          <p class=\\\"text-6xl font-bold\\\">CAD 48"
+
+data: ",000</p>\\n          <p class=\\\"text-xl mt-4 opacity-70 italic"
+
+data: "\\\">Annual by 2029</p>\\n        </div>\\n      </div>\\n    </section>\\n\\n    "
+
+data: "<section class=\\\"slide p-24\\\" id=\\\"slide-5\\\">\\n      <img src=\\\"http://"
+
+data: "localhost:3011/local-files/files/1/fdd9ba97-3f"
+
+data: "07-4801-a8d9-b96e7818185"
+
+data: "0_logo.png\\\" alt=\\\"Reimar Logo\\\" class=\\\"h-10 w-auto absolute top-"
+
+data: "12 left-12\\\">\\n      <h2 class=\\\"headline text-6xl mb-20 mt-8\\\">Our"
+
+data: " roadmap</h2>\\n      <div class=\\\"relative flex justify-between\\\">\\n        <div class=\\\"absolute top-1"
+
+data: "/2 left-0 w-full h-1 bg-slate-200 -z-10\\\">"
+
+data: "</div>\\n        <div class=\\\"w-1/4 text-center\\\">\\n          <div class=\\\"w-12 h-"
+
+data: "12 bg-crimson rounded-full mx-auto mb-8 border-8 border-white\\\"></div>\\n          <h"
+
+data: "3 class=\\\"text-5xl font-bold mb-4\\\">2027</h3>\\n          <p class=\\\"text-2"
+
+data: "xl text-slate-700\\\">Launch Bridge Street Bakery storefront</p>\\n        </div>\\n        <div class"
+
+data: "=\\\"w-1/4 text-center\\\">\\n          <div class=\\\"w-12 h-12"
+
+data: " bg-crimson rounded-full mx-auto mb-8 border-8 border-white\\\"></div>\\n          <h3"
+
+data: " class=\\\"text-5xl font-bold mb-4\\\">2028</h3>\\n          <p class"
+
+data: "=\\\"text-2xl text-slate-700\\\">Two new foundation partners + monthly giving program</p>\\"
+
+data: "n        </div>\\n        <div class=\\\"w-1/4 text-center\\\">\\n          <div class"
+
+data: "=\\\"w-12 h-12 bg-crimson rounded-full mx-auto mb-8 border-"
+
+data: "8 border-white\\\"></div>\\n          <h3 class=\\\"text-5xl font-bold mb-4"
+
+data: "\\\">2029</h3>\\n          <p class=\\\"text-2xl text-slate-700"
+
+data: " font-bold text-crimson\\\">Main funder reliance reduced to 45%</p>\\n        </div>"
+
+data: "\\n      </div>\\n    </section>\\n\\n    <section class=\\\"slide p-24 flex"
+
+data: " flex-col justify-center items-center text-center\\\" id=\\\"slide-6\\\">\\n      <div class=\\\"mb"
+
+data: "-12 bg-white p-8 rounded-2xl border-2 border-slate-100\\\">\\n        <"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/fdd9ba"
+
+data: "97-3f07-4801-a8d9-b96e78"
+
+data: "181850_logo.png\\\" alt=\\\"Reimar Logo\\\" class=\\\"h-20 w-auto\\\">\\"
+
+data: "n      </div>\\n      <h2 class=\\\"text-7xl font-extrabold text-black mb-4"
+
+data: "\\\">Your Training and Strategy Partner.</h2>\\n      <div class=\\\"h-2 w-96 bg-"
+
+data: "crimson mb-16\\\"></div>\\n      <p class=\\\"text-3xl text-slate-6"
+
+data: "00 max-w-2xl\\\">Helping non-profits across Canada launch, grow, and achieve sustainability.</p>\\n      <"
+
+data: "div class=\\\"footer-line italic\\\">Sample prepared with fictional data</div>\\n    </section>\\n  </main>\\"
+
+data: "n\\n  <script>\\n    function initCharts() {\\n      if (typeof Chart === 'undefined')"
+
+data: " { setTimeout(initCharts, 100); return; }\\n      Chart.defaults.font.size = "
+
+data: "20;\\n      Chart.defaults.font.family = \\\"'Open Sans', sans-serif\\\";\\n      \\"
+
+data: "n      const ctx = document.getElementById('revenueMixChart').getContext('2d');\\n      new Chart(ctx, {\\n        "
+
+data: "type: 'doughnut',\\n        data: {\\n          labels: ['Govt Grants', 'Social Enterprise', 'Donors', '"
+
+data: "Foundations', 'Events'],\\n          datasets: [{\\n            data: [45, 22, 18"
+
+data: ", 10, 5],\\n            backgroundColor: ['#AE1B23', '#8A1"
+
+data: "622', '#E8531F', '#F7A823', '#CBD5E"
+
+data: "1'],\\n            borderWidth: 0\\n          }]\\n        },\\n        options: {\\n          responsive: true,\\n"
+
+data: "          maintainAspectRatio: false,\\n          plugins: {\\n            legend: { display: false }\\n          },\\n          cutout: '"
+
+data: "65%'\\n        }\\n      });\\n    }\\n    initCharts();\\n  </script>\\"
+
+data: "n</body>\\n</html>\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \""
+
+data: "Sustainability plan presentation complete\", \"project_name\": \"financial_sustainability_plan\", \"version\": 1, \"file_name\":"
+
+data: " \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"I have completed the Financial Sustainability Plan deck for Harbour Bridge"
+
+data: " Community Services. The 6-slide presentation uses the Reimar Group branding (Crimson #AE1B23),"
+
+data: " high-impact data visualization for the revenue mix, and a clear strategic roadmap to address the 62% funding risk.\""
+
+data: "}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"19","prompt":"Create a 6-slide presentation for 'Harbour Bridge Community Services' regarding their FINANCIAL SUSTAINABILITY PLAN. 16:9 format.\n\nBRANDING (Reimar Group style):\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Orange #E8531F, Amber #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' top-left on every slide (on a white badge if slide is crimson).\n- Charts: Use Chart.js or inline SVG.\n\nSLIDES:\n1. Cover: Solid crimson slide, white text 'Financial Sustainability Plan 2027–2029', 'Harbour Bridge Community Services · Board of Directors · January 2027'.\n2. Risk Assessment: Title 'If you lost your main funder...', large '62%' in crimson. Subtext: 'of our revenue comes from one government funder today' and brief line on risk.\n3. Revenue Target: Title 'Where we're headed'. Donut chart of 2029 mix: Government 45%, SE 22%, Donors 18%, Foundations 10%, Events 5%. Use brand colors.\n4. Social Enterprise: Title 'Bridge Street Bakery'. 3 cards (alternating crimson and white/black border): CAD 610,000 Year-3 revenue, break-even month 20, CAD 48,000 surplus to programs.\n5. Timeline: Title 'Our roadmap'. 2027: Launch bakery; 2028: New partners/monthly giving; 2029: Main funder at 45%.\n6. Closing: 'Your Training and Strategy Partner.' in black with crimson underline. Footer: 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":18,"datetime":"2026-12-01T15:55:40.692Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/81819ba7-fb98-4007-b05d-788fd46934fe_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page LAUNCH PAGE for 'Bridge Street Bakery', a social enterprise by Harbour Bridge Community Services. \n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans' (700/800 for headlines, 400 for body).\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Light Grey #F4F4F4. Gradient accent: #E8531F to #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' (36-48px tall). On crimson sections, place it on a white rounded badge.\n- Icons: Simple thin-line icons (SVG).\n- Visuals: One inline SVG illustration of a bakery storefront in crimson, amber, and black.\n\nSECTIONS:\n1. Header: White background, client wordmark 'Bridge Street Bakery' (Open Sans 800, black, with a small crimson bread icon), nav (Menu, Our Mission, Wholesale, Visit), crimson button 'Visit us'.\n2. Hero: Split layout. Left: SVG bakery storefront illustration. Right: Solid crimson block (#AE1B23) with white text: 'Every loaf builds a future.' and 'Opening spring 2027 on Bridge Street. Each purchase funds paid training for youth facing barriers to work.' Buttons: Outlined white (2px border, 8px corners) 'See the menu' and white-filled variant 'Our mission'.\n3. Impact Row: Two cards. Card 1 (Crimson): '12 paid training positions every year'. Card 2 (White with 2px black border): '70% of trainees employed within 6 months'.\n4. Wholesale: White section, black text, crimson button 'Become a wholesale partner'.\n5. Footer: 'Strategy by Reimar Group' with logo, and small grey text 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page FEASIBILITY STUDY SUMMARY for 'Bridge Street Bakery'. US Letter portrait, print-ready, 0.6in margins.\n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans'.\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF. \n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png'.\n- No stock photos. Use inline SVG for charts.\n\nCONTENT:\nPage 1:\n- Header: Logo left, 'FEASIBILITY STUDY · SUMMARY' in small black caps right, crimson rule below.\n- Title: 'Bridge Street Bakery' (Open Sans 800) with 'Harbour Bridge Community Services · Social enterprise feasibility' subtitle.\n- Verdict: Large crimson box, white text: 'Verdict: Feasible with conditions'.\n- Key Numbers: 4 black-bordered boxes: Start-up cost CAD 285,000 · Break-even month 20 · Year-3 revenue CAD 610,000 · 12 trainees a year.\n- Funding: 'Start-up funding' donut chart (Grants 140k, Loan 95k, Bonds 50k) using crimson, dark crimson, amber.\n\nPage 2:\n- Revenue: 'Revenue forecast' bar chart (Year 1: 410k, Year 2: 520k, Year 3: 610k) with labels.\n- Market: 3 points (2,800 weekday foot traffic, 3 wholesale prospects, nearest competitor 900m).\n- Conditions: 3 numbered rows with crimson badges: 1. Secure anchor wholesale contract, 2. Hire experienced manager, 3. Keep rent under 9%.\n- Footer: 'Reimar Group · Your Training and Strategy Partner.' and 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide presentation for 'Harbour Bridge Community Services' regarding their FINANCIAL SUSTAINABILITY PLAN. 16:9 format.\n\nBRANDING (Reimar Group style):\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Orange #E8531F, Amber #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' top-left on every slide (on a white badge if slide is crimson).\n- Charts: Use Chart.js or inline SVG.\n\nSLIDES:\n1. Cover: Solid crimson slide, white text 'Financial Sustainability Plan 2027–2029', 'Harbour Bridge Community Services · Board of Directors · January 2027'.\n2. Risk Assessment: Title 'If you lost your main funder...', large '62%' in crimson. Subtext: 'of our revenue comes from one government funder today' and brief line on risk.\n3. Revenue Target: Title 'Where we're headed'. Donut chart of 2029 mix: Government 45%, SE 22%, Donors 18%, Foundations 10%, Events 5%. Use brand colors.\n4. Social Enterprise: Title 'Bridge Street Bakery'. 3 cards (alternating crimson and white/black border): CAD 610,000 Year-3 revenue, break-even month 20, CAD 48,000 surplus to programs.\n5. Timeline: Title 'Our roadmap'. 2027: Launch bakery; 2028: New partners/monthly giving; 2029: Main funder at 45%.\n6. Closing: 'Your Training and Strategy Partner.' in black with crimson underline. Footer: 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":18,"interactionId":72,"_toolMetadata":{"durationMs":14067,"modelVersion":"gemini-3-flash-preview","responseId":"_O0Oa6TGOIGEytMPiOrg-Ac","promptTokenCount":10177,"candidatesTokenCount":3539,"totalTokenCount":13716,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":51,"type":"presentations","project":"bridge_street_bakery_launch","version":1,"entry":"financial_sustainability_plan.html","files":["financial_sustainability_plan.html"],"chatId":19,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T15:55:54.889Z","updatedAt":"2026-12-01T15:55:54.889Z"}}
+
+event: end
+data: {}
+

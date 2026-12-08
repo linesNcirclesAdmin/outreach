@@ -1,0 +1,179 @@
+{
+  "company_slug": "digital-clicks-marketing",
+  "extracted_at": "2026-11-30T19:27:29.537Z",
+  "url": "https://digitalclicks.ca/",
+  "title": "Digital Marketing Agency | Google Ads | Digital Clicks London, Ontario",
+  "site_name": "",
+  "description": "Digital Clicks is one of the first SEM agencies in Ontario, Canada. Since 2010, we have engineered growth through Google Ads, Meta Ads, SEO & Analytics — measured by revenue, not clicks. Premier Google Partner.",
+  "logo": {
+    "file": null,
+    "png": null,
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "link",
+    "text": "",
+    "source": "home link (CSS logo)",
+    "note": "logo_wordmark.png = logo_onsite.png with the #E4E4E4 page background removed"
+  },
+  "og_image": "https://digitalclicks.ca/",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://framerusercontent.com/images/xccZsOju1va7oPCm8pGUdNnyw7M.svg"
+    },
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://framerusercontent.com/images/JhCksKDNMhnzzgPQ9kkNv1MD00.svg"
+    }
+  ],
+  "palette": {
+    "background": "#ededed",
+    "text": "#ffffff",
+    "heading": "#030126",
+    "primary": "#0741e0",
+    "secondary": "#0000ee",
+    "button": "#030126",
+    "link": "#0000ee",
+    "darkSurface": "#0a0a0a",
+    "allAccents": [
+      "#0741e0",
+      "#0000ee"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Cooper Lt BT Light",
+    "body": "PP Neue Montreal Book",
+    "stacks": {
+      "body": "\"PP Neue Montreal Book\", \"PP Neue Montreal Book Placeholder\", sans-serif",
+      "loaded": [
+        "Geist",
+        "Geist Mono",
+        "Cooper Lt BT Light",
+        "PP Neue Montreal Medium",
+        "PP Neue Montreal Book",
+        "Inter",
+        "Geist Placeholder",
+        "Cooper Lt BT Light Placeholder",
+        "PP Neue Montreal Medium Placeholder",
+        "PP Neue Montreal Book Placeholder",
+        "Inter Placeholder"
+      ],
+      "h1": "\"Cooper Lt BT Light\", \"Cooper Lt BT Light Placeholder\", sans-serif",
+      "h2": "\"Cooper Lt BT Light\", \"Cooper Lt BT Light Placeholder\", sans-serif",
+      "nav": "sans-serif",
+      "button": "sans-serif"
+    },
+    "sources": []
+  },
+  "button_radius": "6px",
+  "copy": {
+    "h1": [
+      "We Don’t Run Ads. We Engineer Growth"
+    ],
+    "h2": [
+      "Our 6-Step Growth Framework",
+      "Performance is a Two-Way Street.",
+      "The Results Vault",
+      "Your Growth Isn’t a Guessing Game. It’s an Architecture.",
+      "Our Partners in Growth",
+      "We Don’t Run Ads. We Engineer Growth",
+      "Join 500+ Brands Scaling with Precision since 2010",
+      "Frequently Asked Questions"
+    ],
+    "nav": [
+      "About",
+      "Solutions",
+      "Industries",
+      "Book a Strategy Call",
+      "1-877-926-2021"
+    ],
+    "buttons": [
+      "Subscribe",
+      "Have AI summarize this page"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ededed",
+      "weight": 8757,
+      "roles": [
+        "background",
+        "link",
+        "page"
+      ]
+    },
+    {
+      "hex": "#0a0a0a",
+      "weight": 1296,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0741e0",
+      "weight": 777,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0000ee",
+      "weight": 720,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#030126",
+      "weight": 602,
+      "roles": [
+        "text",
+        "heading",
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 51,
+      "roles": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "hex": "#575757",
+      "weight": 13,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#f9f9f9",
+      "weight": 8,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#c1c1c1",
+      "weight": 8,
+      "roles": [
+        "text",
+        "border"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 2,
+      "roles": [
+        "text"
+      ]
+    }
+  ],
+  "grid_slides": "1,2,5",
+  "logo_checked": true
+}

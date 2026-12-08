@@ -1,0 +1,329 @@
+data: {"interaction_started":82}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting up the Georgian College brand theme\", \"project_name\": \"northern_ridge_proposal\", \"version\": 1"
+
+data: ", \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Designing the proposal cover and identification\", \"project_name\": \"northern_ridge_proposal\","
+
+data: " \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_"
+
+data: "message\": \"\"},\n  {\"message\": \"Visualizing the 62% training gap\", \"project_name"
+
+data: "\": \"northern_ridge_proposal\", \"version\": 1, \"file_name\": \"\", \"code\": \"\","
+
+data: " \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Detailing the 6-module"
+
+data: " curriculum\", \"project_name\": \"northern_ridge_proposal\", \"version\": 1, \"file_name"
+
+data: "\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \""
+
+data: "Calculating the program investment and grants\", \"project_name\": \"northern_ridge_proposal\", \"version\": 1"
+
+data: ", \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Finalizing the 6-slide proposal deck\", \"project_name\": \"northern_ridge_proposal\", \""
+
+data: "version\": 1, \"file_name\": \"northern_ridge_proposal.html\", \"code\": \"<!"
+
+data: "DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF-8\\\">\\n  <"
+
+data: "meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\">\\n  <"
+
+data: "title>Northern Ridge Proposal Deck</title>\\n  <meta name=\\\"description\\\" content=\\\"Frontline Supervisor Leadership proposal"
+
+data: " for Northern Ridge Manufacturing by Georgian College.\\\">\\n  <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n  <"
+
+data: "script src=\\\"https://cdn.jsdelivr.net/npm/chart.js\\\"></script>\\n  <script src=\\\"https://orche"
+
+data: "strator-server-cd8au.ondigitalocean.app/api/deck/v1/deck"
+
+data: ".js\\\"></script>\\n  <style>\\n    @import url('https://fonts.googleapis.com/css2?family"
+
+data: "=Lato:wght@400;700&display=swap');\\n    body {\\n      "
+
+data: "font-family: 'Lato', sans-serif;\\n      color: #121212;\\n"
+
+data: "    }\\n    .slide {\\n      background-color: #F4F4F4;\\n      position"
+
+data: ": relative;\\n      overflow: hidden;\\n    }\\n    .text-primary { color: #004"
+
+data: "B87; }\\n    .bg-primary { background-color: #004B87; }\\n    "
+
+data: ".text-teal { color: #005F70; }\\n    .text-accent { color: #"
+
+data: "5BB000; }\\n    .logo-container {\\n      position: absolute;\\n      top: 40px;\\"
+
+data: "n      left: 60px;\\n      z-index: 10;\\n    }\\n    "
+
+data: ".footer-line {\\n      position: absolute;\\n      bottom: 20px;\\n      right: 60px;\\"
+
+data: "n      font-size: 20px;\\n      color: #666;\\n    }\\n    ."
+
+data: "card {\\n      background: #FFFFFF;\\n      border: 1px solid rgba(0,0,0"
+
+data: ",0.05);\\n      border-radius: 8px;\\n    }\\n  </style>\\"
+
+data: "n</head>\\n<body>\\n  <main class=\\\"deck\\\">\\n    <!-- Slide 1: Cover -->"
+
+data: "\\n    <section class=\\\"slide bg-primary flex flex-col justify-center px-24\\\" id=\\\"slide-1\\\">\\"
+
+data: "n      <div class=\\\"logo-container bg-white p-4 rounded-lg\\\">\\n        <img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/9556335f-6"
+
+data: "892-4e3d-9ba5-7d3b288a228"
+
+data: "3_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height: 40px; width: auto;\\"
+
+data: "\">\\n      </div>\\n      <h1 class=\\\"text-white text-8xl font-bold mb-8\\\">Frontline"
+
+data: " Supervisor Leadership</h1>\\n      <p class=\\\"text-white text-4xl opacity-90\\\">Proposal for Northern Ridge"
+
+data: " Manufacturing</p>\\n      <p class=\\\"text-white text-3xl mt-4 opacity-70"
+
+data: " font-light\\\">Leadership Team &middot; February 2027</p>\\n    </section>\\n\\n"
+
+data: "    <!-- Slide 2: The Gap -->\\n    <section class=\\\"slide p-24 flex flex-"
+
+data: "col justify-center\\\" id=\\\"slide-2\\\">\\n      <div class=\\\"logo-container\\\">\\n        <"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/9556"
+
+data: "335f-6892-4e3d-9ba5-7d3b2"
+
+data: "88a2283_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height: 40"
+
+data: "px; width: auto;\\\">\\n      </div>\\n      <div class=\\\"flex items-center gap-16"
+
+data: "\\\">\\n        <div class=\\\"text-primary font-bold\\\" style=\\\"font-size: 180px;"
+
+data: " line-height: 1;\\\">62%</div>\\n        <div class=\\\"flex-1\\\">\\n          <h"
+
+data: "2 class=\\\"text-teal text-6xl font-bold mb-6\\\">The Skill Gap</h2>\\n          <"
+
+data: "p class=\\\"text-4xl text-gray-800 leading-tight mb-4\\\">\\n            Of your"
+
+data: " supervisors were promoted in the last two years <span class=\\\"font-bold\\\">with no formal supervisor training.</span>\\n          </"
+
+data: "p>\\n          <p class=\\\"text-3xl text-gray-600 italic\\\">Building the foundation"
+
+data: " for your frontline leaders today.</p>\\n        </div>\\n      </div>\\n      <div class=\\\"footer-line\\\">Sample"
+
+data: " prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 3: What We'll"
+
+data: " Build -->\\n    <section class=\\\"slide p-24 flex flex-col justify-center\\\" id=\\\""
+
+data: "slide-3\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\"http://localhost:"
+
+data: "3011/local-files/files/1/9556335f-68"
+
+data: "92-4e3d-9ba5-7d3b288a2283"
+
+data: "_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height: 40px; width: auto;\\\">\\"
+
+data: "n      </div>\\n      <h2 class=\\\"text-teal text-6xl font-bold mb-12 mt"
+
+data: "-16\\\">Program Curriculum</h2>\\n      <div class=\\\"grid grid-cols-2 gap-x-16"
+
+data: " gap-y-8\\\">\\n        <div class=\\\"flex items-center gap-6\\\">\\n          <span class=\\\"text-primary"
+
+data: " text-5xl font-bold\\\">01</span>\\n          <span class=\\\"text-3xl\\\">Leading a Team</span>"
+
+data: "\\n        </div>\\n        <div class=\\\"flex items-center gap-6\\\">\\n          <span class"
+
+data: "=\\\"text-primary text-5xl font-bold\\\">04</span>\\n          <span class=\\\"text-"
+
+data: "3xl\\\">Coaching New Operators</span>\\n        </div>\\n        <div class=\\\"flex items-center gap"
+
+data: "-6\\\">\\n          <span class=\\\"text-primary text-5xl font-bold\\\">02</span>\\"
+
+data: "n          <span class=\\\"text-3xl\\\">Giving Feedback</span>\\n        </div>\\n        <div class"
+
+data: "=\\\"flex items-center gap-6\\\">\\n          <span class=\\\"text-primary text-5xl font-"
+
+data: "bold\\\">05</span>\\n          <span class=\\\"text-3xl\\\">Safety Conversations</span>\\n        </div>"
+
+data: "\\n        <div class=\\\"flex items-center gap-6\\\">\\n          <span class=\\\"text-primary"
+
+data: " text-5xl font-bold\\\">03</span>\\n          <span class=\\\"text-3xl\\\">Shift"
+
+data: " Handovers</span>\\n        </div>\\n        <div class=\\\"flex items-center gap-6\\\">\\n"
+
+data: "          <span class=\\\"text-primary text-5xl font-bold\\\">06</span>\\n          <span"
+
+data: " class=\\\"text-3xl\\\">Measuring What You Lead</span>\\n        </div>\\n      </div>\\n      <div class=\\\""
+
+data: "footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n    <!-- Slide 4"
+
+data: ": How It Runs -->\\n    <section class=\\\"slide p-24 flex flex-col justify-center"
+
+data: "\\\" id=\\\"slide-4\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\"http"
+
+data: "://localhost:3011/local-files/files/1/9556335f"
+
+data: "-6892-4e3d-9ba5-7d3b288a2"
+
+data: "283_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height: 40px; width:"
+
+data: " auto;\\\">\\n      </div>\\n      <h2 class=\\\"text-teal text-6xl font-bold"
+
+data: " mb-12 mt-16 text-center\\\">12-Week Training Timeline</h2>\\n      <div class=\\\"flex-1"
+
+data: " flex items-center justify-center\\\">\\n        <svg width=\\\"1000\\\" height=\\\"300\\\" viewBox=\\\""
+
+data: "0 0 1000 300\\\" fill=\\\"none\\\" xmlns=\\\"http://www.w3.org/2"
+
+data: "000/svg\\\">\\n          <rect x=\\\"0\\\" y=\\\"120\\\" width=\\\"1000\\\" height=\\\""
+
+data: "8\\\" rx=\\\"4\\\" fill=\\\"#004B87\\\" fill-opacity=\\\"0.2\\\" />\\n          <"
+
+data: "circle cx=\\\"50\\\" cy=\\\"124\\\" r=\\\"12\\\" fill=\\\"#004B87\\\""
+
+data: " />\\n          <text x=\\\"50\\\" y=\\\"170\\\" text-anchor=\\\"middle\\\" fill=\\\""
+
+data: "#121212\\\" font-family=\\\"Lato\\\" font-weight=\\\"bold\\\" font-size=\\\""
+
+data: "24\\\">Week 1</text>\\n          <text x=\\\"50\\\" y=\\\"100\\\" text-anchor"
+
+data: "=\\\"middle\\\" fill=\\\"#004B87\\\" font-family=\\\"Lato\\\" font-weight=\\\"bold"
+
+data: "\\\" font-size=\\\"20\\\">START</text>\\n          \\n          <rect x=\\\"150\\\" y=\\\""
+
+data: "40\\\" width=\\\"250\\\" height=\\\"50\\\" rx=\\\"8\\\" fill=\\\"#004"
+
+data: "B87\\\" />\\n          <text x=\\\"275\\\" y=\\\"72\\\" text-anchor=\\\"middle"
+
+data: "\\\" fill=\\\"white\\\" font-family=\\\"Lato\\\" font-size=\\\"18\\\">Cohort 1: 8 Supervisors</text>\\"
+
+data: "n          \\n          <rect x=\\\"400\\\" y=\\\"124\\\" width=\\\"250\\\" height=\\\"50"
+
+data: "\\\" rx=\\\"8\\\" fill=\\\"#0067BA\\\" />\\n          <text x=\\\"52"
+
+data: "5\\\" y=\\\"156\\\" text-anchor=\\\"middle\\\" fill=\\\"white\\\" font-family=\\\"Lato\\\""
+
+data: " font-size=\\\"18\\\">Cohort 2: 8 Supervisors</text>\\n\\n          <rect x"
+
+data: "=\\\"650\\\" y=\\\"210\\\" width=\\\"250\\\" height=\\\"50\\\" rx=\\\""
+
+data: "8\\\" fill=\\\"#005F70\\\" />\\n          <text x=\\\"775\\\""
+
+data: " y=\\\"242\\\" text-anchor=\\\"middle\\\" fill=\\\"white\\\" font-family=\\\"Lato\\\" font-"
+
+data: "size=\\\"18\\\">Cohort 3: 6 Supervisors</text>\\n          \\n          <circle cx=\\\"950\\\" cy"
+
+data: "=\\\"124\\\" r=\\\"12\\\" fill=\\\"#5BB000\\\" />\\n          <"
+
+data: "text x=\\\"950\\\" y=\\\"170\\\" text-anchor=\\\"middle\\\" fill=\\\"#12"
+
+data: "1212\\\" font-family=\\\"Lato\\\" font-weight=\\\"bold\\\" font-size=\\\"24\\\">"
+
+data: "Week 12</text>\\n          <text x=\\\"950\\\" y=\\\"100\\\" text"
+
+data: "-anchor=\\\"middle\\\" fill=\\\"#5BB000\\\" font-family=\\\"Lato\\\" font-weight=\\\""
+
+data: "bold\\\" font-size=\\\"20\\\">FINISH</text>\\n        </svg>\\n      </div>\\n"
+
+data: "      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n"
+
+data: "    <!-- Slide 5: The Investment -->\\n    <section class=\\\"slide p-24 flex flex-"
+
+data: "col justify-center\\\" id=\\\"slide-5\\\">\\n      <div class=\\\"logo-container\\\">\\n        <"
+
+data: "img src=\\\"http://localhost:3011/local-files/files/1/9556"
+
+data: "335f-6892-4e3d-9ba5-7d3b2"
+
+data: "88a2283_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height: 40"
+
+data: "px; width: auto;\\\">\\n      </div>\\n      <h2 class=\\\"text-teal text-6"
+
+data: "xl font-bold mb-8 mt-16\\\">Investment & Funding</h2>\\n      <div class=\\\"flex items"
+
+data: "-center gap-16\\\">\\n        <div class=\\\"w-1/2 h-[400px]\\\">\\"
+
+data: "n          <canvas id=\\\"investmentChart\\\"></canvas>\\n        </div>\\n        <div class=\\\"w-1"
+
+data: "/2 space-y-6\\\">\\n          <div class=\\\"card p-8\\\">\\n            <div class"
+
+data: "=\\\"text-2xl text-gray-500\\\">Total Program Cost</div>\\n            <div class=\\\"text-6"
+
+data: "xl font-bold\\\">CAD 48,000</div>\\n          </div>\\n          <div class=\\\""
+
+data: "card p-8 border-l-8 border-accent\\\">\\n            <div class=\\\"text-2xl text"
+
+data: "-gray-500\\\">Grant Offset (Fictional)</div>\\n            <div class=\\\"text-5"
+
+data: "xl font-bold text-accent\\\">- CAD 18,000</div>\\n          </div>\\n          <div"
+
+data: " class=\\\"text-3xl font-bold p-4 bg-primary text-white rounded-lg\\\">\\n            Net"
+
+data: " Investment: CAD 30,000\\n          </div>\\n        </div>\\n      </div>\\n      "
+
+data: "<div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n    "
+
+data: "<!-- Slide 6: Closing -->\\n    <section class=\\\"slide p-24 flex flex-col justify"
+
+data: "-center items-center text-center\\\" id=\\\"slide-6\\\">\\n      <div class=\\\"logo-container"
+
+data: "\\\">\\n        <img src=\\\"http://localhost:3011/local-files/files/1/"
+
+data: "9556335f-6892-4e3d-9ba5-7"
+
+data: "d3b288a2283_logo.png\\\" alt=\\\"Georgian Logo\\\" style=\\\"height"
+
+data: ": 40px; width: auto;\\\">\\n      </div>\\n      <div class=\\\"max-w-4xl\\\">\\"
+
+data: "n        <h2 class=\\\"text-7xl font-bold mb-4\\\">\\n          Empower your team"
+
+data: ". <br/>Accelerate your organization.\\n        </h2>\\n        <div class=\\\"h-4 w-6"
+
+data: "4 bg-primary mx-auto mb-16 rounded-full\\\"></div>\\n        <p class=\\\"text-4xl text-"
+
+data: "gray-700 leading-relaxed\\\">\\n          Georgian Corporate Training: Your partner in custom, results-driven training"
+
+data: " solutions.\\n        </p>\\n        <div class=\\\"mt-12 flex gap-8 justify-center\\\">\\n          <"
+
+data: "div class=\\\"px-8 py-4 bg-primary text-white text-2xl font-bold rounded-lg\\\">Consult and Collaborate"
+
+data: "</div>\\n          <div class=\\\"px-8 py-4 border-2 border-primary text-primary text"
+
+data: "-2xl font-bold rounded-lg\\\">Contact Barrie Team</div>\\n        </div>\\n      </div>\\n      "
+
+data: "<div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n  </main"
+
+data: ">\\n\\n  <script>\\n    function initCharts() {\\n      if (typeof Chart === 'undefined"
+
+data: "') {\\n        setTimeout(initCharts, 100);\\n        return;\\n      }\\n      \\"
+
+data: "n      Chart.defaults.font.size = 20;\\n      Chart.defaults.font.family ="
+
+data: " 'Lato';\\n\\n      const ctx = document.getElementById('investmentChart').getContext('2d');\\"
+
+data: "n      new Chart(ctx, {\\n        type: 'doughnut',\\n        data: {\\n          labels: ['"
+
+data: "Delivery', 'Design', 'Evaluation'],\\n          datasets: [{\\n            data: [31000,"
+
+data: " 9000, 8000],\\n            backgroundColor: ['#004B87', '#006"
+
+data: "7BA', '#005F70'],\\n            borderWidth: 0\\n          }]\\n"
+
+data: "        },\\n        options: {\\n          responsive: true,\\n          maintainAspectRatio: false,\\n          plugins:"
+
+data: " {\\n            legend: {\\n              position: 'bottom',\\n              labels: { padding: 20 }\\n            }\\n"
+
+data: "          }\\n        }\\n      });\\n    }\\n    initCharts();\\n  </script>\\n</body>\\n"
+
+data: "</html>\", \"edits\": [], \"final_message\": \"I've completed the 6-slide proposal deck for Northern Ridge Manufacturing."
+
+: ping
+
+data: " It follows the Georgian brand guidelines (Lato font, #004B87 primary blue) and includes the 62% training gap"
+
+data: " stat, the curriculum breakdown, a visual 12-week timeline, and the investment donut chart with grant offsets.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"21","prompt":"Create a 6-slide PROPOSAL DECK (16:9) for Northern Ridge Manufacturing leadership team.\n\nBRANDING:\n- Font: 'Lato'. Colors: #004B87 (Primary), #121212 (Text), #5BB000 (Accent).\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (top-left on every slide).\n\nSLIDES:\n1. Cover: Solid #004B87 slide, white text 'Frontline Supervisor Leadership' and 'Proposal for Northern Ridge Manufacturing · February 2027'.\n2. The Gap: Large '62%' stat highlighting supervisors promoted without training.\n3. What We'll Build: Two-column list of the 6 modules (Leading a team, Giving feedback, etc.).\n4. How It Runs: SVG timeline of 12 weeks showing 3 cohorts.\n5. The Investment: Donut chart showing CAD 48,000 total cost breakdown and CAD 18,000 grant.\n6. Closing: 'Empower your team. Accelerate your organization.' text with #004B87 underline and fictional data disclaimer.","model":"Cocktail","userPromptId":20,"datetime":"2026-12-02T18:34:31.356Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/6b785a4a-a5e1-40b7-ad80-65f702e98859_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page PROGRAM LANDING PAGE for 'Frontline Supervisor Leadership' for Georgian Corporate Training. \n\nBRANDING:\n- Font: 'Lato' (Google Fonts). \n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70, Near-black #121212, Light grey #F4F4F4, White #FFFFFF.\n- Logo: Use the image at http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (40px height).\n- Look: Clean, 8px rounded corners, simple flat icons, no shadows (1px borders only).\n\nSECTIONS:\n1. Header: White background, Georgian logo left, nav links (Programs, Process, Results, Contact), solid blue button 'Book a needs analysis'.\n2. Hero: Solid #004B87 block, white heading 'Frontline Supervisor Leadership', subline 'Empower your team. Accelerate your organization.' Buttons: 'See the curriculum' (white outline) and 'Book a needs analysis' (white filled, dark text).\n3. Problem Strip: White background with three stat cards: '62% of supervisors promoted with no formal training', '2.4 of 5 average rating on giving feedback', '12 weeks to build the skills'.\n4. Curriculum: 3x2 grid of 6 numbered module cards. Modules: Leading a team, Giving feedback, Shift handovers, Coaching new operators, Safety conversations, Measuring what you lead.\n5. Process: Five-step horizontal row with Georgian process icons: Consult and collaborate -> Needs analysis -> Design curriculum -> Training delivery -> Evaluate and follow up.\n6. Results: Bar chart using Chart.js showing baseline average 2.6 vs target 4.25 (85% at target).\n7. Footer: Georgian Corporate Training logo and 'Sample prepared with fictional data'.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready TRAINING NEEDS ANALYSIS SUMMARY (US Letter portrait) for Northern Ridge Manufacturing.\n\nBRANDING:\n- Font: 'Lato' (Google Fonts).\n- Colors: Primary blue #004B87, Secondary blue #0067BA, Teal #005F70.\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png.\n\nCONTENT PAGE 1:\n- Header: Logo left, 'NEEDS ANALYSIS · SUMMARY' (small caps) right, #004B87 rule.\n- Title: 'Frontline Supervisor Leadership' with subtitle 'Northern Ridge Manufacturing · Training needs analysis'.\n- Recommendation Box: Blue background, text 'Recommendation: a 6-module, 12-week program for 22 supervisors in three cohorts.'\n- Key Stats: 4 bordered boxes (22 supervisors, 62% promoted without training, 85% target by June 2027, CAD 48,000 total).\n- Gap Analysis: Horizontal bar chart of gap ratings: Giving feedback (2.4/5), Shift handovers (2.7/5), Coaching new operators (2.9/5).\n\nCONTENT PAGE 2:\n- Program Design: Table with modules, weeks, and outcomes.\n- Investment Table: Rows for Design (CAD 9,000), Delivery (CAD 31,000), Evaluation (CAD 8,000). Add a line for Ontario-funded grant (CAD 18,000) and net cost (CAD 30,000).\n- Measurement: Numbered list of evaluation methods (pre/post competency check, 90-day manager survey, shift handover error log).\n- Footer: Georgian Corporate Training and 'Sample prepared with fictional data'.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide PROPOSAL DECK (16:9) for Northern Ridge Manufacturing leadership team.\n\nBRANDING:\n- Font: 'Lato'. Colors: #004B87 (Primary), #121212 (Text), #5BB000 (Accent).\n- Logo: http://localhost:3011/local-files/files/1/9556335f-6892-4e3d-9ba5-7d3b288a2283_logo.png (top-left on every slide).\n\nSLIDES:\n1. Cover: Solid #004B87 slide, white text 'Frontline Supervisor Leadership' and 'Proposal for Northern Ridge Manufacturing · February 2027'.\n2. The Gap: Large '62%' stat highlighting supervisors promoted without training.\n3. What We'll Build: Two-column list of the 6 modules (Leading a team, Giving feedback, etc.).\n4. How It Runs: SVG timeline of 12 weeks showing 3 cohorts.\n5. The Investment: Donut chart showing CAD 48,000 total cost breakdown and CAD 18,000 grant.\n6. Closing: 'Empower your team. Accelerate your organization.' text with #004B87 underline and fictional data disclaimer.","project":"northern_ridge_leadership_program","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":20,"interactionId":82,"_toolMetadata":{"durationMs":15118,"modelVersion":"gemini-3-flash-preview","responseId":"tmQQa4HIGNfNytMPrYX3oAU","promptTokenCount":9498,"candidatesTokenCount":4046,"totalTokenCount":13544,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":57,"type":"presentations","project":"northern_ridge_leadership_program","version":2,"entry":"northern_ridge_proposal.html","files":["northern_ridge_proposal.html"],"chatId":21,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T18:34:46.566Z","updatedAt":"2026-12-02T18:34:46.566Z"}}
+
+event: end
+data: {}
+

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>November 2026 Campaign Report | GIANT Creative</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;500;600;900&family=Newsreader:opsz,wght@6-72,400&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        body { margin: 0; background: #e5e7eb; font-family: 'Poppins', sans-serif; color: #121212; }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { 
+            width: 215.9mm; 
+            height: 279.4mm; 
+            box-sizing: border-box; 
+            flex-shrink: 0; 
+            overflow: hidden; 
+            position: relative; 
+            background: #fff; 
+            padding: 0.6in; 
+            box-shadow: 0 4px 16px rgba(0,0,0,.12); 
+        }
+        .brand-gradient { background: linear-gradient(90deg, #00FF7F 0%, #00FFFF 100%); }
+        .text-accent { color: #00FF7F; }
+        .border-muted { border-color: #E5E5E5; }
+        .bg-muted { background-color: #F5F5F5; }
+        
+        h1, h2, h3 { line-height: 1; letter-spacing: -0.02em; }
+        .heavy { font-weight: 900; text-transform: uppercase; }
+        .thin { font-weight: 100; }
+        .serif { font-family: 'Newsreader', serif; }
+        
+        .tabular { font-variant-numeric: tabular-nums; }
+        
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        #print-button {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #00FF7F;
+            color: #090909;
+            padding: 12px 24px;
+            border-radius: 999px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            cursor: pointer;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print" id="print-button">Print Report</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <!-- Header -->
+            <header class="flex justify-between items-end border-b border-black pb-4 mb-12">
+                <div class="flex items-center gap-3">
+                    <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" alt="GIANT" class="h-9 w-auto">
+                    <div class="text-xl tracking-tight">
+                        <span class="font-[900]">GIANT</span><span class="font-[100]">Creative</span>
+                    </div>
+                </div>
+                <div class="text-[10px] font-medium tracking-[0.2em] text-right uppercase">
+                    Campaign Performance &middot; November 2026
+                </div>
+            </header>
+
+            <!-- Title Section -->
+            <section class="mb-12">
+                <h1 class="text-[84px] heavy tracking-tighter">RIVERBEND</h1>
+                <h2 class="text-[48px] thin -mt-4">Children's Foundation</h2>
+                <div class="w-full h-px bg-black my-6"></div>
+                <p class="font-light text-xl tracking-tight text-[#6B6B6B]">
+                    Light the Way 2026 &bull; Prepared for Laura Chen, Director of Development
+                </p>
+            </section>
+
+            <!-- Progress Bar -->
+            <section class="mb-16">
+                <div class="flex justify-between items-end mb-3">
+                    <span class="text-sm font-semibold tracking-widest uppercase">Campaign Goal Progress</span>
+                    <span class="text-xl font-bold">59%</span>
+                </div>
+                <div class="w-full h-8 bg-muted">
+                    <div class="h-full brand-gradient transition-all duration-1000" style="width: 59%;"></div>
+                </div>
+                <div class="flex justify-between mt-2 text-sm text-[#6B6B6B]">
+                    <span>CAD 148,600 raised</span>
+                    <span>Target: CAD 250,000</span>
+                </div>
+            </section>
+
+            <!-- KPI Grid -->
+            <section class="grid grid-cols-3 gap-6 mb-16">
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">Online Donations</span>
+                    <div class="text-2xl font-bold mb-1">CAD 148,600</div>
+                    <div class="text-xs text-accent font-semibold">+32% YoY &utrif;</div>
+                </div>
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">Total Donors</span>
+                    <div class="text-2xl font-bold mb-1">2,214</div>
+                    <div class="text-xs text-accent font-semibold">+19% YoY &utrif;</div>
+                </div>
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">New Donors</span>
+                    <div class="text-2xl font-bold mb-1">838</div>
+                    <div class="text-xs text-[#6B6B6B]">Acquisition phase</div>
+                </div>
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">Average Gift</span>
+                    <div class="text-2xl font-bold mb-1">CAD 67.12</div>
+                    <div class="text-xs text-[#6B6B6B]">Maintain benchmark</div>
+                </div>
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">Cost Per New Donor</span>
+                    <div class="text-2xl font-bold mb-1">CAD 41.20</div>
+                    <div class="text-xs text-accent font-semibold">-22% Efficiency &utrif;</div>
+                </div>
+                <div class="p-6 border border-muted flex flex-col">
+                    <span class="text-[10px] font-semibold tracking-widest uppercase mb-4">Ad Grants Clicks</span>
+                    <div class="text-2xl font-bold mb-1">18,940</div>
+                    <div class="text-xs text-[#6B6B6B]">Maximized spend</div>
+                </div>
+            </section>
+
+            <!-- Weekly Revenue Chart -->
+            <section class="h-[240px]">
+                <h3 class="text-sm font-semibold tracking-widest uppercase mb-6">Revenue by Week (W45-W48)</h3>
+                <div class="relative h-[180px] w-full">
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+            </section>
+
+            <footer class="absolute bottom-[0.6in] left-[0.6in] right-[0.6in] flex justify-between text-[10px] text-[#BDBDBD]">
+                <span>Page 1 of 2</span>
+                <span>Sample prepared with fictional data</span>
+            </footer>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <header class="flex justify-between items-end border-b border-black pb-4 mb-8">
+                <div class="flex items-center gap-3">
+                    <img src="http://localhost:3011/local-files/files/1/7fd871ba-aaa0-44dd-8991-aff66ec98af8_logo.png" alt="GIANT" class="h-6 w-auto">
+                    <div class="text-sm tracking-tight">
+                        <span class="font-[900]">GIANT</span><span class="font-[100]">Creative</span>
+                    </div>
+                </div>
+                <div class="text-[10px] font-medium tracking-[0.2em] text-right uppercase">
+                    Riverbend Children's Foundation
+                </div>
+            </header>
+
+            <!-- Omni-channel Results -->
+            <section class="mb-10">
+                <h3 class="text-sm font-semibold tracking-widest uppercase mb-6">Omni-Channel Results</h3>
+                <table class="w-full text-xs tabular">
+                    <thead>
+                        <tr class="text-left border-b border-black">
+                            <th class="py-3 font-semibold">CHANNEL</th>
+                            <th class="py-3 font-semibold">DONORS</th>
+                            <th class="py-3 font-semibold">REVENUE</th>
+                            <th class="py-3 font-semibold">AVG GIFT</th>
+                            <th class="py-3 font-semibold text-right">SHARE</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y border-muted">
+                        <tr>
+                            <td class="py-3">Google Ad Grants</td>
+                            <td class="py-3">412</td>
+                            <td class="py-3">CAD 27,100</td>
+                            <td class="py-3">CAD 65.78</td>
+                            <td class="py-3 text-right">18.2%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Paid Social (Meta)</td>
+                            <td class="py-3">596</td>
+                            <td class="py-3">CAD 34,900</td>
+                            <td class="py-3">CAD 58.56</td>
+                            <td class="py-3 text-right">23.5%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Email</td>
+                            <td class="py-3">734</td>
+                            <td class="py-3">CAD 39,800</td>
+                            <td class="py-3">CAD 54.22</td>
+                            <td class="py-3 text-right">26.8%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Organic Search</td>
+                            <td class="py-3">286</td>
+                            <td class="py-3">CAD 25,300</td>
+                            <td class="py-3">CAD 88.46</td>
+                            <td class="py-3 text-right">17.0%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3">Direct & Other</td>
+                            <td class="py-3">186</td>
+                            <td class="py-3">CAD 21,500</td>
+                            <td class="py-3">CAD 115.59</td>
+                            <td class="py-3 text-right">14.5%</td>
+                        </tr>
+                        <tr class="font-bold bg-muted">
+                            <td class="py-3 px-2">TOTAL</td>
+                            <td class="py-3">2,214</td>
+                            <td class="py-3">CAD 148,600</td>
+                            <td class="py-3">CAD 67.12</td>
+                            <td class="py-3 text-right px-2">100%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="grid grid-cols-2 gap-12 mb-12 items-start">
+                <!-- Share Chart -->
+                <section>
+                    <h3 class="text-[10px] font-semibold tracking-widest uppercase mb-4 text-[#6B6B6B]">Revenue Share %</h3>
+                    <div class="h-[200px] w-full">
+                        <canvas id="donutChart"></canvas>
+                    </div>
+                </section>
+                
+                <!-- What Worked -->
+                <section>
+                    <h3 class="text-[10px] font-semibold tracking-widest uppercase mb-4 text-[#6B6B6B]">What Worked</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-accent font-bold text-lg">CAD 18,700</h4>
+                            <p class="serif text-sm leading-relaxed text-[#121212]">Giving Tuesday email series raised significant momentum in just 48 hours, proving high urgency works for the donor base.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-accent font-bold text-lg">9% Conversion</h4>
+                            <p class="serif text-sm leading-relaxed text-[#121212]">Monthly-donor upsell on the thank-you page is over-performing, converting one-time gifts into recurring impact.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-accent font-bold text-lg">-22% CPA</h4>
+                            <p class="serif text-sm leading-relaxed text-[#121212]">"Stories from Riverbend" video ads cut cost per new donor by 22%, verifying our content-first strategy.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- December Plan -->
+            <section class="p-8 bg-[#090909] text-white">
+                <h3 class="text-sm font-semibold tracking-widest uppercase mb-6">THE GIANT STRATEGY: DECEMBER PLAN</h3>
+                <div class="grid grid-cols-3 gap-8">
+                    <div>
+                        <div class="text-2xl font-black mb-2 opacity-30">01</div>
+                        <h4 class="font-bold mb-2">Matching Gift Push</h4>
+                        <p class="text-xs text-[#BDBDBD] leading-relaxed">Deploying a matching challenge for the final two weeks of December to trigger late-season urgency.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-black mb-2 opacity-30">02</div>
+                        <h4 class="font-bold mb-2">Last-Chance Series</h4>
+                        <p class="text-xs text-[#BDBDBD] leading-relaxed">Aggressive Dec 31 email sequence focusing on tax-receipt deadlines and remaining needs for 2027 programs.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-black mb-2 opacity-30">03</div>
+                        <h4 class="font-bold mb-2">Lapsed Retargeting</h4>
+                        <p class="text-xs text-[#BDBDBD] leading-relaxed">Running specific omni-channel remarketing to donors who gave in 2024/2025 but haven't yet supported 2026.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="absolute bottom-[0.6in] left-[0.6in] right-[0.6in] flex justify-between items-end text-[10px] border-t border-muted pt-4">
+                <div class="text-[#6B6B6B]">
+                    <span class="font-bold text-black">GIANT Creative</span> &middot; London, Ontario &middot; Solutions That Convert.
+                    <div class="mt-1 text-[#BDBDBD]">Sample prepared with fictional data</div>
+                </div>
+                <div class="text-[#BDBDBD]">Page 2 of 2</div>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        function initCharts() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initCharts, 100);
+                return;
+            }
+
+            // Weekly Revenue Bar Chart
+            new Chart(document.getElementById('weeklyChart'), {
+                type: 'bar',
+                data: {
+                    labels: ['Week 45', 'Week 46', 'Week 47', 'Week 48'],
+                    datasets: [{
+                        data: [28400, 33900, 41200, 45100],
+                        backgroundColor: function(context) {
+                            const chart = context.chart;
+                            const {ctx, chartArea} = chart;
+                            if (!chartArea) return null;
+                            const gradient = ctx.createLinearGradient(0, chartArea.bottom, 0, chartArea.top);
+                            gradient.addColorStop(0, '#00FF7F');
+                            gradient.addColorStop(1, '#00FFFF');
+                            return gradient;
+                        },
+                        borderRadius: 0,
+                        barPercentage: 0.6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { 
+                            beginAtZero: true, 
+                            ticks: { 
+                                font: { family: 'Poppins', size: 10 },
+                                callback: value => 'CAD ' + value.toLocaleString() 
+                            },
+                            grid: { borderDash: [5, 5], drawBorder: false }
+                        },
+                        x: { 
+                            ticks: { font: { family: 'Poppins', size: 10 } },
+                            grid: { display: false }
+                        }
+                    }
+                }
+            });
+
+            // Revenue Share Donut
+            new Chart(document.getElementById('donutChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Ad Grants', 'Paid Social', 'Email', 'Organic', 'Direct'],
+                    datasets: [{
+                        data: [27100, 34900, 39800, 25300, 21500],
+                        backgroundColor: ['#00FF7F', '#090909', '#00FFFF', '#BDBDBD', '#F5F5F5'],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                boxWidth: 10,
+                                font: { family: 'Poppins', size: 10 }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+        window.onload = initCharts;
+    </script>
+</body>
+</html>

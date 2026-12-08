@@ -1,0 +1,174 @@
+{
+  "company_slug": "salopek-consulting",
+  "extracted_at": "2026-12-02T19:12:10.378Z",
+  "url": "https://salopekconsulting.com/",
+  "title": "HR Consulting | Fractional Human Resource Consultants | Salopek",
+  "site_name": "Salopek HR",
+  "description": "Canada-wide HR Consulting support for over 19+ years. Tailored, flexible outsourced human resource services. No retainers - hourly HR on-call support.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Salopek Consulting",
+    "source": "https://salopekconsulting.com/wp-content/uploads/salopek-logo-new.png"
+  },
+  "og_image": "https://salopekconsulting.com/wp-content/uploads/Blog-Banner-for-Website-Content-5-e1792014020918.webp",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://salopekconsulting.com/wp-content/uploads/cropped-square-logo-1-32x32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://salopekconsulting.com/wp-content/uploads/cropped-square-logo-1-192x192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://salopekconsulting.com/wp-content/uploads/cropped-square-logo-1-180x180.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#4a4a4a",
+    "heading": "#4a4a4a",
+    "primary": "#0aa3f3",
+    "secondary": null,
+    "button": "#0aa3f3",
+    "link": "#0aa3f3",
+    "darkSurface": null,
+    "allAccents": [
+      "#0aa3f3"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Lato",
+    "body": "Montserrat",
+    "stacks": {
+      "body": "Montserrat, sans-serif",
+      "loaded": [
+        "Lato",
+        "Montserrat"
+      ],
+      "h1": "Lato, sans-serif",
+      "h2": "Lato, sans-serif",
+      "nav": "Lato, sans-serif",
+      "button": "Lato, sans-serif"
+    },
+    "sources": [
+      "https://fonts.googleapis.com/",
+      "https://fonts.googleapis.com/css?family=Lato%3A100%2C100italic%2C300%2C300italic%2Cregular%2Citalic%2C700%2C700italic%2C900%2C900italic%7CMontserrat%3A100%2C200%2C300%2Cregular%2C500%2C600%2C700%2C800%2C900%2C100italic%2C200italic%2C300italic%2Citalic%2C500italic%2C600italic%2C700italic%2C800italic%2C900italic%7CMontserrat%3A700"
+    ]
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "great workplaces are built, not born.",
+      "tailored hr consulting support. real business impact."
+    ],
+    "h2": [
+      "did you know?",
+      "Numbers don’t lie – studies show organizations with strong workplace culture experience",
+      "don’t just take our word for it.",
+      "Trusted by hundreds of businesses nationwide with their HR Consulting Needs",
+      "services by design, not default.",
+      "faces to the name.",
+      "Vanessa Salopek",
+      "David Monaghan"
+    ],
+    "nav": [
+      "SERVICES",
+      "HUMAN RESOURCES",
+      "COMPENSATION & BENEFITS",
+      "CONFIDENTIAL EMPLOYEE HOTLINE",
+      "DOWNSIZING SERVICES",
+      "EMPLOYMENT LEGISLATION",
+      "EMPLOYEE RELATIONS- HR ON CALL",
+      "OCCUPATIONAL HEALTH & SAFETY",
+      "OUTPLACEMENT SERVICES",
+      "PERFORMANCE MANAGEMENT"
+    ],
+    "buttons": [
+      "HR E-STORE",
+      "Contact Us for a FREE Consultation",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 7491,
+      "roles": [
+        "text",
+        "link",
+        "background",
+        "heading",
+        "page"
+      ]
+    },
+    {
+      "hex": "#a2a2a2",
+      "weight": 1680,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#0aa3f3",
+      "weight": 1268,
+      "roles": [
+        "background",
+        "button",
+        "border",
+        "link"
+      ]
+    },
+    {
+      "hex": "#4a4a4a",
+      "weight": 485,
+      "roles": [
+        "text",
+        "heading",
+        "border"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 32,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#fff9c0",
+      "weight": 25,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#ebebeb",
+      "weight": 14,
+      "roles": [
+        "border"
+      ]
+    },
+    {
+      "hex": "#f4f4f4",
+      "weight": 5,
+      "roles": [
+        "background"
+      ]
+    }
+  ]
+}

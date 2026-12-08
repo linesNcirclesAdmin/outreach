@@ -1,0 +1,165 @@
+{
+  "company_slug": "pace-creative-group",
+  "extracted_at": "2026-12-01T15:02:25.714Z",
+  "url": "https://creativepace.com/",
+  "title": "Digital Enablement Marketing Agency | Pace Creative",
+  "site_name": "Pace Creative",
+  "description": "Pace Creative is an award-winning full-service digital enablement agency working with visionary executives to get results.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Pace Creative",
+    "source": "https://creativepace.com/wp-content/uploads/2025/04/pcg-logo.svg"
+  },
+  "og_image": "https://creativepace.com/wp-content/uploads/2026/02/floatingblocks.jpg",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://creativepace.com/wp-content/uploads/2026/03/favicon.svg"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://creativepace.com/wp-content/uploads/2026/03/favicon.svg"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://creativepace.com/wp-content/uploads/2026/03/favicon.svg"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#2b2b2b",
+    "heading": "#2b2b2b",
+    "primary": "#6B29D6",
+    "secondary": "#d7c8f9",
+    "button": "#ffffff",
+    "link": "#248284",
+    "darkSurface": null,
+    "allAccents": [
+      "#248284",
+      "#1e73be",
+      "#d7c8f9",
+      "#6b29d6"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Geomanist Medium",
+    "body": "Geomanist",
+    "stacks": {
+      "body": "Geomanist",
+      "loaded": [
+        "slick",
+        "Geomanist",
+        "Geomanist Medium",
+        "Geomanist Book"
+      ],
+      "h1": "\"Geomanist Medium\"",
+      "h2": "Geomanist",
+      "nav": null,
+      "button": null
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Fill in the conten gap with a Full-Service Marketing Communications Agency"
+    ],
+    "h2": [
+      "Need New Materials?",
+      "Need Better Results?",
+      "Industries We Work With",
+      "Follow us",
+      "Resources",
+      "Read Our eBook",
+      "What Clients Say",
+      "Ready to Start Your Digital Enablement Journey?"
+    ],
+    "nav": [
+      "SERVICES",
+      "INDUSTRIES",
+      "WORK",
+      "RESOURCES",
+      "ABOUT",
+      "CONTACT US"
+    ],
+    "buttons": [
+      "LET’S TALK",
+      "Explore Digital Marketing Services",
+      "Explore Design Services",
+      "Explore Website Development Services",
+      "Explore Strategic Content Services",
+      "Marketing Strategy for Business Growth",
+      "Content for Business Success",
+      "Outbound Marketing for High-Value Leads"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6908,
+      "roles": [
+        "background",
+        "link",
+        "text",
+        "border",
+        "button",
+        "page"
+      ]
+    },
+    {
+      "hex": "#2b2b2b",
+      "weight": 1067,
+      "roles": [
+        "text",
+        "heading",
+        "link"
+      ]
+    },
+    {
+      "hex": "#248284",
+      "weight": 240,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#1e73be",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#d7c8f9",
+      "weight": 60,
+      "roles": [
+        "heading"
+      ]
+    },
+    {
+      "hex": "#6b29d6",
+      "weight": 30,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#f4f4f4",
+      "weight": 8,
+      "roles": [
+        "border"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "Pace Creative",
+  "grid_slides": "1,4,6"
+}

@@ -1,0 +1,138 @@
+{
+  "company_slug": "giant-creative",
+  "extracted_at": "2026-11-30T21:08:44.050Z",
+  "url": "https://giantcreative.ca/",
+  "title": "GIANT Creative - Digital Marketing Agency - London ON",
+  "site_name": "GIANT Creative",
+  "description": "As a premier marketing agency, GIANT Creative helps brands and organizations magnify their visibility, credibility, and profitability.",
+  "logo": {
+    "file": "logo_mark.svg",
+    "png": "logo_wordmark.png",
+    "onsite": "logo_wordmark.png",
+    "kind": "svg",
+    "text": "GIANT Creative",
+    "source": "sticky-header G mark (svg.g-logo) on giantcreative.ca",
+    "on_dark_background": false
+  },
+  "og_image": "https://giantcreative.ca/media/Giant-SocialPreview.jpg",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://giantcreative.ca/favicon.ico"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#121212",
+    "heading": "#090909",
+    "primary": "#00FF7F",
+    "secondary": null,
+    "button": "#00FF7F",
+    "link": "#090909",
+    "darkSurface": "#090909",
+    "allAccents": [
+      "#00ff7f"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Tiempos Text",
+    "stacks": {
+      "body": "\"Tiempos Text\", ui-serif, Georgia, Cambria, \"Times New Roman\", Times, serif",
+      "loaded": [
+        "Poppins",
+        "Tiempos Text",
+        "Tiempos Headline",
+        "Cabinet Grotesk"
+      ],
+      "h1": "Poppins, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h2": "Poppins, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "nav": null,
+      "button": "Poppins, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [],
+    "h2": [
+      "Solutions That Convert",
+      "Discover how collaborative, strategic and innovative thinking delivers big results.",
+      "We turn your concepts into unforgettable visual experiences.",
+      "Regardless of your operation’s size, collaboration toward a shared goal leads to success.",
+      "We’ve partnered with some truly amazing brands and organizations – locally, nationally, and internationally.",
+      "Unleash Your Non Profit's Potential with Omni-Channel Marketing",
+      "Be inspired and informed."
+    ],
+    "nav": [
+      "STRATEGY",
+      "SUCCESSES",
+      "LET'S TALK!",
+      "About",
+      "Strategy",
+      "Verticals",
+      "Solutions",
+      "Successes",
+      "Insights",
+      "Contact"
+    ],
+    "buttons": [
+      "ABOUT",
+      "SERVICES",
+      "VERTICALS",
+      "SOLUTIONS",
+      "STRATEGY",
+      "SUCCESSES",
+      "LET'S TALK!",
+      "THE GIANT STRATEGY"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#090909",
+      "weight": 2717,
+      "roles": [
+        "link",
+        "background",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 1224,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#00ff7f",
+      "weight": 407,
+      "roles": [
+        "background",
+        "button",
+        "border"
+      ]
+    },
+    {
+      "hex": "#121212",
+      "weight": 60,
+      "roles": [
+        "heading"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 45,
+      "roles": [
+        "link",
+        "text"
+      ]
+    }
+  ],
+  "grid_slides": "1,2,5",
+  "notes": "Hero: huge heavy GIANT (video inside letters) + ultra-thin Creative (Poppins 100), thin black rule, Poppins light body; green pill CTA LET'S TALK!; nav caps with green chevrons. Fonts loaded: Poppins, Tiempos Text/Headline, Cabinet Grotesk.",
+  "logo_checked": true
+}

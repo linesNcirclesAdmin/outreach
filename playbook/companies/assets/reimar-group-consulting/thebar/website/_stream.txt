@@ -1,0 +1,319 @@
+data: {"interaction_started":73}
+
+data: "[\n  {\n    "
+
+data: "\"message\": \"Initializing Bridge Street Bakery project with Reimar Group branding guidelines...\",\n    \"project_name\": \"bridge_street_"
+
+data: "bakery_launch\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \""
+
+data: "code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {"
+
+data: "\n    \"message\": \"Designing the dual-tone hero section and custom SVG storefront illustration...\",\n    \"project_name\": \"bridge_"
+
+data: "street_bakery_launch\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Crafting impact cards and wholesale partnership sections...\",\n    \"project_name\": \"bridge_"
+
+data: "street_bakery_launch\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Integrating Reimar Group logo and finalizing mobile responsiveness...\",\n    \"project_name\": \"bridge_"
+
+data: "street_bakery_launch\",\n    \"version\": 1,\n    \"file_name\": \"index"
+
+data: ".html\",\n    \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n"
+
+data: "    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width"
+
+data: ", initial-scale=1.0\\\">\\n    <title>Bridge Street Bakery | Every Loaf Builds a Future</"
+
+data: "title>\\n    <meta name=\\\"description\\\" content=\\\"Opening Spring 2027. A social enterprise by Harbour Bridge Community"
+
+data: " Services training youth facing barriers to employment.\\\">\\n    <script src=\\\"https://cdn.tailwindcss.com\\\"></script>\\n    <"
+
+data: "link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\">\\n    <link rel=\\\"preconnect\\\" href"
+
+data: "=\\\"https://fonts.gstatic.com\\\" crossorigin>\\n    <link href=\\\"https://fonts.googleapis.com/css2"
+
+data: "?family=Open+Sans:wght@400;700;800&display=swap\\\" rel=\\\"stylesheet"
+
+data: "\\\">\\n    <style>\\n        body {\\n            font-family: 'Open Sans', sans-serif;\\"
+
+data: "n            color: #111111;\\n        }\\n        .bg-crimson {\\n"
+
+data: "            background-color: #AE1B23;\\n        }\\n        .text-crimson {\\n            "
+
+data: "color: #AE1B23;\\n        }\\n        .border-crimson {\\n            border-"
+
+data: "color: #AE1B23;\\n        }\\n        .bg-dark-crimson {\\n            "
+
+data: "background-color: #8A1622;\\n        }\\n        .gradient-swirl {\\n            "
+
+data: "background: linear-gradient(135deg, #E8531F 0%, #F7"
+
+data: "A823 100%);\\n        }\\n        .btn-outline-white {\\n            border:"
+
+data: " 2px solid white;\\n            border-radius: 8px;\\n            transition: all 0."
+
+data: "3s ease;\\n        }\\n        .btn-outline-white:hover {\\n            background-color:"
+
+data: " white;\\n            color: #AE1B23;\\n        }\\n        .btn-white-fill"
+
+data: " {\\n            background-color: white;\\n            color: #111111;\\n            border-radius: "
+
+data: "8px;\\n            transition: all 0.3s ease;\\n        }\\n        .btn-white"
+
+data: "-fill:hover {\\n            background-color: #F4F4F4;\\n        }\\n        "
+
+data: ".impact-card-white {\\n            border: 2px solid #111111;\\n        "
+
+data: "}\\n        .nav-link:hover {\\n            color: #AE1B23;\\n        }\\n    "
+
+data: "</style>\\n</head>\\n<body class=\\\"bg-white\\\">\\n\\n    <!-- Header -->\\"
+
+data: "n    <header class=\\\"bg-white border-b border-gray-100 sticky top-0 z"
+
+data: "-50\\\">\\n        <div class=\\\"max-w-[1440px] mx-auto px-6"
+
+data: " h-20 flex items-center justify-between\\\">\\n            <div class=\\\"flex items-center gap-3\\\">\\"
+
+data: "n                <svg width=\\\"32\\\" height=\\\"32\\\" viewBox=\\\"0 0 24 24"
+
+data: "\\\" fill=\\\"none\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\">\\n                    <path d"
+
+data: "=\\\"M17 18C15.8954 18 15 17."
+
+data: "1046 15 16C15 14.8954 15.895"
+
+data: "4 14 17 14C18.1046 14 19 14."
+
+data: "8954 19 16C19 17.1046 18"
+
+data: ".1046 18 17 18ZM7 18C5.89543"
+
+data: " 18 5 17.1046 5 16C5 14."
+
+data: "8954 5.89543 14 7 14C8.1"
+
+data: "0457 14 9 14.8954 9 16C9"
+
+data: " 17.1046 8.10457 18 7 18"
+
+data: "ZM12 18C10.8954 18 10 17.104"
+
+data: "6 10 16C10 14.8954 10.8954 14"
+
+data: " 12 14C13.1046 14 14 14."
+
+data: "8954 14 16C14 17.1046 13"
+
+data: ".1046 18 12 18ZM12 2C6.4771"
+
+data: "5 2 2 6.47715 2 12C2 17.52"
+
+data: "28 6.47715 22 12 22C17.5"
+
+data: "228 22 22 17.5228 22 12C22 6"
+
+data: ".47715 17.5228 22 12 22\\\""
+
+data: " stroke=\\\"#AE1B23\\\" stroke-width=\\\"1.5\\\" />\\n                    <path d=\\\""
+
+data: "M4 12C4 7.58172 7.58172 4 1"
+
+data: "2 4C16.4183 4 20 7.58172 2"
+
+data: "0 12\\\" stroke=\\\"#AE1B23\\\" stroke-width=\\\"1.5\\\" />\\"
+
+data: "n                </svg>\\n                <span class=\\\"text-2xl font-[800] tracking-tight\\\">Bridge Street Bakery</span>"
+
+data: "\\n            </div>\\n            \\n            <nav class=\\\"hidden md:flex items-center gap-8"
+
+data: "\\\">\\n                <a href=\\\"#\\\" class=\\\"nav-link font-bold text-sm uppercase tracking-wider"
+
+data: "\\\">Menu</a>\\n                <a href=\\\"#\\\" class=\\\"nav-link font-bold text-sm uppercase"
+
+data: " tracking-wider\\\">Our Mission</a>\\n                <a href=\\\"#\\\" class=\\\"nav-link font-bold"
+
+data: " text-sm uppercase tracking-wider\\\">Wholesale</a>\\n                <a href=\\\"#\\\" class=\\\"nav-"
+
+data: "link font-bold text-sm uppercase tracking-wider\\\">Visit</a>\\n                <a href=\\\"#\\\" class"
+
+data: "=\\\"bg-crimson text-white px-6 py-2.5 rounded-lg font-bold hover:bg-dark-crim"
+
+data: "son transition-colors\\\">Visit us</a>\\n            </nav>\\n\\n            <button class=\\\"md:hidden\\\">\\"
+
+data: "n                <img src=\\\"https://api.iconify.design/fa6-solid/bars.svg\\\""
+
+data: " class=\\\"w-6 h-6\\\" />\\n            </button>\\n        </div>\\n    </header"
+
+data: ">\\n\\n    <!-- Hero Section -->\\n    <section class=\\\"flex flex-col lg:flex-"
+
+data: "row min-h-[600px]\\\">\\n        <!-- Left Illustration -->\\n        <div class=\\\"lg:w-"
+
+data: "1/2 bg-white flex items-center justify-center p-12\\\">\\n            <svg viewBox=\\\"0 0 5"
+
+data: "00 400\\\" class=\\\"w-full max-w-lg\\\">\\n                <!-- Ground -->\\n                <line"
+
+data: " x1=\\\"50\\\" y1=\\\"350\\\" x2=\\\"450\\\" y2=\\\"350\\\" stroke"
+
+data: "=\\\"#111111\\\" stroke-width=\\\"4\\\" />\\n                <!-- Building Structure -->\\n                <"
+
+data: "rect x=\\\"100\\\" y=\\\"100\\\" width=\\\"300\\\" height=\\\"250\\\" fill=\\\"none"
+
+data: "\\\" stroke=\\\"#AE1B23\\\" stroke-width=\\\"4\\\" />\\n                <!-- Awning -->\\n                <"
+
+data: "path d=\\\"M90 100 L410 100 L390 140"
+
+data: " L110 140 Z\\\" fill=\\\"#AE1B23\\\" />\\n                <path d=\\\""
+
+data: "M110 140 Q130 160 150 140 Q17"
+
+data: "0 160 190 140 Q210 160 23"
+
+data: "0 140 Q250 160 270 140 Q29"
+
+data: "0 160 310 140 Q330 160 35"
+
+data: "0 140 Q370 160 390 140\\\" fill=\\\"#F"
+
+data: "7A823\\\" />\\n                <!-- Windows -->\\n                <rect x=\\\"130\\\" y=\\\"18"
+
+data: "0\\\" width=\\\"80\\\" height=\\\"100\\\" fill=\\\"none\\\" stroke=\\\"#111111\\\""
+
+data: " stroke-width=\\\"2\\\" />\\n                <line x1=\\\"130\\\" y1=\\\"230\\\" x2=\\\""
+
+data: "210\\\" y2=\\\"230\\\" stroke=\\\"#111111\\\" stroke-width"
+
+data: "=\\\"1\\\" />\\n                <line x1=\\\"170\\\" y1=\\\"180\\\" x2=\\\""
+
+data: "170\\\" y2=\\\"280\\\" stroke=\\\"#111111\\\" stroke-width"
+
+data: "=\\\"1\\\" />\\n                <!-- Door -->\\n                <rect x=\\\"260\\\" y=\\\"1"
+
+data: "80\\\" width=\\\"70\\\" height=\\\"170\\\" fill=\\\"none\\\" stroke=\\\"#AE1B"
+
+data: "23\\\" stroke-width=\\\"3\\\" />\\n                <circle cx=\\\"315\\\" cy=\\\"2"
+
+data: "65\\\" r=\\\"4\\\" fill=\\\"#111111\\\" />\\n                <!-- Display -->"
+
+data: "\\n                <path d=\\\"M145 255 Q170 240 195"
+
+data: " 255\\\" stroke=\\\"#F7A823\\\" stroke-width=\\\"3\\\" fill=\\\"none\\\" />"
+
+data: "\\n                <path d=\\\"M145 270 Q170 255 195"
+
+data: " 270\\\" stroke=\\\"#F7A823\\\" stroke-width=\\\"3\\\" fill=\\\"none"
+
+data: "\\\" />\\n            </svg>\\n        </div>\\n\\n        <!-- Right Content -->\\n        <div class"
+
+data: "=\\\"lg:w-1/2 bg-crimson p-12 lg:p-24 flex flex-col justify-"
+
+data: "center text-white relative\\\">\\n            <div class=\\\"absolute top-8 right-8 bg-white p-2 rounded-xl"
+
+data: "\\\">\\n                <img src=\\\"http://localhost:3011/local-files/files/1/f"
+
+data: "dd9ba97-3f07-4801-a8d9-b96e"
+
+data: "78181850_logo.png\\\" alt=\\\"Reimar Group Logo\\\" style=\\\"height: 3"
+
+data: "6px; width: auto;\\\" />\\n            </div>\\n            \\n            <h1 class=\\\"text-5"
+
+data: "xl lg:text-7xl font-[800] mb-8 leading-tight\\\">Every loaf builds a"
+
+data: " future.</h1>\\n            <p class=\\\"text-xl lg:text-2xl mb-12 opacity-9"
+
+data: "0 max-w-xl\\\">\\n                Opening spring 2027 on Bridge Street. Each purchase funds paid"
+
+data: " training for youth facing barriers to work.\\n            </p>\\n            \\n            <div class=\\\"flex flex"
+
+data: "-wrap gap-4\\\">\\n                <a href=\\\"#\\\" class=\\\"btn-outline-white px-8 py-4 font"
+
+data: "-bold text-lg inline-block\\\">See the menu</a>\\n                <a href=\\\"#\\\" class=\\\""
+
+data: "btn-white-fill px-8 py-4 font-bold text-lg inline-block\\\">Our mission</a>"
+
+data: "\\n            </div>\\n        </div>\\n    </section>\\n\\n    <!-- Impact Row -->\\n"
+
+data: "    <section class=\\\"py-20 px-6 max-w-[1440px] mx-auto"
+
+data: "\\\">\\n        <div class=\\\"grid md:grid-cols-2 gap-8\\\">\\n            <!-- Card 1 -->"
+
+data: "\\n            <div class=\\\"bg-crimson text-white p-12 rounded-lg flex flex-col items"
+
+data: "-center text-center\\\">\\n                <img src=\\\"https://api.iconify.design/fa6-"
+
+data: "solid/briefcase.svg?color=white\\\" class=\\\"w-12 h-12 mb-6"
+
+data: "\\\" alt=\\\"Jobs\\\" />\\n                <h3 class=\\\"text-3xl lg:text-4xl font"
+
+data: "-[800]\\\">12 paid training positions every year</h3>\\n            </div>\\n            <!-- Card 2 -->\\n            "
+
+data: "<div class=\\\"bg-white impact-card-white p-12 rounded-lg flex flex-col items-center text-center"
+
+data: "\\\">\\n                <img src=\\\"https://api.iconify.design/fa6-solid/chart-line.svg?color"
+
+data: "=black\\\" class=\\\"w-12 h-12 mb-6\\\" alt=\\\"Growth\\\" />\\n                <"
+
+data: "h3 class=\\\"text-3xl lg:text-4xl font-[800]\\\">70%"
+
+data: " of trainees employed within 6 months</h3>\\n            </div>\\n        </div>\\n    </section>\\n\\"
+
+data: "n    <!-- Wholesale Section -->\\n    <section class=\\\"py-24 bg-light-grey text-center border"
+
+data: "-y border-gray-200\\\">\\n        <div class=\\\"max-w-3xl mx-auto px-"
+
+data: "6\\\">\\n            <div class=\\\"w-16 h-1 gradient-swirl mx-auto mb-8"
+
+data: "\\\"></div>\\n            <h2 class=\\\"text-4xl font-[800] mb-6\\\">"
+
+data: "Wholesale for local businesses</h2>\\n            <p class=\\\"text-xl mb-10 text-gray-"
+
+: ping
+
+data: "700\\\">\\n                Support social impact at scale. From local cafés to corporate pantries, we provide artisanal bread and pastries that"
+
+data: " make a difference.\\n            </p>\\n            <a href=\\\"#\\\" class=\\\"bg-crimson text-"
+
+data: "white px-10 py-4 rounded-lg font-bold text-lg hover:bg-dark-crimson transition-colors inline"
+
+data: "-block\\\">Become a wholesale partner</a>\\n        </div>\\n    </section>\\n\\n    <!-- Footer -->\\"
+
+data: "n    <footer class=\\\"py-12 bg-white\\\">\\n        <div class=\\\"max-w-[14"
+
+data: "40px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap"
+
+data: "-8\\\">\\n            <div class=\\\"flex items-center gap-4\\\">\\n                <span class=\\\"text-sm text-"
+
+data: "gray-500 font-bold uppercase tracking-widest\\\">Strategy by</span>\\n                <img src=\\\""
+
+data: "http://localhost:3011/local-files/files/1/fdd9ba97-"
+
+data: "3f07-4801-a8d9-b96e78181"
+
+data: "850_logo.png\\\" alt=\\\"Reimar Group\\\" style=\\\"height: 32px; width: auto;"
+
+data: "\\\" />\\n            </div>\\n            \\n            <div class=\\\"text-center md:text-right\\\">\\n                <"
+
+data: "p class=\\\"text-xs text-gray-400 mb-2 italic\\\">Sample prepared with fictional data</p>\\n                <"
+
+data: "p class=\\\"text-sm text-gray-600 font-bold\\\">&copy; 2026 Bridge Street Bakery."
+
+data: " All rights reserved.</p>\\n            </div>\\n        </div>\\n    </footer>\\n\\n</body>\\n"
+
+data: "</html>\",\n    \"edits\": [],\n    \"final_message\": \"The Bridge Street Bakery launch page has"
+
+data: " been successfully built. \\n\\nKey features included:\\n- **Authentic Branding**: Used the exact Reimar Group crimson (#AE1"
+
+data: "B23) and dark crimson accents.\\n- **Logo Integration**: Reimar Group logo positioned on white badges as requested.\\n-"
+
+data: " **Custom Illustration**: A unique inline SVG bakery storefront in crimson, amber, and black.\\n- **Responsive Layout**: A"
+
+data: " desktop-first design that adapts seamlessly to tablet and mobile screens.\\n- **High-Impact Messaging**: Clear calls to action and"
+
+data: " value cards highlighting the social mission of training 12 youth annually.\\n- **Reimar Strategy Footer**: Explicitly branded as"
+
+data: " a Reimar Group strategy product with the required disclaimer.\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"19","prompt":"Create a one-page LAUNCH PAGE for 'Bridge Street Bakery', a social enterprise by Harbour Bridge Community Services. \n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans' (700/800 for headlines, 400 for body).\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Light Grey #F4F4F4. Gradient accent: #E8531F to #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' (36-48px tall). On crimson sections, place it on a white rounded badge.\n- Icons: Simple thin-line icons (SVG).\n- Visuals: One inline SVG illustration of a bakery storefront in crimson, amber, and black.\n\nSECTIONS:\n1. Header: White background, client wordmark 'Bridge Street Bakery' (Open Sans 800, black, with a small crimson bread icon), nav (Menu, Our Mission, Wholesale, Visit), crimson button 'Visit us'.\n2. Hero: Split layout. Left: SVG bakery storefront illustration. Right: Solid crimson block (#AE1B23) with white text: 'Every loaf builds a future.' and 'Opening spring 2027 on Bridge Street. Each purchase funds paid training for youth facing barriers to work.' Buttons: Outlined white (2px border, 8px corners) 'See the menu' and white-filled variant 'Our mission'.\n3. Impact Row: Two cards. Card 1 (Crimson): '12 paid training positions every year'. Card 2 (White with 2px black border): '70% of trainees employed within 6 months'.\n4. Wholesale: White section, black text, crimson button 'Become a wholesale partner'.\n5. Footer: 'Strategy by Reimar Group' with logo, and small grey text 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":18,"datetime":"2026-12-01T15:55:40.682Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/81819ba7-fb98-4007-b05d-788fd46934fe_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page LAUNCH PAGE for 'Bridge Street Bakery', a social enterprise by Harbour Bridge Community Services. \n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans' (700/800 for headlines, 400 for body).\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Light Grey #F4F4F4. Gradient accent: #E8531F to #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' (36-48px tall). On crimson sections, place it on a white rounded badge.\n- Icons: Simple thin-line icons (SVG).\n- Visuals: One inline SVG illustration of a bakery storefront in crimson, amber, and black.\n\nSECTIONS:\n1. Header: White background, client wordmark 'Bridge Street Bakery' (Open Sans 800, black, with a small crimson bread icon), nav (Menu, Our Mission, Wholesale, Visit), crimson button 'Visit us'.\n2. Hero: Split layout. Left: SVG bakery storefront illustration. Right: Solid crimson block (#AE1B23) with white text: 'Every loaf builds a future.' and 'Opening spring 2027 on Bridge Street. Each purchase funds paid training for youth facing barriers to work.' Buttons: Outlined white (2px border, 8px corners) 'See the menu' and white-filled variant 'Our mission'.\n3. Impact Row: Two cards. Card 1 (Crimson): '12 paid training positions every year'. Card 2 (White with 2px black border): '70% of trainees employed within 6 months'.\n4. Wholesale: White section, black text, crimson button 'Become a wholesale partner'.\n5. Footer: 'Strategy by Reimar Group' with logo, and small grey text 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page FEASIBILITY STUDY SUMMARY for 'Bridge Street Bakery'. US Letter portrait, print-ready, 0.6in margins.\n\nBRANDING (Reimar Group style):\n- Font: 'Open Sans'.\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF. \n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png'.\n- No stock photos. Use inline SVG for charts.\n\nCONTENT:\nPage 1:\n- Header: Logo left, 'FEASIBILITY STUDY · SUMMARY' in small black caps right, crimson rule below.\n- Title: 'Bridge Street Bakery' (Open Sans 800) with 'Harbour Bridge Community Services · Social enterprise feasibility' subtitle.\n- Verdict: Large crimson box, white text: 'Verdict: Feasible with conditions'.\n- Key Numbers: 4 black-bordered boxes: Start-up cost CAD 285,000 · Break-even month 20 · Year-3 revenue CAD 610,000 · 12 trainees a year.\n- Funding: 'Start-up funding' donut chart (Grants 140k, Loan 95k, Bonds 50k) using crimson, dark crimson, amber.\n\nPage 2:\n- Revenue: 'Revenue forecast' bar chart (Year 1: 410k, Year 2: 520k, Year 3: 610k) with labels.\n- Market: 3 points (2,800 weekday foot traffic, 3 wholesale prospects, nearest competitor 900m).\n- Conditions: 3 numbered rows with crimson badges: 1. Secure anchor wholesale contract, 2. Hire experienced manager, 3. Keep rent under 9%.\n- Footer: 'Reimar Group · Your Training and Strategy Partner.' and 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide presentation for 'Harbour Bridge Community Services' regarding their FINANCIAL SUSTAINABILITY PLAN. 16:9 format.\n\nBRANDING (Reimar Group style):\n- Palette: Crimson #AE1B23, Dark Crimson #8A1622, Black #111111, White #FFFFFF, Orange #E8531F, Amber #F7A823.\n- Logo: Use 'http://localhost:3011/local-files/files/1/fdd9ba97-3f07-4801-a8d9-b96e78181850_logo.png' top-left on every slide (on a white badge if slide is crimson).\n- Charts: Use Chart.js or inline SVG.\n\nSLIDES:\n1. Cover: Solid crimson slide, white text 'Financial Sustainability Plan 2027–2029', 'Harbour Bridge Community Services · Board of Directors · January 2027'.\n2. Risk Assessment: Title 'If you lost your main funder...', large '62%' in crimson. Subtext: 'of our revenue comes from one government funder today' and brief line on risk.\n3. Revenue Target: Title 'Where we're headed'. Donut chart of 2029 mix: Government 45%, SE 22%, Donors 18%, Foundations 10%, Events 5%. Use brand colors.\n4. Social Enterprise: Title 'Bridge Street Bakery'. 3 cards (alternating crimson and white/black border): CAD 610,000 Year-3 revenue, break-even month 20, CAD 48,000 surplus to programs.\n5. Timeline: Title 'Our roadmap'. 2027: Launch bakery; 2028: New partners/monthly giving; 2029: Main funder at 45%.\n6. Closing: 'Your Training and Strategy Partner.' in black with crimson underline. Footer: 'Sample prepared with fictional data'.","project":"bridge_street_bakery_launch","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":18,"interactionId":73,"_toolMetadata":{"durationMs":17363,"modelVersion":"gemini-3-flash-preview","responseId":"_O0Oa8LRM7-j5NoPhNbmgA0","promptTokenCount":9483,"candidatesTokenCount":4026,"totalTokenCount":13509,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":53,"type":"websites","project":"bridge_street_bakery_launch","version":1,"entry":"index.html","files":["index.html"],"chatId":19,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T15:55:58.165Z","updatedAt":"2026-12-01T15:55:58.165Z"}}
+
+event: end
+data: {}
+

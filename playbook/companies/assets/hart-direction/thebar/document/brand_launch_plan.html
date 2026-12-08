@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand & Launch Plan - AeroDry 900</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        @page { size: 215.9mm 279.4mm; margin: 0; }
+        :root {
+            --teal: #008285;
+            --deep-teal: #005970;
+            --charcoal: #545051;
+            --orange: #E34C26;
+            --gold: #EFB534;
+            --aqua: #AEDFE4;
+            --light-grey: #F5F7F7;
+        }
+        body { margin: 0; background: #e5e7eb; font-family: 'Poppins', sans-serif; color: var(--charcoal); font-weight: 300; }
+        .sheets { display: flex; flex-direction: column; align-items: center; align-items: safe center; gap: 24px; padding: 24px; }
+        .sheet { width: 215.9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0; overflow: hidden; position: relative; background: #fff; padding: 0.6in; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: flex; flex-direction: column; }
+        
+        h1 { font-weight: 800; font-size: 32pt; line-height: 1.1; margin: 0; }
+        h2 { font-weight: 700; font-size: 18pt; margin-bottom: 12pt; display: flex; align-items: center; gap: 8px; }
+        .label-caps { font-weight: 500; font-size: 10pt; letter-spacing: 0.05em; text-transform: uppercase; }
+        
+        .triangle { width: 0; height: 0; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid var(--orange); display: inline-block; }
+        .triangle-orange { border-left-color: var(--orange); }
+        .triangle-deep-teal { border-left-color: var(--deep-teal); }
+        .triangle-teal { border-left-color: var(--teal); }
+        .triangle-gold { border-left-color: var(--gold); }
+        .triangle-aqua { border-left-color: var(--aqua); }
+
+        .callout { background: linear-gradient(135deg, var(--teal), var(--deep-teal)); color: white; padding: 24pt; border-radius: 4px; margin: 20pt 0; }
+        .card { border: 1px solid #e2e8f0; padding: 16pt; border-radius: 4px; flex: 1; }
+        .target-box { text-align: center; flex: 1; padding: 12pt; border-right: 1px solid #eee; }
+        .target-box:last-child { border-right: none; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 12pt; }
+        th { text-align: left; background: var(--light-grey); padding: 8pt; font-weight: 500; border-bottom: 2px solid var(--teal); }
+        td { padding: 8pt; border-bottom: 1px solid #eee; font-size: 10pt; }
+
+        .timeline { display: flex; justify-content: space-between; position: relative; margin: 40pt 0; padding-top: 20pt; }
+        .timeline::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: #eee; }
+        .timeline-item { width: 18%; position: relative; }
+        .timeline-dot { position: absolute; top: -24px; left: 0; }
+
+        footer { margin-top: auto; border-top: 1px solid #eee; padding-top: 12pt; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: #999; }
+
+        @media print {
+            body, .sheets { background: none; margin: 0; padding: 0; gap: 0; }
+            .sheet { box-shadow: none; margin: 0; break-after: page; }
+            .sheet:last-child { break-after: auto; }
+            .no-print { display: none !important; }
+            * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        #print-button { position: fixed; bottom: 24px; right: 24px; background: var(--orange); color: white; padding: 12px 24px; border-radius: 2px; font-weight: 600; cursor: pointer; border: none; box-shadow: 0 4px 12px rgba(0,0,0,.2); z-index: 100; }
+    </style>
+</head>
+<body>
+    <button class="no-print" id="print-button">Print Plan</button>
+
+    <main class="sheets">
+        <!-- PAGE 1 -->
+        <div class="sheet" id="page-1">
+            <header class="flex justify-between items-center mb-12">
+                <img src="http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png" alt="Hart Direction" style="height: 42px;">
+                <div class="flex items-center gap-2">
+                    <span class="triangle"></span>
+                    <span class="label-caps">Brand & Launch Plan</span>
+                </div>
+            </header>
+
+            <section class="mb-8">
+                <h1 id="main-title">AeroDry 900 Launch</h1>
+                <p class="text-[18pt] font-medium mt-1" style="color: var(--teal)">Northfield Grain Systems &middot; February 2027</p>
+            </section>
+
+            <section class="callout">
+                <p class="label-caps mb-2 opacity-80">The Message</p>
+                <p class="text-[24pt] font-bold leading-tight uppercase">Dry more. Burn less.<br>Watch it from your phone.</p>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="label-caps"><span class="triangle triangle-deep-teal"></span> Who we're talking to</h2>
+                <div class="flex gap-6 mt-4">
+                    <div class="card">
+                        <p class="font-bold mb-3">Grain Farmers (1,000+ acres)</p>
+                        <ul class="space-y-2 text-[10pt]">
+                            <li><span class="triangle triangle-orange scale-75 mr-2"></span>Focused on efficiency and harvest speed</li>
+                            <li><span class="triangle triangle-deep-teal scale-75 mr-2"></span>Concerned about rising propane costs</li>
+                            <li><span class="triangle triangle-teal scale-75 mr-2"></span>Tech-savvy; values remote monitoring</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <p class="font-bold mb-3">Dealer Sales Reps</p>
+                        <ul class="space-y-2 text-[10pt]">
+                            <li><span class="triangle triangle-gold scale-75 mr-2"></span>Needs simple competitive advantages</li>
+                            <li><span class="triangle triangle-aqua scale-75 mr-2"></span>Motivated by serviceability & reliability</li>
+                            <li><span class="triangle triangle-orange scale-75 mr-2"></span>Key link to the local grower community</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="label-caps"><span class="triangle triangle-teal"></span> Year-1 Targets</h2>
+                <div class="flex mt-4 bg-light-grey rounded p-4">
+                    <div class="target-box">
+                        <p class="text-[28pt] font-extrabold" style="color: var(--orange)">120</p>
+                        <p class="label-caps text-[8pt]">Units Sold</p>
+                    </div>
+                    <div class="target-box">
+                        <p class="text-[28pt] font-extrabold" style="color: var(--teal)">1,800</p>
+                        <p class="label-caps text-[8pt]">Qualified Leads</p>
+                    </div>
+                    <div class="target-box">
+                        <p class="text-[28pt] font-extrabold" style="color: var(--deep-teal)">50%</p>
+                        <p class="label-caps text-[8pt]">Awareness (was 34%)</p>
+                    </div>
+                    <div class="target-box">
+                        <p class="text-[28pt] font-extrabold" style="color: var(--gold)">40</p>
+                        <p class="label-caps text-[8pt]">Demo Days</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer id="footer-1">
+                <p>Hart Direction &middot; Brand marketing done right.</p>
+                <p>Sample prepared with fictional data.</p>
+            </footer>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="sheet" id="page-2">
+            <header class="flex justify-between items-center mb-8">
+                <img src="http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png" alt="Hart Direction" style="height: 34px;">
+                <p class="label-caps opacity-50">Launch Logistics & Strategy</p>
+            </header>
+
+            <section class="mb-10">
+                <h2 class="label-caps"><span class="triangle triangle-orange"></span> Launch Budget (CAD)</h2>
+                <div class="mt-4" style="height: 240px;">
+                    <canvas id="budgetChart"></canvas>
+                </div>
+                <p class="text-right font-bold mt-2 text-[12pt]">Total: $210,000</p>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="label-caps"><span class="triangle triangle-deep-teal"></span> Launch Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="triangle triangle-orange timeline-dot"></span>
+                        <p class="font-bold text-[9pt]">Nov-Dec 2026</p>
+                        <p class="text-[8pt]">Brand & Creative Development</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="triangle triangle-deep-teal timeline-dot"></span>
+                        <p class="font-bold text-[9pt]">Jan 2027</p>
+                        <p class="text-[8pt]">Dealer Training & Kits</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="triangle triangle-teal timeline-dot"></span>
+                        <p class="font-bold text-[9pt]">Feb 2027</p>
+                        <p class="text-[8pt]">Farm Show Product Launch</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="triangle triangle-gold timeline-dot"></span>
+                        <p class="font-bold text-[9pt]">Mar-Sep 2027</p>
+                        <p class="text-[8pt]">Regional Demo Days & Ads</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="triangle triangle-aqua timeline-dot"></span>
+                        <p class="font-bold text-[9pt]">Oct 2027</p>
+                        <p class="text-[8pt]">Post-Harvest Sales Push</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="label-caps"><span class="triangle triangle-teal"></span> How we'll measure it</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>KPI</th>
+                            <th>Target</th>
+                            <th>Measurement Method</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lead Conversion</td>
+                            <td>15%</td>
+                            <td>CRM Dealer Portal Tracking</td>
+                        </tr>
+                        <tr>
+                            <td>Brand Lift</td>
+                            <td>+16 pts</td>
+                            <td>Pre/Post Farm Show Survey</td>
+                        </tr>
+                        <tr>
+                            <td>Ad Engagement</td>
+                            <td>2.4% CTR</td>
+                            <td>Digital Marketing Dashboard</td>
+                        </tr>
+                        <tr>
+                            <td>Dealer Activation</td>
+                            <td>95%</td>
+                            <td>Display & Kit Installation Audit</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <footer id="footer-2">
+                <p>Hart Direction &middot; Brand marketing done right.</p>
+                <p>Sample prepared with fictional data.</p>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('print-button').addEventListener('click', () => window.print());
+
+        function initChart() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initChart, 100);
+                return;
+            }
+            
+            const ctx = document.getElementById('budgetChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Farm Shows', 'Video/Photo', 'Digital Ads', 'Dealer Kits', 'PR'],
+                    datasets: [{
+                        data: [70000, 35000, 60000, 25000, 20000],
+                        backgroundColor: ['#008285', '#EFB534', '#E34C26', '#AEDFE4', '#545051'],
+                        borderRadius: 2
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: (context) => ' $' + context.raw.toLocaleString()
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            grid: { display: false },
+                            ticks: {
+                                callback: (value) => '$' + (value/1000) + 'k',
+                                font: { family: 'Poppins', size: 10 }
+                            }
+                        },
+                        y: {
+                            grid: { display: false },
+                            ticks: { font: { family: 'Poppins', size: 11, weight: 500 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        initChart();
+    </script>
+</body>
+</html>

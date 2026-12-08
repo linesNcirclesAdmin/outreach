@@ -1,0 +1,151 @@
+{
+  "company_slug": "the-ainsley-scott-group",
+  "extracted_at": "2026-12-01T14:03:12.377Z",
+  "url": "https://ainsleyscott.com/",
+  "title": "The Ainsley Scott Group",
+  "site_name": "The Ainsley Scott Group",
+  "description": "",
+  "logo": {
+    "file": "logo.webp",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "The Ainsley Scott Group",
+    "source": "https://images.squarespace-cdn.com/content/v1/6654cfc1b4a0263c804cadbf/6b2d8413-202a-486c-8e0d-0e36583551c9/the-ainsley-scott-group-primary-logo-cream.png?format=1500w",
+    "note": "cream logo for dark backgrounds (slate #20343B or sage header)"
+  },
+  "og_image": "http://static1.squarespace.com/static/6654cfc1b4a0263c804cadbf/t/6b0a9549ca84fe02d8997e6f/1795855689603/the-ainsley-scott-group-primary-logo-cream.png?format=1500w",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://images.squarespace-cdn.com/content/v1/6654cfc1b4a0263c804cadbf/9d53aa17-f4f7-4502-956d-7629fea5ce75/favicon.ico?format=100w"
+    },
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://images.squarespace-cdn.com/content/v1/6654cfc1b4a0263c804cadbf/d76eceef-7d9f-4489-b008-95e9d7543364/favicon.ico?format=100w"
+    }
+  ],
+  "palette": {
+    "background": "#20343B",
+    "text": "#20343b",
+    "heading": "#20343b",
+    "primary": "#c18d66",
+    "secondary": null,
+    "button": "#c18d66",
+    "link": "#f6f3ec",
+    "darkSurface": "#20343b",
+    "allAccents": [
+      "#c18d66"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Merriweather",
+    "body": "Lato",
+    "stacks": {
+      "body": "Lato",
+      "loaded": [
+        "Almarai",
+        "Merriweather",
+        "Lato"
+      ],
+      "h1": "Merriweather",
+      "h2": "Merriweather",
+      "nav": "Almarai",
+      "button": null
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Clarity at work."
+    ],
+    "h2": [
+      "How we help",
+      "What it’s like to work with us",
+      "What our clients say",
+      "Let’s talk about what you’re working on.",
+      "Subscribe to our monthly newsletter"
+    ],
+    "nav": [
+      "About",
+      "Services",
+      "Connect"
+    ],
+    "buttons": [
+      "Skip to Content",
+      "Explore our services",
+      "Connect with us",
+      "SERVICES",
+      "Strategic Planning",
+      "Surveys, Interviews & Focus Groups",
+      "Leadership Development",
+      "Monthly Retainer"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#f6f3ec",
+      "weight": 10769,
+      "roles": [
+        "link",
+        "background",
+        "border",
+        "text",
+        "heading",
+        "page"
+      ]
+    },
+    {
+      "hex": "#b9b8ae",
+      "weight": 2962,
+      "roles": [
+        "link",
+        "background"
+      ]
+    },
+    {
+      "hex": "#c18d66",
+      "weight": 2462,
+      "roles": [
+        "background",
+        "button",
+        "border",
+        "text"
+      ]
+    },
+    {
+      "hex": "#6b716a",
+      "weight": 1453,
+      "roles": [
+        "background",
+        "link",
+        "border"
+      ]
+    },
+    {
+      "hex": "#20343b",
+      "weight": 827,
+      "roles": [
+        "link",
+        "text",
+        "heading",
+        "background"
+      ]
+    },
+    {
+      "hex": "#ffffff",
+      "weight": 24,
+      "roles": [
+        "background"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "The Ainsley Scott Group",
+  "grid_slides": "1,2,4"
+}

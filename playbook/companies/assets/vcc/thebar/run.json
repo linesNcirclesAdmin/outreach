@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "32",
+  "userPromptId": 31,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/f7cff640-9cc4-4b88-b299-6859bf9046ed_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Create a one-page PROGRAM PAGE for team leads at Fraser Delta Foods. \n\n=== BRAND ===\n- Look: VCC style with deep green blocks (#043D2B), bright light-green accents (#ADF979), square corners, white sections, and bold headings.\n- Fonts: 'Prompt' 600 (headings), 'Noto Sans' (body).\n- Logo: Use 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' (48px tall, width auto, align-self: flex-start).\n- Components: Square light-green buttons with deep green text. Small grey footer line \"Sample prepared with fictional data\".\n\n=== CONTENT ===\n- Header: Logo, Nav (Modules, Schedule, Contact), Button \"Save your place\".\n- Hero: Deep green block with program name \"Workplace Communication for Team Leads\".\n- Stats: 3 cards showing '18 Team Leads', '8 Weeks', '2 Cohorts'.\n- Modules: 8 cards for the modules (Clear instructions, Listening, Feedback, Handling disagreement, Written updates, Team huddles, Practice lab, Review and next steps).\n- Schedule Info: Starts 6 April 2027. Blended delivery (5 on-site, 3 virtual).",
+            "project": "vcc_fraser_delta_training",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page TRAINING PROPOSAL document (US Letter, 0.6in margins).\n\n=== BRAND ===\n- Look: VCC brand. Colors: #043D2B (deep green), #ADF979 (light green), #3A4150 (grey-blue text), #F7F8F8 (light grey background sections).\n- Fonts: 'Prompt' for headings, 'Noto Sans' for body.\n- Logo: 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' (48px tall).\n- Voice: Practical and clear: \"practical, accessible training aligned with real workplace challenges\".\n\n=== CONTENT ===\n- Page 1: Logo, Header \"TRAINING PROPOSAL\", Title \"Workplace Communication for Team Leads\", Program objectives. Include a bar chart showing pre-program self-ratings (Giving instructions 2.7, Handling disagreement 2.2, Written updates 2.5, Team huddles 3.0) using VCC colors.\n- Page 2: A table of the 8 modules with week and mode (Weeks 1-8; 5 on-site, 3 virtual). Investment section (Total CAD 14,400). Next steps. Footer with sample disclaimer.",
+            "project": "vcc_fraser_delta_training",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide PROGRAM KICKOFF deck (16:9 ratio).\n\n=== BRAND ===\n- Look: VCC brand. Deep green (#043D2B) backgrounds for key slides, white sections, light green (#ADF979) accents.\n- Logo: 'http://localhost:3011/local-files/files/1/40b921ad-a5cd-444b-a8c3-f64fc093e28d_logo.png' on every slide (48px tall).\n\n=== SLIDES ===\n1. Cover: Deep green background, logo on a white badge, title \"Workplace Communication for Team Leads\".\n2. Where we are today: Self-rating chart (Instructions 2.7, Disagreement 2.2, Updates 2.5, Huddles 3.0).\n3. The Eight Modules: Grid layout of the 8 training topics.\n4. How it runs: Details on the 2 cohorts of 9 and the blended schedule (8 weeks starting April 6).\n5. What to bring and next steps.\n6. Closing: Feature the voice line: \"practical, accessible training aligned with real workplace challenges\".",
+            "project": "vcc_fraser_delta_training",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "vcc_fraser_delta_training",
+  "results": [
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "training_proposal.html"
+      ],
+      "creation": {
+        "id": 89,
+        "project": "vcc_fraser_delta_training",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "vcc_kickoff_deck.html"
+      ],
+      "creation": {
+        "id": 90,
+        "project": "vcc_fraser_delta_training",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 91,
+        "project": "vcc_fraser_delta_training",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 39
+}

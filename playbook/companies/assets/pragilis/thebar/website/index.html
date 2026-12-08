@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harbourline Mutual | Change Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --teal-slate: #335563;
+            --crimson: #AB1F2D;
+            --light-teal: #A8C0C9;
+            --off-white: #FAFAFA;
+            --white: #FFFFFF;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--off-white);
+            color: var(--teal-slate);
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Lora', serif;
+            color: var(--teal-slate);
+        }
+        .pill-button {
+            background-color: var(--teal-slate);
+            color: white;
+            border-radius: 9999px;
+            padding: 0.75rem 2rem;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            display: inline-block;
+        }
+        .pill-button:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+        .timeline-item {
+            border-left: 2px solid var(--light-teal);
+            padding-left: 2rem;
+            position: relative;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--crimson);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="bg-white py-4 px-6 md:px-12 flex justify-between items-center sticky top-0 z-50 shadow-sm">
+        <div class="flex items-center">
+            <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" alt="Pragilis Logo" class="h-8 w-auto">
+        </div>
+        <nav class="hidden md:flex items-center space-x-8">
+            <a href="#why" class="font-medium hover:text-crimson transition-colors">Why</a>
+            <a href="#timeline" class="font-medium hover:text-crimson transition-colors">Timeline</a>
+            <a href="#training" class="font-medium hover:text-crimson transition-colors">Training</a>
+            <a href="#questions" class="font-medium hover:text-crimson transition-colors">Questions</a>
+            <a href="#contact" class="pill-button">Ask a question</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-24 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-6xl font-semibold mb-6 leading-tight">
+            Ready your people for change
+        </h1>
+        <p class="text-xl mb-10 max-w-2xl mx-auto opacity-90">
+            The transition to our new claims system is a milestone for Harbourline Mutual Insurance. Together, we're building a more efficient future.
+        </p>
+        <div class="inline-block bg-white border border-gray-100 rounded-2xl p-8 shadow-sm">
+            <span class="block text-xs uppercase tracking-widest text-crimson font-bold mb-2">Go-Live Date</span>
+            <span class="text-4xl font-semibold tracking-tight">7 September 2027</span>
+        </div>
+    </section>
+
+    <!-- Impact/Headcount Cards -->
+    <section id="why" class="bg-white py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-semibold mb-4">Who is involved</h2>
+                <p class="max-w-xl mx-auto">Impact across 240 staff members navigating this transformation together.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Claims -->
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100">
+                    <h3 class="text-4xl font-bold mb-2">110</h3>
+                    <p class="font-semibold">Claims</p>
+                    <div class="mt-4 h-1 w-12 bg-crimson"></div>
+                </div>
+                <!-- Call Centre -->
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100">
+                    <h3 class="text-4xl font-bold mb-2">70</h3>
+                    <p class="font-semibold">Call Centre</p>
+                    <div class="mt-4 h-1 w-12 bg-teal-600"></div>
+                </div>
+                <!-- Underwriting -->
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100">
+                    <h3 class="text-4xl font-bold mb-2">40</h3>
+                    <p class="font-semibold">Underwriting</p>
+                    <div class="mt-4 h-1 w-12 bg-teal-400"></div>
+                </div>
+                <!-- Finance -->
+                <div class="p-8 bg-slate-50 rounded-3xl border border-slate-100">
+                    <h3 class="text-4xl font-bold mb-2">20</h3>
+                    <p class="font-semibold">Finance</p>
+                    <div class="mt-4 h-1 w-12 bg-teal-200"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="py-24 px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-semibold mb-12 text-center">The Change Roadmap</h2>
+            <div class="space-y-12">
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">April</h4>
+                    <p class="text-xl font-medium">Leadership Alignment</p>
+                    <p class="text-sm opacity-80 mt-1">Setting the vision and strategic goals for the transition.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">May</h4>
+                    <p class="text-xl font-medium">Stakeholder Interviews</p>
+                    <p class="text-sm opacity-80 mt-1">Listening to your needs to shape the implementation strategy.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">June</h4>
+                    <p class="text-xl font-medium">Communications Launch</p>
+                    <p class="text-sm opacity-80 mt-1">Launching the Change Hub and regular project updates.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">July &ndash; August</h4>
+                    <p class="text-xl font-medium">Role-Based Training</p>
+                    <p class="text-sm opacity-80 mt-1">12 intensive sessions designed for your specific workflows.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">September</h4>
+                    <p class="text-xl font-medium">Go-Live & Floor Support</p>
+                    <p class="text-sm opacity-80 mt-1">The big day! On-site support to ensure a smooth switchover.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4 class="text-sm font-bold uppercase tracking-widest text-crimson mb-1">November</h4>
+                    <p class="text-xl font-medium">Project Review</p>
+                    <p class="text-sm opacity-80 mt-1">Evaluating success and identifying further optimizations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="py-12 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center bg-white p-2 rounded-xl">
+                    <img src="http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png" alt="Pragilis Logo" class="h-6 w-auto">
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-lg font-medium">Enable and lead change throughout your organization</p>
+                    <p class="text-xs text-slate-400 mt-2 italic">Sample prepared with fictional data</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('href') !== "#contact") {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

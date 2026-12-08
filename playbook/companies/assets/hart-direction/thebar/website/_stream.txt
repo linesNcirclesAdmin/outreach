@@ -1,0 +1,319 @@
+data: {"interaction_started":56}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting up the brand design system and Poppins typography\", \"project_name\": \"aerodry_launch\", \"version\": 1,"
+
+data: " \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  "
+
+data: "{\"message\": \"Designing the Northfield Grain Systems header and navigation\", \"project_name\": \"aerodry_launch\", \""
+
+data: "version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message"
+
+data: "\": \"\"},\n  {\"message\": \"Crafting the teal gradient hero and custom dryer illustration\", \"project_name\":"
+
+data: " \"aerodry_launch\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \""
+
+data: "edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Building the AeroDry 900 feature"
+
+data: " grid and trust sections\", \"project_name\": \"aerodry_launch\", \"version\": 1, \"file_name\":"
+
+data: " \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Final"
+
+data: "izing the Hart Direction branded footer\", \"project_name\": \"aerodry_launch\", \"version\": 1, \"file_name"
+
+data: "\": \"index.html\", \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n"
+
+data: "    <meta charset=\\\"UTF-8\\\">\\n    <meta name=\\\"viewport\\\" content=\\\"width=device-width"
+
+data: ", initial-scale=1.0\\\">\\n    <title>AeroDry 900 | Northfield"
+
+data: " Grain Systems</title>\\n    <meta name=\\\"description\\\" content=\\\"Dry more. Burn less. Watch it from your phone. The"
+
+data: " all-new AeroDry 900 continuous-flow grain dryer.\\\">\\n    <script src=\\\"https://cdn.tailwindcss.com"
+
+data: "\\\"></script>\\n    <link href=\\\"https://fonts.googleapis.com/css2?family=Poppins:"
+
+data: "wght@300;400;500;600;700;80"
+
+data: "0&display=swap\\\" rel=\\\"stylesheet\\\">\\n    <style>\\n        body {\\n            font-family: 'Poppins"
+
+data: "', sans-serif;\\n            color: #545051;\\n            background-color: #"
+
+data: "FFFFFF;\\n        }\\n        .triangle {\\n            width: 0;\\n            height: 0;\\n            border-top"
+
+data: ": 5px solid transparent;\\n            border-bottom: 5px solid transparent;\\n            display: inline-block;\\"
+
+data: "n            margin-right: 8px;\\n        }\\n        .btn-primary {\\n            background-color"
+
+data: ": #E34C26;\\n            border-radius: 2px;\\n            transition: background"
+
+data: "-color 0.2s;\\n        }\\n        .btn-primary:hover {\\n            background-color: #"
+
+: ping
+
+data: "c43d1d;\\n        }\\n        .btn-secondary {\\n            background-color: #EFB534"
+
+data: ";\\n            border-radius: 2px;\\n            transition: background-color 0.2s;\\"
+
+data: "n        }\\n        .btn-secondary:hover {\\n            background-color: #d9a42d"
+
+data: ";\\n        }\\n        .hero-gradient {\\n            background: linear-gradient(135deg,"
+
+data: " #008285 0%, #005970 100%);\\n            "
+
+data: "position: relative;\\n            overflow: hidden;\\n        }\\n        .hero-shape {\\n            position: absolute"
+
+data: ";\\n            background: rgba(255, 255, 255, 0."
+
+data: "05);\\n            border-radius: 50%;\\n        }\\n    </style>\\n</head>\\n<"
+
+data: "body class=\\\"antialiased\\\">\\n    <!-- Header -->\\n    <header class=\\\"bg-white border-b border-gray"
+
+data: "-100 sticky top-0 z-50\\\">\\n        <div class=\\\"max-w-7xl mx"
+
+data: "-auto px-6 h-20 flex items-center justify-between\\\">\\n            <div class=\\\"flex flex-"
+
+data: "col\\\">\\n                <span class=\\\"text-2xl font-[800] leading-none tracking-tight text-[#"
+
+data: "545051]\\\">NORTHFIELD</span>\\n                <span class=\\\"text-[10px] font"
+
+data: "-[500] tracking-widest text-[#008285] uppercase -mt-1\\\">Grain"
+
+data: " Systems</span>\\n            </div>\\n            <nav class=\\\"hidden md:flex items-center space-x-"
+
+data: "8\\\">\\n                <a href=\\\"#\\\" class=\\\"flex items-center text-sm font-[500] uppercase tracking-wide"
+
+data: " hover:text-[#008285]\\\"><span class=\\\"triangle border-l-[8px] border-l-[#"
+
+data: "E34C26]\\\"></span>Dryers</a>\\n                <a href=\\\"#\\\" class=\\\"flex"
+
+data: " items-center text-sm font-[500] uppercase tracking-wide hover:text-[#0082"
+
+data: "85]\\\"><span class=\\\"triangle border-l-[8px] border-l-[#00597"
+
+data: "0]\\\"></span>Bins</a>\\n                <a href=\\\"#\\\" class=\\\"flex items-center text-sm"
+
+data: " font-[500] uppercase tracking-wide hover:text-[#008285]\\\"><span class"
+
+data: "=\\\"triangle border-l-[8px] border-l-[#008285]\\\"></span>Dealers"
+
+data: "</a>\\n                <a href=\\\"#\\\" class=\\\"flex items-center text-sm font-[500"
+
+data: "] uppercase tracking-wide hover:text-[#008285]\\\"><span class=\\\"triangle border-l"
+
+data: "-[8px] border-l-[#EFB534]\\\"></span>Support</a>\\n            </nav>\\"
+
+data: "n            <button class=\\\"btn-primary text-white px-6 py-2.5 text-sm font-[60"
+
+data: "0]\\\">Find a dealer</button>\\n        </div>\\n    </header>\\n\\n    <!-- Hero Section"
+
+data: " -->\\n    <section class=\\\"hero-gradient py-16 md:py-24 text-white relative\\\">\\n"
+
+data: "        <!-- Abstract decorative shapes -->\\n        <div class=\\\"hero-shape w-64 h-64 -"
+
+data: "top-10 -right-10\\\"></div>\\n        <div class=\\\"hero-shape w-9"
+
+data: "6 h-96 -bottom-20 -left-20\\\"></div>\\n\\n        <div class=\\\""
+
+data: "max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center\\\">\\"
+
+data: "n            <div class=\\\"md:w-3/5 z-10\\\">\\n                <h1 class"
+
+data: "=\\\"text-5xl md:text-7xl font-[800] leading-tight mb-4\\\">\\n                    Dry more."
+
+data: " Burn less.<br>\\n                    <span class=\\\"text-[#AEDFE4]\\\">Watch it from your phone.</span>\\n                </h1>"
+
+data: "\\n                <p class=\\\"text-xl md:text-2xl font-[300] mb-8"
+
+data: " max-w-2xl opacity-90\\\">\\n                    Meet the AeroDry 900 — up to 900 bushels"
+
+data: " an hour, up to 18% less propane.\\n                </p>\\n                <div class=\\\"flex"
+
+data: " flex-wrap gap-4\\\">\\n                    <button class=\\\"btn-primary text-white px-8 py-"
+
+data: "3.5 text-base font-[600] min-w-[180px]\\\">Book a demo</button>\\n"
+
+data: "                    <button class=\\\"btn-secondary text-white px-8 py-3.5 text-base font-["
+
+data: "600] min-w-[180px]\\\">See specs</button>\\n                </div>\\n"
+
+data: "            </div>\\n            <div class=\\\"md:w-2/5 mt-12 md:mt-0 flex justify-center"
+
+data: " z-10\\\">\\n                <!-- SVG Grain Dryer Tower -->\\n                <svg width=\\\"320\\\" height=\\\"4"
+
+data: "80\\\" viewBox=\\\"0 0 320 480\\\" fill=\\\"none\\\" xmlns=\\\"http://www.w"
+
+data: "3.org/2000/svg\\\" class=\\\"drop-shadow-2xl\\\">\\n                    <rect x=\\\"8"
+
+data: "0\\\" y=\\\"40\\\" width=\\\"160\\\" height=\\\"360\\\" rx=\\\"4\\\" fill=\\\"#F5"
+
+data: "F7F7\\\" />\\n                    <rect x=\\\"80\\\" y=\\\"40\\\" width=\\\"16"
+
+data: "0\\\" height=\\\"40\\\" rx=\\\"4\\\" fill=\\\"#545051\\\" />\\n                    <path"
+
+data: " d=\\\"M80 80L240 80L240 400L80 "
+
+data: "400L80 80Z\\\" fill=\\\"url(#paint0_linear_hero)\\\" fill"
+
+data: "-opacity=\\\"0.1\\\"/>\\n                    <rect x=\\\"90\\\" y=\\\"50\\\" width=\\\"14"
+
+data: "0\\\" height=\\\"340\\\" stroke=\\\"#008285\\\" stroke-width=\\\"2\\\" stroke-dasharray=\\\""
+
+data: "10 5\\\" />\\n                    <circle cx=\\\"160\\\" cy=\\\"220\\\" r=\\\"30"
+
+data: "\\\" stroke=\\\"#008285\\\" stroke-width=\\\"4\\\" />\\n                    <path d=\\\"M160"
+
+data: " 190V250M130 220H190\\\" stroke=\\\"#008"
+
+data: "285\\\" stroke-width=\\\"4\\\" />\\n                    <rect x=\\\"60\\\" y=\\\"40"
+
+data: "0\\\" width=\\\"200\\\" height=\\\"40\\\" fill=\\\"#545051\\\" />\\n                    <rect"
+
+data: " x=\\\"110\\\" y=\\\"440\\\" width=\\\"20\\\" height=\\\"40\\\" fill=\\\"#5"
+
+data: "45051\\\" />\\n                    <rect x=\\\"190\\\" y=\\\"440\\\""
+
+data: " width=\\\"20\\\" height=\\\"40\\\" fill=\\\"#545051\\\" />\\n                    "
+
+data: "<circle cx=\\\"160\\\" cy=\\\"60\\\" r=\\\"8\\\" fill=\\\"#E34C26\\\""
+
+data: " />\\n                    <defs>\\n                        <linearGradient id=\\\"paint0_linear_hero\\\" x1=\\\""
+
+data: "160\\\" y1=\\\"40\\\" x2=\\\"160\\\" y2=\\\"400\\\""
+
+data: " gradientUnits=\\\"userSpaceOnUse\\\">\\n                            <stop stop-color=\\\"#008285\\\"/>"
+
+data: "\\n                            <stop offset=\\\"1\\\" stop-color=\\\"#005970\\\"/>\\n"
+
+data: "                        </linearGradient>\\n                    </defs>\\n                </svg>\\n            </div>\\n        </div>\\n    </section"
+
+data: ">\\n\\n    <!-- Features Section -->\\n    <section class=\\\"py-20 bg-[#F5F7F7"
+
+data: "]\\\">\\n        <div class=\\\"max-w-7xl mx-auto px-6\\\">\\n            <"
+
+data: "div class=\\\"grid md:grid-cols-3 gap-8\\\">\\n                <!-- Card 1 -->\\n                "
+
+data: "<div class=\\\"bg-white p-10 shadow-sm border-t-4 border-[#E34C26]\\"
+
+data: "\">\\n                    <div class=\\\"flex items-center mb-4 uppercase text-xs font-[700] tracking-wid"
+
+data: "est text-[#008285]\\\">\\n                        <span class=\\\"triangle border-l-[8px"
+
+data: "] border-l-[#E34C26]\\\"></span> Performance\\n                    </div>\\n                    <h3 class=\\\""
+
+data: "text-2xl font-[800] mb-4 text-[#545051]\\\">9"
+
+data: "00 bu/hr capacity</h3>\\n                    <p class=\\\"text-[#545051] font-[3"
+
+data: "00] leading-relaxed\\\">\\n                        Unmatched throughput for large-scale operations. Handle your corn harvest faster than"
+
+data: " ever with our continuous-flow engineering.\\n                    </p>\\n                </div>\\n                <!-- Card 2 -->\\n                "
+
+data: "<div class=\\\"bg-white p-10 shadow-sm border-t-4 border-[#005"
+
+data: "970]\\\">\\n                    <div class=\\\"flex items-center mb-4 uppercase text-xs font-["
+
+data: "700] tracking-widest text-[#008285]\\\">\\n                        <span class=\\\""
+
+data: "triangle border-l-[8px] border-l-[#005970]\\\"></span> Efficiency\\n"
+
+data: "                    </div>\\n                    <h3 class=\\\"text-2xl font-[800] mb-4 text"
+
+data: "-[#545051]\\\">Up to 18% less propane</h3>\\n                    <p class"
+
+data: "=\\\"text-[#545051] font-[300] leading-relaxed\\\">\\n                        Smart heat"
+
+data: " recovery systems ensure you burn less fuel per bushel, significantly reducing your input costs every season.\\n                    </p>\\n                </div>\\n                "
+
+data: "<!-- Card 3 -->\\n                <div class=\\\"bg-white p-10 shadow-sm border-"
+
+data: "t-4 border-[#EFB534]\\\">\\n                    <div class=\\\"flex items-center mb-"
+
+data: "4 uppercase text-xs font-[700] tracking-widest text-[#008285]\\"
+
+data: "\">\\n                        <span class=\\\"triangle border-l-[8px] border-l-[#EFB534"
+
+data: "]\\\"></span> Technology\\n                    </div>\\n                    <h3 class=\\\"text-2xl font-[800] mb-"
+
+data: "4 text-[#545051]\\\">Remote monitoring app</h3>\\n                    <p class=\\\"text-[#"
+
+data: "545051] font-[300] leading-relaxed\\\">\\n                        Full control in your pocket. Monitor"
+
+data: " moisture levels, dryer status, and safety alerts directly from your smartphone.\\n                    </p>\\n                </div>\\n            </div>"
+
+data: "\\n        </div>\\n    </section>\\n\\n    <!-- Trust Band -->\\n    <section class"
+
+data: "=\\\"bg-[#AEDFE4] py-16\\\">\\n        <div class=\\\"max-w-7xl mx-auto px-"
+
+data: "6 flex flex-col md:flex-row items-center justify-between text-center md:text-left\\\">\\n"
+
+data: "            <div class=\\\"mb-8 md:mb-0\\\">\\n                <h2 class=\\\"text-3"
+
+data: "xl md:text-4xl font-[800] text-[#005970]\\\">Built"
+
+data: " in Ontario. Backed by 64 dealers.</h2>\\n                <p class=\\\"text-lg font-["
+
+data: "400] text-[#545051] mt-2 italic\\\">Local manufacturing meets nationwide support.</p>\\n            "
+
+data: "</div>\\n            <button class=\\\"btn-secondary text-white px-10 py-4 text-lg"
+
+data: " font-[600] shadow-lg\\\">Find your dealer</button>\\n        </div>\\n    </section>\\n\\n"
+
+data: "    <!-- Footer -->\\n    <footer class=\\\"bg-white py-12 border-t border-gray-"
+
+data: "100\\\">\\n        <div class=\\\"max-w-7xl mx-auto px-6\\\">\\n"
+
+data: "            <div class=\\\"flex flex-col md:flex-row items-center justify-between\\\">\\n                <"
+
+data: "div class=\\\"flex flex-col items-center md:items-start mb-6 md:mb-0\\\">\\n                    <p"
+
+data: " class=\\\"text-sm text-[#545051] font-[500] mb-4\\\">Brand & launch by Hart"
+
+data: " Direction</p>\\n                    <img src=\\\"http://localhost:3011/local-files/files"
+
+data: "/1/51beff0e-5ebd-4c03-8597-672"
+
+data: "ac341b6cd_logo.png\\\" alt=\\\"Hart Direction Logo\\\" class=\\\"h-[38px] w"
+
+data: "-auto\\\">\\n                </div>\\n                <div class=\\\"text-center md:text-right\\\">\\n                    <div class=\\\""
+
+data: "flex items-center justify-center md:justify-end space-x-6 mb-4\\\">\\n                        <a"
+
+data: " href=\\\"#\\\" class=\\\"opacity-60 hover:opacity-100\\\"><img src=\\\"https://api.icon"
+
+data: "ify.design/fa6-brands/facebook.svg\\\" width=\\\"20\\\" /></a>\\n                        <a"
+
+data: " href=\\\"#\\\" class=\\\"opacity-60 hover:opacity-100\\\"><img src=\\\"https://"
+
+data: "api.iconify.design/fa6-brands/x-twitter.svg\\\" width=\\\"20\\\" />"
+
+data: "</a>\\n                        <a href=\\\"#\\\" class=\\\"opacity-60 hover:opacity-100\\"
+
+data: "\"><img src=\\\"https://api.iconify.design/fa6-brands/linkedin.svg\\\" width=\\\""
+
+data: "20\\\" /></a>\\n                    </div>\\n                    <p class=\\\"text-[10px] uppercase tracking-widest text-"
+
+data: "gray-400\\\">Sample prepared with fictional data</p>\\n                </div>\\n            </div>\\n            "
+
+data: "<div class=\\\"mt-8 pt-8 border-t border-gray-50 text-center\\\">\\n"
+
+data: "                <p class=\\\"text-xs text-gray-400\\\">&copy; 2026 Northfield Grain Systems"
+
+data: ". All rights reserved.</p>\\n            </div>\\n        </div>\\n    </footer>\\n</body>\\n</html>"
+
+data: "\", \"edits\": [], \"final_message\": \"I've completed the AeroDry 900 product launch page for North"
+
+data: "field Grain Systems. The design strictly follows the Hart Direction brand guidelines, featuring the custom teal gradient hero section, Poppins typography, and signature"
+
+data: " colored triangle markers. I included the requested grain dryer SVG illustration and used the provided Hart Direction logo in the footer. The"
+
+data: " page is fully responsive and production-ready.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"15","prompt":"Create a one-page product launch landing page for the 'AeroDry 900' grain dryer by Northfield Grain Systems. \n\nBRANDING & LOOK:\n- Follow Hart Direction's style: clean, bold, friendly.\n- Use Poppins font (700/800 for headlines, 500 for labels, 400 for body).\n- Colors: Teal #008285, Charcoal #545051 (text), Orange-red #E34C26 (buttons), Gold #EFB534 (secondary buttons), Light Aqua #AEDFE4, Deep Teal #005970.\n- Use small colored triangles (cycling orange, deep teal, teal, gold, aqua) before nav items and lists.\n- LOGO: Use the logo from http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png (34-48px tall).\n\nCONTENT SECTIONS:\n- Header: White background, 'NORTHFIELD' (Poppins 800) + 'GRAIN SYSTEMS' (small) wordmark. Nav: Dryers, Bins, Dealers, Support (with triangle markers). Orange 'Find a dealer' button.\n- Hero: Teal gradient band (#008285 to #005970) with white text: 'Dry more. Burn less.' and 'Watch it from your phone.' Subtext: 'Meet the AeroDry 900 — up to 900 bushels an hour, up to 18% less propane.' Buttons: Orange 'Book a demo' and Gold 'See specs'. Include a clean inline SVG illustration of a tall grain dryer tower in charcoal/teal.\n- Features: 3 white cards with triangle markers: '900 bu/hr capacity', 'Up to 18% less propane', 'Remote monitoring app'.\n- Trust Band: Light aqua section with 'Built in Ontario. Backed by 64 dealers.' and a gold 'Find your dealer' button.\n- Footer: 'Brand & launch by Hart Direction' with the logo and a grey line 'Sample prepared with fictional data'.","model":"Cocktail","userPromptId":14,"datetime":"2026-12-01T14:15:21.123Z","output":{"tool":"website_builder"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/fdddb661-c630-4344-8866-98098eab0a34_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page product launch landing page for the 'AeroDry 900' grain dryer by Northfield Grain Systems. \n\nBRANDING & LOOK:\n- Follow Hart Direction's style: clean, bold, friendly.\n- Use Poppins font (700/800 for headlines, 500 for labels, 400 for body).\n- Colors: Teal #008285, Charcoal #545051 (text), Orange-red #E34C26 (buttons), Gold #EFB534 (secondary buttons), Light Aqua #AEDFE4, Deep Teal #005970.\n- Use small colored triangles (cycling orange, deep teal, teal, gold, aqua) before nav items and lists.\n- LOGO: Use the logo from http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png (34-48px tall).\n\nCONTENT SECTIONS:\n- Header: White background, 'NORTHFIELD' (Poppins 800) + 'GRAIN SYSTEMS' (small) wordmark. Nav: Dryers, Bins, Dealers, Support (with triangle markers). Orange 'Find a dealer' button.\n- Hero: Teal gradient band (#008285 to #005970) with white text: 'Dry more. Burn less.' and 'Watch it from your phone.' Subtext: 'Meet the AeroDry 900 — up to 900 bushels an hour, up to 18% less propane.' Buttons: Orange 'Book a demo' and Gold 'See specs'. Include a clean inline SVG illustration of a tall grain dryer tower in charcoal/teal.\n- Features: 3 white cards with triangle markers: '900 bu/hr capacity', 'Up to 18% less propane', 'Remote monitoring app'.\n- Trust Band: Light aqua section with 'Built in Ontario. Backed by 64 dealers.' and a gold 'Find your dealer' button.\n- Footer: 'Brand & launch by Hart Direction' with the logo and a grey line 'Sample prepared with fictional data'.","project":"aerodry_900_launch","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready Brand & Launch Plan for the AeroDry 900. US Letter portrait, 0.6in margins. \n\nBRANDING:\n- Use Hart Direction brand: Teal #008285, Charcoal #545051, Orange-red #E34C26. \n- Fonts: Poppins.\n- Use the logo from http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png.\n\nPAGE 1:\n- Header: Logo on left, 'BRAND & LAUNCH PLAN' (Poppins 500 caps, orange triangle prefix) on right.\n- Title: 'AeroDry 900 Launch' (Charcoal, Poppins 800) and 'Northfield Grain Systems · February 2027' (Teal).\n- Message: Teal callout box with 'Dry more. Burn less. Watch it from your phone.'\n- Audience: Two cards for 'Grain farmers 1,000+ acres' and 'Dealer sales reps', each with 3 triangle-bulleted points.\n- Targets: 4 large numbers: 120 units sold, 1,800 qualified leads, 34% to 50% awareness, 40 demo days.\n\nPAGE 2:\n- Budget: Horizontal bar chart (SVG or Chart.js) showing: Farm show & demo days (70k), Video & photo (35k), Digital ads (60k), Dealer kits (25k), PR (20k). Total CAD 210,000.\n- Timeline: 5-step horizontal timeline with colored triangles (Nov-Dec: Brand; Jan: Training; Feb: Farm Show; Mar-Sep: Demos; Oct: Harvest).\n- Measurement: Table with KPI, Target, and Measurement Method.\n- Footer: 'Hart Direction · Brand marketing done right.' and 'Sample prepared with fictional data.'","project":"aerodry_900_launch","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide Dealer Launch presentation for the AeroDry 900. 16:9 ratio. \n\nBRANDING:\n- Hart Direction look: Teal #008285, Charcoal #545051, Orange-red #E34C26.\n- Use the logo from http://localhost:3011/local-files/files/1/51beff0e-5ebd-4c03-8597-672ac341b6cd_logo.png on every slide (top-left).\n\nSLIDES:\n1. Cover: Teal gradient background. White text: 'AeroDry 900' (Large) and 'Dealer launch · January 2027 · Northfield Grain Systems'. Gold triangle accent.\n2. Why Growers Want It: 3 claims with icons on white background: 900 bu/hr, 18% less propane, phone monitoring.\n3. Your Launch Kit: Checklist with colored triangle bullets: Demo-day kit, showroom banner, social posts, co-op ad funds, sales sheet.\n4. Targets: 4 big targets (120 units, 1,800 leads, 40 demo days, awareness 50%).\n5. Timeline: 5-step timeline across the slide (Nov to Oct phases). Use generous margins.\n6. Closing: Deep teal slide. White 'Brand marketing done right.', Gold 'Let's make February count.' Footer line: 'Sample prepared with fictional data.'","project":"aerodry_900_launch","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":14,"interactionId":56,"_toolMetadata":{"durationMs":26782,"modelVersion":"gemini-3-flash-preview","responseId":"edYOa_3REo6k5NoPp6HLiQk","promptTokenCount":9506,"candidatesTokenCount":3927,"totalTokenCount":13433,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":41,"type":"websites","project":"aerodry_900_launch","version":1,"entry":"index.html","files":["index.html"],"chatId":15,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T14:15:48.039Z","updatedAt":"2026-12-01T14:15:48.039Z"}}
+
+event: end
+data: {}
+

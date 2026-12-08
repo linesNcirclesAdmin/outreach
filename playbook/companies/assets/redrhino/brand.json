@@ -1,0 +1,140 @@
+{
+  "company_slug": "redrhino",
+  "extracted_at": "2026-11-30T19:28:15.763Z",
+  "url": "https://red-rhino.com/",
+  "title": "London Marketing & Advertising Agency | RedRhino",
+  "site_name": "RedRhino",
+  "description": "We are an award winning marketing & advertising agency with a crash of digital dreamers and brand believers that delivers amazing results - See our work.",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "RedRhino",
+    "source": "https://red-rhino.com/wp-content/uploads/2015/08/redrhino.png (header wordmark); rhino icon = logo.png",
+    "icon": "logo.png"
+  },
+  "og_image": "https://red-rhino.com/",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/favicon.ico"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "152x152",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-152x152-precomposed.png"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "144x144",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-144x144-precomposed.png"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "120x120",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-120x120-precomposed.png"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "114x114",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-114x114-precomposed.png"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "72x72",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-72x72-precomposed.png"
+    },
+    {
+      "rel": "apple-touch-icon-precomposed",
+      "sizes": "",
+      "href": "https://red-rhino.com/wp-content/themes/red_rhino_theme/assets/images/icons/apple-touch-icon-precomposed.png"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#414042",
+    "heading": "#ffffff",
+    "primary": "#ee3124",
+    "secondary": null,
+    "button": null,
+    "link": "#f03226",
+    "darkSurface": null,
+    "allAccents": [
+      "#ee3124",
+      "#f03226"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "neuzeit-grotesk",
+    "body": "neuzeit-grotesk",
+    "stacks": {
+      "body": "neuzeit-grotesk, Helvetica, Roboto, Arial, sans-serif",
+      "loaded": [
+        "FontAwesome",
+        "neuzeit-grotesk"
+      ],
+      "h1": "neuzeit-grotesk, Helvetica, Roboto, sans-serif",
+      "h2": "neuzeit-grotesk, Helvetica, Roboto, sans-serif",
+      "nav": "neuzeit-grotesk, Helvetica, Roboto, Arial, sans-serif",
+      "button": null
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Wildly Talented",
+      "We are a website development, integrated marketing and branding agency located in London, Ontario."
+    ],
+    "h2": [
+      "We build brands that customers fall in love with.",
+      "Our Work",
+      "Web Services Dream it. Build it. Succeed.",
+      "About We are the Rhinos.",
+      "Want to work with us? We'd love to hear from you!"
+    ],
+    "nav": [],
+    "buttons": [
+      "See our services"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 6585,
+      "roles": [
+        "background",
+        "heading",
+        "page"
+      ]
+    },
+    {
+      "hex": "#ee3124",
+      "weight": 1296,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#414042",
+      "weight": 100,
+      "roles": [
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#f03226",
+      "weight": 90,
+      "roles": [
+        "link"
+      ]
+    }
+  ],
+  "grid_slides": "1,3,6",
+  "logo_checked": true
+}

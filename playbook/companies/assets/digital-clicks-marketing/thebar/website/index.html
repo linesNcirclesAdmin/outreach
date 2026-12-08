@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northshore Auto Group | Client Results Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter+Tight:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --brand-navy: #030126;
+            --brand-blue: #0741E0;
+            --brand-blue-gradient: linear-gradient(180deg, #2E5BFF 0%, #0741E0 100%);
+            --brand-grey-bg: #EDEDED;
+            --brand-body: #575757;
+            --brand-border: #C1C1C1;
+        }
+        body {
+            font-family: 'Inter Tight', sans-serif;
+            background-color: var(--brand-grey-bg);
+            color: var(--brand-body);
+            margin: 0;
+            overflow-x: hidden;
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.04;
+        }
+        .fraunces {
+            font-family: 'Fraunces', serif;
+            letter-spacing: -0.02em;
+            color: var(--brand-navy);
+        }
+        .geist-mono {
+            font-family: 'Geist Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: 0.75rem;
+        }
+        .card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(3, 1, 38, 0.08);
+            border: 1px solid var(--brand-border);
+        }
+        .btn-primary {
+            background: var(--brand-blue-gradient);
+            color: white;
+            border-radius: 6px;
+            box-shadow: 0 8px 20px rgba(7, 65, 224, 0.35);
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+        }
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 25px rgba(7, 65, 224, 0.45);
+        }
+        .btn-secondary {
+            background: white;
+            color: var(--brand-navy);
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid var(--brand-border);
+            transition: all 0.2s ease;
+        }
+        .arrow-box {
+            background: rgba(0, 0, 0, 0.15);
+            padding: 8px 10px;
+            margin-left: 12px;
+            border-radius: 0 6px 6px 0;
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+        .laurel-sprig {
+            width: 16px;
+            height: 16px;
+            color: var(--brand-blue);
+        }
+    </style>
+</head>
+<body>
+    <svg class="grain-overlay">
+        <filter id="noiseFilter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+    </svg>
+
+    <!-- Navigation -->
+    <nav class="fixed top-6 left-0 right-0 z-50 px-6">
+        <div class="max-w-[1440px] mx-auto bg-white/80 backdrop-blur-md rounded-full py-3 px-8 flex items-center justify-between border border-white shadow-lg">
+            <div class="flex items-center gap-12">
+                <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" alt="Digital Clicks" class="h-[32px] w-auto">
+                <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-[#030126]">
+                    <a href="#" class="hover:text-[#0741E0] transition-colors">Overview</a>
+                    <a href="#" class="hover:text-[#0741E0] transition-colors">Campaigns</a>
+                    <a href="#" class="hover:text-[#0741E0] transition-colors">Decisions</a>
+                    <a href="#" class="hover:text-[#0741E0] transition-colors">Reports</a>
+                </div>
+            </div>
+            <button class="btn-primary pl-6 overflow-hidden text-sm font-semibold">
+                Book a review call
+                <span class="arrow-box">
+                    <img src="https://api.iconify.design/fa6-solid/arrow-right.svg?color=white" class="w-3 h-3" />
+                </span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="max-w-[1440px] mx-auto px-12 pt-48 pb-24">
+        <!-- Hero Section -->
+        <section class="text-center mb-24">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <svg class="laurel-sprig" viewBox="0 0 24 24" fill="currentColor"><path d="M21,11C21,16.5 16.5,21 11,21C5.5,21 1,16.5 1,11C1,5.5 5.5,1 11,1" opacity=".1"/><path d="M7 14s-1-1-1-3 2-4 2-4m8 7s1-1 1-3-2-4-2-4M12 4v12" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                <span class="geist-mono text-[#0741E0]">Client Results Hub</span>
+                <svg class="laurel-sprig scale-x-[-1]" viewBox="0 0 24 24" fill="currentColor"><path d="M21,11C21,16.5 16.5,21 11,21C5.5,21 1,16.5 1,11C1,5.5 5.5,1 11,1" opacity=".1"/><path d="M7 14s-1-1-1-3 2-4 2-4m8 7s1-1 1-3-2-4-2-4M12 4v12" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            </div>
+            <h1 class="fraunces text-6xl md:text-7xl mb-8">
+                Northshore Auto Group.<br />
+                <span class="opacity-80">Every dollar, visible.</span>
+            </h1>
+            <p class="text-xl max-w-2xl mx-auto mb-10 text-[#575757]">
+                Live results, updated daily. You own every account — <br/> we just engineer the growth.
+            </p>
+            <div class="flex items-center justify-center gap-4">
+                <button class="btn-primary pl-6 overflow-hidden">
+                    Download November report
+                    <span class="arrow-box">
+                        <img src="https://api.iconify.design/fa6-solid/arrow-right.svg?color=white" class="w-3 h-3" />
+                    </span>
+                </button>
+                <button class="btn-secondary px-6 py-3 font-semibold">
+                    See decisions log
+                </button>
+            </div>
+        </section>
+
+        <!-- KPI Row -->
+        <section class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+            <div class="card p-8">
+                <p class="geist-mono text-xs mb-4 opacity-60">Spend this month</p>
+                <div class="flex items-end justify-between">
+                    <h3 class="fraunces text-3xl">$76,900</h3>
+                    <span class="bg-[#0741E0]/10 text-[#0741E0] text-[10px] px-2 py-1 rounded font-bold uppercase">+3%</span>
+                </div>
+            </div>
+            <div class="card p-8">
+                <p class="geist-mono text-xs mb-4 opacity-60">Qualified leads</p>
+                <div class="flex items-end justify-between">
+                    <h3 class="fraunces text-3xl">1,284</h3>
+                    <span class="bg-[#0741E0]/10 text-[#0741E0] text-[10px] px-2 py-1 rounded font-bold uppercase">+17%</span>
+                </div>
+            </div>
+            <div class="card p-8">
+                <p class="geist-mono text-xs mb-4 opacity-60">Cost per lead</p>
+                <div class="flex items-end justify-between">
+                    <h3 class="fraunces text-3xl">$59.89</h3>
+                    <span class="bg-[#0741E0]/10 text-[#0741E0] text-[10px] px-2 py-1 rounded font-bold uppercase">-12%</span>
+                </div>
+            </div>
+            <div class="card p-8">
+                <p class="geist-mono text-xs mb-4 opacity-60">Vehicles Sold (Paid)</p>
+                <div class="flex items-end justify-between">
+                    <h3 class="fraunces text-3xl">96</h3>
+                    <span class="bg-[#0741E0]/10 text-[#0741E0] text-[10px] px-2 py-1 rounded font-bold uppercase">+21%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chart Section -->
+        <section class="mb-12">
+            <div class="card p-10">
+                <div class="flex justify-between items-center mb-8">
+                    <h2 class="fraunces text-2xl">Leads by channel, last 8 weeks</h2>
+                    <div class="flex gap-4">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-[#0741E0]"></span>
+                            <span class="text-xs font-medium text-[#030126]">Google Search</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-[#030126]"></span>
+                            <span class="text-xs font-medium text-[#030126]">Meta</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="height: 380px">
+                    <canvas id="leadsChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Decisions Log -->
+        <section class="mb-12">
+            <div class="flex items-center gap-2 mb-6">
+                <svg class="laurel-sprig" viewBox="0 0 24 24"><path d="M12 4v12" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                <span class="geist-mono text-[#0741E0]">Every move is documented</span>
+            </div>
+            <h2 class="fraunces text-4xl mb-12">Decisions log</h2>
+            
+            <div class="space-y-6">
+                <!-- Decision Item -->
+                <div class="card p-8 flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/6">
+                        <span class="geist-mono text-sm block mb-2">Nov 24</span>
+                        <span class="text-[#0741E0] font-bold text-xs uppercase">Execution</span>
+                    </div>
+                    <div class="md:w-3/6">
+                        <p class="text-[#030126] font-semibold mb-2 text-lg">Shifted $600/day from Performance Max to Search</p>
+                        <p class="text-sm leading-relaxed">PMax CPL was 70% above target on Used Inventory. Moved budget to New Inventory Search where intent-to-buy remains high.</p>
+                    </div>
+                    <div class="md:w-2/6 border-l border-[#C1C1C1] pl-8">
+                        <p class="geist-mono text-[10px] mb-2">Measured Result</p>
+                        <p class="text-[#030126] font-bold">+14% volume, $42 CPL floor maintained.</p>
+                    </div>
+                </div>
+
+                <div class="card p-8 flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/6">
+                        <span class="geist-mono text-sm block mb-2">Nov 26</span>
+                        <span class="text-[#0741E0] font-bold text-xs uppercase">Optimization</span>
+                    </div>
+                    <div class="md:w-3/6">
+                        <p class="text-[#030126] font-semibold mb-2 text-lg">Paused 3 low-intent broad keywords</p>
+                        <p class="text-sm leading-relaxed">Removed "buy car online" and "vehicle ratings" which were driving informational traffic without conversion actions.</p>
+                    </div>
+                    <div class="md:w-2/6 border-l border-[#C1C1C1] pl-8">
+                        <p class="geist-mono text-[10px] mb-2">Measured Result</p>
+                        <p class="text-[#030126] font-bold">$4,200/mo waste eliminated.</p>
+                    </div>
+                </div>
+
+                <div class="card p-8 flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/6">
+                        <span class="geist-mono text-sm block mb-2">Nov 27</span>
+                        <span class="text-[#0741E0] font-bold text-xs uppercase">Creative</span>
+                    </div>
+                    <div class="md:w-3/6">
+                        <p class="text-[#030126] font-semibold mb-2 text-lg">Launched Black Friday lease ad copy</p>
+                        <p class="text-sm leading-relaxed">Updated all headlines and sitelinks to reflect limited-time 0.9% APR lease offers.</p>
+                    </div>
+                    <div class="md:w-2/6 border-l border-[#C1C1C1] pl-8">
+                        <p class="geist-mono text-[10px] mb-2">Measured Result</p>
+                        <p class="text-[#030126] font-bold">CTR increased by 22% WoW.</p>
+                    </div>
+                </div>
+
+                <div class="card p-8 flex flex-col md:flex-row gap-12">
+                    <div class="md:w-1/6">
+                        <span class="geist-mono text-sm block mb-2">Nov 28</span>
+                        <span class="text-[#0741E0] font-bold text-xs uppercase">Governance</span>
+                    </div>
+                    <div class="md:w-3/6">
+                        <p class="text-[#030126] font-semibold mb-2 text-lg">Added brand terms as negatives in PMax</p>
+                        <p class="text-sm leading-relaxed">Preventing automated campaigns from cannibalizing organic brand traffic to ensure pure incrementality.</p>
+                    </div>
+                    <div class="md:w-2/6 border-l border-[#C1C1C1] pl-8">
+                        <p class="geist-mono text-[10px] mb-2">Measured Result</p>
+                        <p class="text-[#030126] font-bold">100% incremental growth reported.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ownership Strip -->
+        <section class="mb-24">
+            <div class="flex items-center gap-2 mb-6">
+                <span class="geist-mono text-[#0741E0]">Absolute Transparency</span>
+            </div>
+            <h2 class="fraunces text-4xl mb-12">You own the keys</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card p-6 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-[#0741E0]/5 rounded flex items-center justify-center">
+                            <img src="https://api.iconify.design/logos/google-ads.svg" class="w-5 h-5" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-[#030126]">Google Ads Account</p>
+                            <p class="text-xs">Admin: Northshore</p>
+                        </div>
+                    </div>
+                    <img src="https://api.iconify.design/fa6-solid/check.svg?color=%230741E0" class="w-4 h-4" />
+                </div>
+                <div class="card p-6 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-[#0741E0]/5 rounded flex items-center justify-center">
+                            <img src="https://api.iconify.design/logos/facebook.svg" class="w-5 h-5" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-[#030126]">Meta Business Manager</p>
+                            <p class="text-xs">Admin: Northshore</p>
+                        </div>
+                    </div>
+                    <img src="https://api.iconify.design/fa6-solid/check.svg?color=%230741E0" class="w-4 h-4" />
+                </div>
+                <div class="card p-6 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-[#0741E0]/5 rounded flex items-center justify-center">
+                            <img src="https://api.iconify.design/logos/google-analytics.svg" class="w-5 h-5" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-[#030126]">GA4 Property</p>
+                            <p class="text-xs">Admin: Northshore</p>
+                        </div>
+                    </div>
+                    <img src="https://api.iconify.design/fa6-solid/check.svg?color=%230741E0" class="w-4 h-4" />
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#C1C1C1] bg-white py-16 px-12">
+        <div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div>
+                <img src="http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png" alt="Digital Clicks" class="h-[28px] w-auto mb-6">
+                <p class="fraunces text-xl">Math, not magic.</p>
+            </div>
+            <div class="flex flex-col items-end">
+                <p class="text-xs text-[#575757] uppercase tracking-widest mb-4">© 2026 Digital Clicks Performance Team</p>
+                <p class="text-[10px] text-[#C1C1C1]">Sample prepared with fictional data for Northshore Auto Group demonstration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function initChart() {
+            if (typeof Chart === 'undefined') {
+                setTimeout(initChart, 100);
+                return;
+            }
+            
+            const ctx = document.getElementById('leadsChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['W41', 'W42', 'W43', 'W44', 'W45', 'W46', 'W47', 'W48'],
+                    datasets: [{
+                        label: 'Google Search',
+                        data: [140, 152, 165, 171, 180, 201, 238, 262],
+                        borderColor: '#0741E0',
+                        backgroundColor: '#0741E0',
+                        tension: 0.3,
+                        borderWidth: 3,
+                        pointRadius: 4,
+                        pointHoverRadius: 6
+                    }, {
+                        label: 'Meta',
+                        data: [33, 35, 38, 40, 41, 44, 49, 46],
+                        borderColor: '#030126',
+                        backgroundColor: '#030126',
+                        tension: 0.3,
+                        borderWidth: 3,
+                        pointRadius: 4,
+                        pointHoverRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#030126',
+                            titleFont: { family: 'Inter Tight', size: 12 },
+                            bodyFont: { family: 'Inter Tight', size: 14, weight: 'bold' },
+                            padding: 12,
+                            cornerRadius: 6
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { color: '#E5E5E5', drawBorder: false },
+                            ticks: { font: { family: 'Geist Mono', size: 10 } }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { family: 'Geist Mono', size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        window.onload = initChart;
+    </script>
+</body>
+</html>

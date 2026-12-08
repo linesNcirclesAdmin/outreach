@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outreach · linesNcircles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="ring"></span><b>Outreach</b></div>
+    <nav id="tabs">
+      <button data-tab="dashboard" class="on">Dashboard</button>
+      <button data-tab="leads">Leads</button>
+      <button data-tab="inbox">Replies <span id="inboxBadge" class="badge" hidden></span></button>
+      <button data-tab="sequences">Sequences</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+    <div class="controls">
+      <span id="modeBadge" class="mode"></span>
+      <span id="quota" class="muted"></span>
+      <button id="btnCheck" class="ghost" title="Check the mailbox for replies now">Check replies</button>
+      <button id="btnSendNext" class="ghost" title="Send the next due email right away">Send next</button>
+      <label class="switch" title="Automatic sending inside your time window"><input type="checkbox" id="sendingOn"><span></span> Auto-send</label>
+    </div>
+  </header>
+  <div id="alerts"></div>
+
+  <main>
+    <!-- DASHBOARD -->
+    <section id="tab-dashboard" class="tab on">
+      <div class="kpis" id="kpis"></div>
+      <h2>Sequences</h2>
+      <div id="seqStats"></div>
+      <h2>Leads by status</h2>
+      <div id="statusBars" class="bars"></div>
+    </section>
+
+    <!-- LEADS -->
+    <section id="tab-leads" class="tab">
+      <div class="toolbar">
+        <input id="leadSearch" placeholder="Search name, email, company…">
+        <select id="leadFilter">
+          <option value="">All statuses</option><option>new</option><option>active</option><option>replied</option>
+          <option value="no_reply">no reply</option><option>unsubscribed</option><option>bounced</option>
+        </select>
+        <span class="grow"></span>
+        <select id="enrollSeq"></select>
+        <button id="btnEnroll" class="ghost">Enroll selected</button>
+        <button id="btnImport" class="ghost">Import CSV</button>
+        <button id="btnAddLead">Add lead</button>
+      </div>
+      <table class="grid">
+        <thead><tr><th><input type="checkbox" id="selAll"></th><th>Name</th><th>Email</th><th>Company</th><th>Status</th><th>Sequence</th><th>Next email</th><th>Replies</th><th></th></tr></thead>
+        <tbody id="leadRows"></tbody>
+      </table>
+      <p id="leadEmpty" class="empty" hidden>No leads yet. Add one or import a CSV.</p>
+    </section>
+
+    <!-- INBOX -->
+    <section id="tab-inbox" class="tab">
+      <p class="muted">Replies are matched to your leads automatically. A reply stops that lead's sequence. Out-of-office replies don't.</p>
+      <div id="inboxList"></div>
+      <p id="inboxEmpty" class="empty" hidden>No replies yet.</p>
+    </section>
+
+    <!-- SEQUENCES -->
+    <section id="tab-sequences" class="tab">
+      <div class="toolbar">
+        <select id="seqPick"></select>
+        <button id="btnNewSeq" class="ghost">New sequence</button>
+        <span class="grow"></span>
+        <button id="btnDelSeq" class="ghost danger">Delete</button>
+        <button id="btnSaveSeq">Save</button>
+      </div>
+      <input id="seqName" class="title-input" placeholder="Sequence name">
+      <p class="muted small">Merge fields: <code>{{first_name}}</code> <code>{{last_name}}</code> <code>{{company}}</code> <code>{{title}}</code> <code>{{website}}</code> <code>{{sender_first_name}}</code> <code>{{sender_name}}</code>. Fallback: <code>{{first_name|there}}</code>. Leave a follow-up's subject blank to reply in the same thread. The footer from Settings is added to every email.</p>
+      <div id="steps"></div>
+      <button id="btnAddStep" class="ghost">+ Add follow-up</button>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="tab-settings" class="tab">
+      <form id="settingsForm" class="form">
+        <h2>Sending mode</h2>
+        <label class="radio"><input type="radio" name="mode" value="dry_run"> <b>Dry run</b> — nothing is sent; emails are saved as .eml files in <code>data/outbox</code>.</label>
+        <label class="radio"><input type="radio" name="mode" value="test"> <b>Test</b> — every email goes to your test address instead of the lead (subject shows the real recipient).</label>
+        <label class="radio"><input type="radio" name="mode" value="live"> <b>Live</b> — emails go to the real leads.</label>
+        <label>Send test emails to <input name="test_redirect_to" type="email" placeholder="you@example.com"></label>
+
+        <h2>Sender</h2>
+        <label>Your name (shown as sender) <input name="from_name" placeholder="Your Name"></label>
+        <p class="muted small">Sending from <b id="fromEmail"></b> (set in <code>.env</code>). <span id="connInfo"></span></p>
+        <div id="msBox" class="msbox" hidden></div>
+        <div class="row-start">
+          <button type="button" id="btnTestSmtp" class="ghost" title="Sends one real email to your test address (or to yourself)">Send me a test email</button>
+          <button type="button" id="btnTestImap" class="ghost">Test reading replies (IMAP)</button>
+        </div>
+
+        <h2>Pacing</h2>
+        <div class="row">
+          <label>Daily cap <input name="daily_cap" type="number" min="1"></label>
+          <label>Min seconds between emails <input name="delay_min_sec" type="number" min="0"></label>
+          <label>Max seconds between emails <input name="delay_max_sec" type="number" min="0"></label>
+        </div>
+        <div class="row">
+          <label>Send from <input name="window_start" type="time"></label>
+          <label>until <input name="window_end" type="time"></label>
+          <label>Days <input name="window_days" placeholder="1,2,3,4,5"><span class="muted small">0 = Sun … 6 = Sat</span></label>
+        </div>
+        <label>Check for replies every (minutes) <input name="imap_poll_minutes" type="number" min="1"></label>
+
+        <h2>Footer (added to every email)</h2>
+        <textarea name="footer" rows="6"></textarea>
+        <p class="muted small">Canada's CASL (and the US CAN-SPAM Act) require your name, a real mailing address and a working way to unsubscribe. Live mode stays locked until the footer has them.</p>
+        <button type="submit">Save settings</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Lead thread drawer -->
+  <aside id="drawer" hidden>
+    <div class="drawer-head">
+      <div><h3 id="dName"></h3><div class="muted" id="dMeta"></div></div>
+      <button class="ghost" id="dClose">✕</button>
+    </div>
+    <div class="drawer-actions" id="dActions"></div>
+    <div id="dThread" class="thread"></div>
+    <div class="composer">
+      <input id="dSubject" placeholder="Subject (blank = reply in thread)">
+      <textarea id="dBody" rows="5" placeholder="Write a reply or a follow-up…"></textarea>
+      <div class="row-end"><span class="muted small">The footer is added automatically.</span><button id="dSend">Send</button></div>
+    </div>
+  </aside>
+
+  <!-- Modal -->
+  <div id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

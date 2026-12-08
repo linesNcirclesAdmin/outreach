@@ -1,0 +1,257 @@
+data: {"interaction_started":54}
+
+data: "[\n  {\"message\": \""
+
+data: "Setting the brand style\", \"project_name\": \"maplewood_fundraising_plan\", \"version\": 1, \"file"
+
+data: "_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\"},\n  {\"message"
+
+data: "\": \"Building the 2027 strategy overview\", \"project_name\": \"maplewood_fundraising_plan\", \"version"
+
+data: "\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\":"
+
+data: " \"\"},\n  {\"message\": \"Visualizing revenue streams\", \"project_name\": \"maplewood_fundraising_plan"
+
+data: "\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final"
+
+data: "_message\": \"\"},\n  {\"message\": \"Drafting the donor retention map\", \"project_name\": \"maplewood_fund"
+
+data: "raising_plan\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\":"
+
+data: " [], \"final_message\": \"\"},\n  {\"message\": \"Finalizing the board presentation\", \"project_name"
+
+data: "\": \"maplewood_fundraising_plan\", \"version\": 1, \"file_name\": \"fund"
+
+data: "raising_plan_deck.html\", \"code\": \"<!DOCTYPE html><html lang=\\\"en\\\"><head><meta charset=\\\""
+
+data: "UTF-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\"><title"
+
+data: ">2027 Fundraising Plan - Maplewood Community Food Hub</title><meta name=\\\"description\\\" content=\\\"A"
+
+data: " 6-slide fundraising strategy for the board of Maplewood Community Food Hub.\\\"><script src=\\\"https://cdn.tailwindcss.com\\\"></"
+
+data: "script><script src=\\\"https://cdn.jsdelivr.net/npm/chart.js\\\"></script><script src"
+
+data: "=\\\"https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/"
+
+data: "v1/deck.js\\\"></script><link href=\\\"https://fonts.googleapis.com/css2?family=Lato:wght"
+
+data: "@700;900&family=Lora:ital@0;1&display=swap\\\" rel"
+
+data: "=\\\"stylesheet\\\"><style>:root { --lime-green: #8CC63F; --near-black: #030"
+
+data: "405; --dark-green: #5A8A1F; --light-grey: #DD"
+
+data: "DDDD; --green-tint: #F2F8E9; --body-text: #333333;"
+
+data: " } body { font-family: 'Lora', serif; color: var(--body-text); } h1, h2,"
+
+data: " h3, .lato { font-family: 'Lato', sans-serif; } .slide { background:"
+
+data: " white; padding: 60px; position: relative; overflow: hidden; } .logo { height: 48px;"
+
+data: " width: auto; position: absolute; top: 40px; left: 40px; } ."
+
+data: "footer-sample { position: absolute; bottom: 20px; right: 40px; font-size"
+
+data: ": 20px; color: #999; } .stat-box { border: 1px solid var(--light"
+
+data: "-grey); background: white; padding: 40px; } .timeline-box { border-left: 4px solid"
+
+data: " var(--lime-green); padding-left: 30px; margin-bottom: 30px; }</style></"
+
+data: "head><body><main class=\\\"deck\\\"><section class=\\\"slide flex flex-col justify-center\\\" id=\\\"slide-1"
+
+data: "\\\"><img src=\\\"http://localhost:3011/local-files/files/1/9de"
+
+data: "1ba9b-c313-4a17-87d6-c9d4"
+
+data: "3c1a8aa0_logo.png\\\" class=\\\"logo\\\" alt=\\\"Growth & Co.\\\"><div class=\\\"w-"
+
+data: "24 h-4 bg-[#8CC63F] mb-8\\\"></div><h1 class=\\\"text-8"
+
+data: "xl font-black text-[#030405] leading-tight mb-4\\\">2027 Fundraising Plan</h1><p"
+
+data: " class=\\\"text-4xl text-[#333333]\\\">Maplewood Community Food Hub &middot; Board of Directors &"
+
+data: "middot; January 2027</p><div class=\\\"footer-sample\\\">Sample prepared with fictional data</div>"
+
+data: "</section><section class=\\\"slide flex flex-col justify-center\\\" id=\\\"slide-2\\\"><img src"
+
+data: "=\\\"http://localhost:3011/local-files/files/1/9de1ba9b"
+
+data: "-c313-4a17-87d6-c9d43c1a"
+
+data: "8aa0_logo.png\\\" class=\\\"logo\\\" alt=\\\"Growth & Co.\\\"><h2 class=\\\"text"
+
+data: "-5xl font-black text-[#030405] mb-12 uppercase tracking-tight\\\">The goal</h2><div"
+
+data: " class=\\\"flex flex-col\\\"><span class=\\\"text-[140px] font-black text-[#8CC63"
+
+data: "F] leading-none\\\">CAD 1.65M</span><span class=\\\"text-4xl text-[#333"
+
+data: "333] mt-4\\\">Up 26% from CAD 1.31M in 202"
+
+data: "6</span></div><div class=\\\"footer-sample\\\">Sample prepared with fictional data</div></section><section class=\\\"slide flex flex-col"
+
+data: "\\\" id=\\\"slide-3\\\"><img src=\\\"http://localhost:3011/local-files/files"
+
+data: "/1/9de1ba9b-c313-4a17-87d6"
+
+data: "-c9d43c1a8aa0_logo.png\\\" class=\\\"logo\\\" alt=\\\"Growth"
+
+data: " & Co.\\\"><h2 class=\\\"text-5xl font-black text-[#030405]"
+
+data: " mb-8 mt-12\\\">Where it will come from</h2><div class=\\\"flex-1 flex items-center justify-between gap"
+
+data: "-12\\\"><div class=\\\"w-1/2 h-[400px]\\\"><canvas id=\\\"revenue"
+
+data: "Chart\\\"></canvas></div><div class=\\\"w-1/2 space-y-4\\\"><div class=\\\"flex justify-between"
+
+data: " items-center border-b border-gray-100 pb-2\\\"><span class=\\\"text-3xl\\\">Individual"
+
+data: " Giving</span><span class=\\\"text-3xl font-bold\\\">$620,000 (3"
+
+data: "7.5%)</span></div><div class=\\\"flex justify-between items-center border-b border-gray-"
+
+data: "100 pb-2\\\"><span class=\\\"text-3xl\\\">Major Gifts</span><span class=\\\"text"
+
+data: "-3xl font-bold\\\">$450,000 (27.2%)</span></div><"
+
+data: "div class=\\\"flex justify-between items-center border-b border-gray-100 pb-2\\"
+
+data: "\"><span class=\\\"text-3xl\\\">Foundations</span><span class=\\\"text-3xl font-bold\\\">"
+
+data: "$300,000 (18.2%)</span></div><div class=\\\"flex justify-between"
+
+data: " items-center border-b border-gray-100 pb-2\\\"><span class=\\\"text-3"
+
+data: "xl\\\">Corporate</span><span class=\\\"text-3xl font-bold\\\">$180,000"
+
+data: " (10.9%)</span></div><div class=\\\"flex justify-between items-center border-b border-gray-1"
+
+data: "00 pb-2\\\"><span class=\\\"text-3xl\\\">Events</span><span class=\\\"text-3"
+
+data: "xl font-bold\\\">$100,000 (6.1%)</span></div></div></div><div"
+
+data: " class=\\\"footer-sample\\\">Sample prepared with fictional data</div></section><section class=\\\"slide flex flex-col justify"
+
+data: "-center\\\" id=\\\"slide-4\\\"><img src=\\\"http://localhost:3011/local-"
+
+data: "files/files/1/9de1ba9b-c313-4a17-8"
+
+data: "7d6-c9d43c1a8aa0_logo.png\\\" class=\\\"logo\\\""
+
+data: " alt=\\\"Growth & Co.\\\"><h2 class=\\\"text-5xl font-black text-[#0304"
+
+data: "05] mb-12\\\">Keeping donors</h2><div class=\\\"grid grid-cols-2 gap-12\\"
+
+data: "\"><div class=\\\"stat-box flex flex-col justify-center items-center text-center\\\"><h3"
+
+data: " class=\\\"text-3xl text-[#333333] mb-4\\\">Donor Retention</h3><div"
+
+data: " class=\\\"text-7xl font-black text-[#030405]\\\">58% &rarr; <"
+
+data: "span class=\\\"text-[#8CC63F]\\\">65%</span></div></div><div class=\\\"stat-box flex flex-col"
+
+data: " justify-center items-center text-center\\\"><h3 class=\\\"text-3xl text-[#333"
+
+data: "333] mb-4\\\">Monthly Donors</h3><div class=\\\"text-7xl font-black text"
+
+data: "-[#030405]\\\">214 &rarr; <span class=\\\"text-[#8CC6"
+
+data: "3F]\\\">300</span></div></div></div><div class=\\\"footer-sample\\\">Sample prepared with fictional data"
+
+data: "</div></section><section class=\\\"slide flex flex-col\\\" id=\\\"slide-5\\\"><img src=\\\"http"
+
+data: "://localhost:3011/local-files/files/1/9de1ba9b-c"
+
+data: "313-4a17-87d6-c9d43c1a8aa"
+
+data: "0_logo.png\\\" class=\\\"logo\\\" alt=\\\"Growth & Co.\\\"><h2 class=\\\"text-5"
+
+data: "xl font-black text-[#030405] mb-12 mt-12\\\">Key moves"
+
+data: " for 2027</h2><div class=\\\"grid grid-cols-2 gap-x-20 gap"
+
+data: "-y-12\\\"><div class=\\\"timeline-box\\\"><span class=\\\"text-[#8CC63F]"
+
+data: " font-black text-2xl uppercase\\\">Q1</span><h3 class=\\\"text-4xl font-bold text-[#"
+
+data: "030405]\\\">Monthly-giving drive</h3><p class=\\\"text-2xl mt-2\\\">"
+
+data: "Focused campaign in March to convert one-time donors to sustainable monthly support.</p></div><div class=\\\"timeline-box"
+
+data: "\\\"><span class=\\\"text-[#8CC63F] font-black text-2xl uppercase\\\">Q2"
+
+data: " - Q3</span><h3 class=\\\"text-4xl font-bold text-[#030405"
+
+data: "]\\\">Major-donor & Grants</h3><p class=\\\"text-2xl mt-2\\\">40 major-"
+
+data: "donor meetings and 2 new foundation grant applications to fuel expansion.</p></div><div class=\\\"timeline-box\\"
+
+data: "\"><span class=\\\"text-[#8CC63F] font-black text-2xl uppercase\\\">Q4</span>"
+
+data: "<h3 class=\\\"text-4xl font-bold text-[#030405]\\\">Year-"
+
+data: "end appeal</h3><p class=\\\"text-2xl mt-2\\\">Leveraging a matching gift to maximize impact during"
+
+data: " the holiday season.</p></div><div class=\\\"timeline-box border-gray-100\\\"><span class=\\\"text-"
+
+data: "gray-400 font-black text-2xl uppercase\\\">Ongoing</span><h3 class=\\\"text-4xl font-"
+
+data: "bold text-[#030405]\\\">Stewardship</h3><p class=\\\"text-2xl mt"
+
+data: "-2\\\">Systematic follow-ups to increase retention and lifetime donor value.</p></div></div><div class=\\\"footer-"
+
+data: "sample\\\">Sample prepared with fictional data</div></section><section class=\\\"slide flex flex-col justify-center items-"
+
+data: "center text-center bg-[#F2F8E9]\\\" id=\\\"slide-6\\\"><img src=\\\"http"
+
+data: "://localhost:3011/local-files/files/1/9de1ba9b-c"
+
+data: "313-4a17-87d6-c9d43c1a8aa"
+
+: ping
+
+data: "0_logo.png\\\" class=\\\"logo\\\" alt=\\\"Growth & Co.\\\"><h1 class=\\\"text-7"
+
+data: "xl font-black text-[#030405] max-w-4xl mb-8 leading-"
+
+data: "tight\\\">How much money are you leaving on the table?</h1><p class=\\\"text-4xl italic\\\">Simple, proven processes &"
+
+data: "mdash; every quarter.</p><div class=\\\"mt-16 pt-8 border-t border-[#8CC63F]"
+
+data: " w-24\\\"></div><div class=\\\"footer-sample\\\">Sample prepared with fictional data</div></section></main><script>"
+
+data: "function init() { if (typeof Chart === 'undefined') { setTimeout(init, 100); return; } Chart"
+
+data: ".defaults.font.size = 20; Chart.defaults.font.family = 'Lato'; const ctx = document.getElementById('"
+
+data: "revenueChart').getContext('2d'); new Chart(ctx, { type: 'doughnut', data: { labels"
+
+data: ": ['Individual', 'Major Gifts', 'Foundations', 'Corporate', 'Events'], datasets: [{ data: [620,"
+
+data: " 450, 300, 180, 100], backgroundColor: ['#"
+
+data: "8CC63F', '#030405', '#5A8A1F', '#DD"
+
+data: "DDDD', '#333333'], borderWidth: 0 }] }, options: { responsive: true,"
+
+data: " maintainAspectRatio: false, plugins: { legend: { display: false } } } }); } init();</script></body></html>\", \""
+
+data: "edits\": [], \"final_message\": \"\"},\n  {\"message\": \"Ready to present\", \"project_name\":"
+
+data: " \"maplewood_fundraising_plan\", \"version\": 1, \"file_name\": \"\", \"code"
+
+data: "\": \"\", \"edits\": [], \"final_message\": \"I built a professional 6-slide fundraising plan deck for the Maple"
+
+data: "wood Community Food Hub board, featuring your custom branding and a revenue source chart.\"}\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"14","prompt":"Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.","model":"Cocktail","userPromptId":13,"datetime":"2026-12-01T14:07:54.375Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/d600d168-ed41-49e0-849f-fe462170c7f7_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a high-quality one-page Capital Campaign website for 'Maplewood Community Food Hub' called 'Room to Grow'.\n\n- BRAND: Use the Growth & Co. brand style. Colors: Lime green #8CC63F (buttons/highlights), near-black #030405 (headings), dark green #5A8A1F, light grey borders #DDDDDD, light green tint #F2F8E9 for sections. Fonts: 'Lato' 700/900 (headlines), 'Lora' 400 (serif body).\n- LOGO: Include the logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) in the header and footer.\n- HEADER: White background, Logo left, Client Name 'Maplewood Community Food Hub' (Lato 900), links: The Campaign, Impact, Ways to Give, Contact. Solid green button 'Give to the campaign'.\n- HERO: Light green #F2F8E9 background. Headline 'Room to Grow.' (Lato 900, huge). Subline: 'A new kitchen and cold storage so no good food goes to waste — and no neighbour goes without.' (Lora). Include a large white card on the right showing progress: 'CAD 780,000 raised of CAD 1,200,000', a thick lime green progress bar at 65%, and '412 donors · 9 leadership gifts'.\n- IMPACT SECTION: Row of three light-grey bordered boxes with green line icons (calendar, people, dollar). Stats: '14,600 food hampers a year', '3,200 people served monthly', '96 cooking classes a year'.\n- WAYS TO GIVE: 5 clean cards with green prices for: Naming the kitchen (CAD 250,000), Cold storage room (CAD 100,000), Teaching station (CAD 25,000), Community table (CAD 5,000), Brick (CAD 500).\n- FOOTER: 'Campaign counsel: Growth & Co.' with the logo and a small grey line 'Sample prepared with fictional data'.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready Case for Support document for 'Maplewood Community Food Hub's' 'Room to Grow' campaign.\n\n- FORMAT: US Letter portrait, 0.7in margins.\n- BRAND: Colors #8CC63F and #030405. Fonts Lato/Lora. Logo URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png.\n- PAGE 1: Header with client name left (Lato 900) and 'CASE FOR SUPPORT · ROOM TO GROW' right (small caps). Headline 'Room to Grow.' with subline 'Help us build a kitchen and cold storage that feed Maplewood for the next 25 years.' Section 'The need' with Lora paragraphs on increased demand and food waste. 'Our impact today' section with big green numbers (14,600 hampers, 3,200 people, 96 classes). 'With your help' table showing before/after for storage, classes, and youth training.\n- PAGE 2: 'Campaign progress' section with a large lime green progress bar at 65% (CAD 780,000 of CAD 1,200,000). 'Gift opportunities' table for the 5 tiers ($500 to $250,000). 'Why give now' section with 3 points and green check icons. CTA box with green border: 'Make a gift that keeps on feeding.' Footer: 'Prepared with Growth & Co. · Fundraising Intelligence' with small logo and sample disclaimer.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 2027 Fundraising Plan presentation for the board of 'Maplewood Community Food Hub'.\n\n- BRAND: Growth & Co. identity. Colors #8CC63F and #030405. Fonts Lato/Lora. Use logo (URL: http://localhost:3011/local-files/files/1/9de1ba9b-c313-4a17-87d6-c9d43c1a8aa0_logo.png) top-left on every slide.\n- SLIDE 1: Cover - '2027 Fundraising Plan' (huge Lato 900), 'Maplewood Community Food Hub · Board of Directors · January 2027', green bar accent.\n- SLIDE 2: 'The goal' - Giant green 'CAD 1.65M' with subtext 'up 26% from CAD 1.31M in 2026'.\n- SLIDE 3: 'Where it will come from' - Donut chart (using Chart.js or SVG) showing: Individual ($620k), Major ($450k), Foundations ($300k), Corporate ($180k), Events ($100k). Use brand greens and near-black.\n- SLIDE 4: 'Keeping donors' - Two boxes with stats: 'Retention 58% → 65%' and 'Monthly donors 214 → 300'.\n- SLIDE 5: 'Key moves for 2027' - Timeline layout: Q1 Monthly-giving drive; Q2-Q3 Major-donor meetings/grants; Q4 Matching-gift appeal.\n- SLIDE 6: Closing - Headline 'How much money are you leaving on the table?' (Lato 900), subline 'Simple, proven processes — every quarter.', and disclaimer in bottom right.","project":"maplewood_fundraising_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":13,"interactionId":54,"_toolMetadata":{"durationMs":16417,"modelVersion":"gemini-3-flash-preview","responseId":"utQOa4qeJvCF1sgP2tLvyAI","promptTokenCount":10073,"candidatesTokenCount":3102,"totalTokenCount":13175,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":36,"type":"presentations","project":"maplewood_fundraising_kit","version":1,"entry":"fundraising_plan_deck.html","files":["fundraising_plan_deck.html"],"chatId":14,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-01T14:08:10.941Z","updatedAt":"2026-12-01T14:08:10.941Z"}}
+
+event: end
+data: {}
+

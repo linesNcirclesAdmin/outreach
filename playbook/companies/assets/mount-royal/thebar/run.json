@@ -1,0 +1,91 @@
+{
+  "api": "http://127.0.0.1:3011/api/v2",
+  "chatId": "35",
+  "userPromptId": 34,
+  "uploaded": [
+    {
+      "name": "logo.png",
+      "mimetype": "image/png",
+      "url": "http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png"
+    },
+    {
+      "name": "homepage.jpg",
+      "mimetype": "image/jpeg",
+      "url": "http://localhost:3011/local-files/files/1/9beb3bcf-6054-4e9f-8bf0-97b289480114_homepage.jpg"
+    }
+  ],
+  "plan": {
+    "TYPE": "SEQUENTIAL",
+    "EXECUTION": [
+      {
+        "TYPE": "PARALLEL",
+        "TOOLS": [
+          {
+            "name": "website_builder",
+            "prompt": "Build a one-page program website for 'Leading Through Change' for Bow River Housing Association. \n\nBRAND:\n- Use MRU brand: Navy #003A5F, Blue #0F76D7, Light Blue #A7E2FC, Light Grey #F4F6F8, White #FFFFFF.\n- Font: 'Open Sans' (Google Fonts).\n- Logo: http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png (48px tall, align-self:flex-start, on white background).\n- Style: Navy hero with white text, light-blue SVG corner brackets, white sections.\n\nCONTENT:\n- Header: Logo, Nav (Sessions, Process, Contact), 'Talk to us' button.\n- Hero: 'Leading Through Change' for Bow River Housing Association. 'Empower your people. Strengthen your organization.'\n- Stats Section: 20 Managers, 2 Cohorts, 5 Intensive Sessions.\n- Pre-program Ratings: Simple HTML bar rows for: Explaining why (2.4/5), Listening to concerns (2.9/5), Planning the change (2.6/5), Supporting wellbeing (2.2/5).\n- Sessions: 1. Understanding change; 2. Communicating why; 3. Planning; 4. Team wellbeing; 5. Sustaining the change.\n- Process: 'We listen. We design. We deliver.' steps.\n- Footer: 'Sample prepared with fictional data'.",
+            "project": "mru_leading_through_change",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "document_writer_tool",
+            "prompt": "Create a 2-page print-ready Custom Training Proposal (US Letter). \n\nBRAND:\n- Colors: Navy #003A5F, Blue #0F76D7. Font: 'Open Sans'.\n- Logo: http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png.\n\nPAGE 1:\n- Header: Logo and 'CUSTOM TRAINING PROPOSAL'.\n- Title: Leading Through Change for Bow River Housing Association.\n- Objectives: Empowering 20 managers to navigate organizational transition.\n- Data: Self-rating charts (HTML bar rows) showing Explaining why 2.4, Listening 2.9, Planning 2.6, Wellbeing 2.2.\n\nPAGE 2:\n- Session Table: 5 sessions starting 13 April 2027 (every 2 weeks).\n- Investment: Total CAD 22,000.\n- Next Steps: Contact MRU Continuing Education.\n- Footer: 'Sample prepared with fictional data'.",
+            "project": "mru_leading_through_change",
+            "stream": true,
+            "run_on_server": false
+          },
+          {
+            "name": "presentation_maker_tool",
+            "prompt": "Create a 6-slide 16:9 Kickoff Deck. \n\nBRAND:\n- Colors: Navy #003A5F, Blue #0F76D7. Font: 'Open Sans'.\n- Logo: http://localhost:3011/local-files/files/1/6dbd662d-e71a-4db8-b991-9f4a4fdd9d4e_logo.png on every slide.\n\nSLIDES:\n1. Cover: Navy background, 'Leading Through Change', client: Bow River Housing Association.\n2. Where We Are Today: Pre-program self-rating bar charts (HTML bars).\n3. The Five Sessions: List of sessions (Understanding, Communicating, Planning, Wellbeing, Sustaining).\n4. How We Work: 'We listen. We design. We deliver.'\n5. Schedule: Starting April 13, 2027. 2 cohorts of 10 managers.\n6. Closing: 'Empower your people. Strengthen your organization.'",
+            "project": "mru_leading_through_change",
+            "stream": true,
+            "run_on_server": false
+          }
+        ]
+      }
+    ]
+  },
+  "projectName": "mru_leading_through_change",
+  "results": [
+    {
+      "kind": "document",
+      "tool": "document_writer_tool",
+      "files": [
+        "proposal.html"
+      ],
+      "creation": {
+        "id": 98,
+        "project": "mru_leading_through_change",
+        "version": 1,
+        "type": "documents"
+      }
+    },
+    {
+      "kind": "presentation",
+      "tool": "presentation_maker_tool",
+      "files": [
+        "kickoff_deck.html"
+      ],
+      "creation": {
+        "id": 99,
+        "project": "mru_leading_through_change",
+        "version": 1,
+        "type": "presentations"
+      }
+    },
+    {
+      "kind": "website",
+      "tool": "website_builder",
+      "files": [
+        "index.html"
+      ],
+      "creation": {
+        "id": 100,
+        "project": "mru_leading_through_change",
+        "version": 1,
+        "type": "websites"
+      }
+    }
+  ],
+  "seconds": 40
+}

@@ -1,0 +1,373 @@
+data: {"interaction_started":26}
+
+data: "[{\"message\": \"Drafting"
+
+data: " the Weekly Decision Brief structure\", \"project_name\": \"northshore_weekly_brief\", \"version\": 1,"
+
+data: " \"file_name\": \"\", \"code\": \"\", \"edits\": [], \"final_message\": \"\", \"remove\":"
+
+data: " false}, {\"message\": \"Setting up brand typography and paper styles\", \"project_name\": \"northshore_weekly_"
+
+data: "brief\", \"version\": 1, \"file_name\": \"\", \"code\": \"\", \"edits\": [], \""
+
+data: "final_message\": \"\", \"remove\": false}, {\"message\": \"Generating weekly performance charts\", \"project_name\":"
+
+data: " \"northshore_weekly_brief\", \"version\": 1, \"file_name\": \"\", \"code\": \"\","
+
+data: " \"edits\": [], \"final_message\": \"\", \"remove\": false}, {\"message\": \"Finalizing document layout and decisions"
+
+data: " log\", \"project_name\": \"northshore_weekly_brief\", \"version\": 1, \"file_name"
+
+data: "\": \"weekly_decision_brief.html\", \"code\": \"<!DOCTYPE html><html lang=\\\"en\\\"><head><meta charset=\\\""
+
+data: "UTF-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1.0\\\"><title"
+
+data: ">Weekly Decision Brief - Northshore Auto Group</title><script src=\\\"https://cdn.tailwindcss.com\\\"></script><link"
+
+data: " rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\"><link rel=\\\"preconnect\\\" href=\\\"https://fonts"
+
+data: ".gstatic.com\\\" crossorigin><link href=\\\"https://fonts.googleapis.com/css2?family=Fraunces"
+
+data: ":opsz,wght@9..144,300;9..144,400&family=Inter"
+
+data: "+Tight:wght@400;500&family=Geist+Mono:wght@400;500"
+
+data: "&display=swap\\\" rel=\\\"stylesheet\\\"><script src=\\\"https://cdn.jsdelivr.net/npm/chart"
+
+data: ".js\\\"></script><style>@page { size: 215.9mm 279.4mm"
+
+data: "; margin: 0; } body { margin: 0; background: #e5e7eb; font"
+
+data: "-family: 'Inter Tight', sans-serif; color: #575757; } .sheets"
+
+data: " { display: flex; flex-direction: column; align-items: center; align-items: safe center;"
+
+data: " gap: 24px; padding: 24px; } .sheet { width: 215"
+
+data: ".9mm; height: 279.4mm; box-sizing: border-box; flex-shrink: 0;"
+
+data: " overflow: hidden; position: relative; background: #EDEDED; padding: 15.24mm; box-shadow: "
+
+data: "0 4px 16px rgba(0,0,0,.12); } .grain { position: absolute"
+
+data: "; inset: 0; pointer-events: none; opacity: 0.04; z-index: "
+
+data: "10; } .card { background: #FFFFFF; border-radius: 12px; box-shadow: 0 "
+
+data: "4px 18px rgba(3,1,38,0.08); padding: 2"
+
+data: "0px; position: relative; z-index: 20; border: 1px solid #C1C"
+
+data: "1C1; } h1, h2, h3, .fraunces { font-family: 'Fraunces',"
+
+data: " serif; color: #030126; letter-spacing: -0.02em; } .mono {"
+
+data: " font-family: 'Geist Mono', monospace; text-transform: uppercase; letter-spacing: 0."
+
+data: "12em; font-size: 10px; } .accent-pill { font-family: 'Geist Mono',"
+
+data: " monospace; font-size: 9px; font-weight: 500; padding: 2px 8"
+
+data: "px; border-radius: 9999px; text-transform: uppercase; } .pill-blue { background: rgba"
+
+data: "(7, 65, 224, 0.1); color: #0741E0; }"
+
+data: " .pill-grey { background: #F1F1F1; color: #575757; } ."
+
+data: "pill-red { background: rgba(194, 65, 12, 0.1);"
+
+data: " color: #C2410C; } table { width: 100%; border-collapse: collapse"
+
+data: "; } th { text-align: left; font-family: 'Geist Mono', monospace; font-size: 9"
+
+data: "px; text-transform: uppercase; color: #575757; border-bottom: 1"
+
+data: "px solid #C1C1C1; padding-bottom: 8px; } td { padding: 12px 0"
+
+data: "; border-bottom: 1px solid #E5E5E5; font-size: 13px; } ."
+
+data: "zebra tr:nth-child(even) { background: #F9F9F9; } .tabular {"
+
+data: " font-variant-numeric: tabular-nums; } @media print { body, .sheets { background: none; margin: 0"
+
+data: "; padding: 0; gap: 0; } .sheet { box-shadow: none; margin: "
+
+data: "0; break-after: page; } .sheet:last-child { break-after: auto; } ."
+
+data: "no-print { display: none !important; } * { -webkit-print-color-adjust: exact;"
+
+data: " print-color-adjust: exact; } } #print-button { position: fixed; bottom: 24"
+
+data: "px; right: 24px; z-index: 100; background: linear-gradient(180"
+
+data: "deg,#2E5BFF 0%,#0741E0 100%); color:"
+
+data: " white; padding: 12px 24px; border-radius: 6px; box-shadow"
+
+data: ": 0 8px 20px rgba(7,65,224,0.3"
+
+data: "5); font-weight: 500; cursor: pointer; }</style></head><body><svg class"
+
+data: "=\\\"grain\\\" width=\\\"100%\\\" height=\\\"100%\\\"><filter id=\\\"noise\\\"><feTurbulence type"
+
+data: "=\\\"fractalNoise\\\" baseFrequency=\\\"0.65\\\" numOctaves=\\\"3\\\" stitchTiles=\\\"stitch\\\""
+
+data: "/></filter><rect width=\\\"100%\\\" height=\\\"100%\\\" filter=\\\"url(#noise)\\\"/></svg><"
+
+data: "main class=\\\"sheets\\\"><div class=\\\"sheet\\\"><div class=\\\"flex justify-between items-start mb-8\\"
+
+data: "\"><img src=\\\"http://localhost:3011/local-files/files/1/ea9c"
+
+data: "882a-ee03-4bf8-94ad-476457cc"
+
+data: "283d_logo.png\\\" style=\\\"height: 32px; width: auto;\\\"><div class=\\\"text-right"
+
+data: " text-[#030126]\\\"><div class=\\\"mono\\\">Weekly Decision Brief</div><div class=\\\"text-["
+
+data: "11px] font-medium mt-1\\\">WEEK 48 · NOV 23–29,"
+
+data: " 2026</div></div></div><div class=\\\"mb-8\\\"><h1 class=\\\"text-4"
+
+data: "xl font-light mb-1\\\">Northshore Auto Group</h1><p class=\\\"text-sm text-[#57575"
+
+data: "7]\\\">Prepared for Dana Whitfield, Marketing Director · Digital Clicks Performance Team</p></div><div class"
+
+data: "=\\\"grid grid-cols-4 gap-4 mb-8\\\"><div class=\\\"card\\\"><div class=\\\"mono"
+
+data: " text-[9px] mb-2\\\">Spend</div><div class=\\\"text-xl font-bold text-[#0"
+
+data: "30126] tabular\\\">$18,420</div><div class=\\\"accent-pill pill-grey inline"
+
+data: "-block mt-2\\\">+4.1% WoW</div></div><div class=\\\"card\\\"><div class=\\\""
+
+data: "mono text-[9px] mb-2\\\">Qualified Leads</div><div class=\\\"text-xl font-bold text"
+
+data: "-[#030126] tabular\\\">312</div><div class=\\\"accent-pill pill-blue"
+
+data: " inline-block mt-2\\\">+11.8%</div></div><div class=\\\"card\\\"><div class"
+
+data: "=\\\"mono text-[9px] mb-2\\\">Cost Per Lead</div><div class=\\\"text-xl font-bold"
+
+data: " text-[#030126] tabular\\\">$59.04</div><div class=\\\"accent-"
+
+data: "pill pill-blue inline-block mt-2\\\">−6.9%</div></div><div class=\\\"card\\"
+
+data: "\"><div class=\\\"mono text-[9px] mb-2\\\">ROAS (Tracked)</div><div class=\\\"text-xl font"
+
+data: "-bold text-[#030126] tabular\\\">6.4x</div><div class=\\\"accent-"
+
+data: "pill pill-blue inline-block mt-2\\\">+0.5x</div></div></div><div class=\\\"mb"
+
+data: "-8 text-xs flex items-center gap-2 mb-4\\\"><img src=\\\"https://api.icon"
+
+data: "ify.design/fa6-solid/award.svg?color=%230741E0\\\" width=\\\"1"
+
+data: "2\\\"/><span class=\\\"mono text-[#0741E0]\\\">Step 03 · Precision Measurement"
+
+data: "</span></div><div class=\\\"grid grid-cols-2 gap-8 mb-8\\\"><div class=\\\"space-y-"
+
+data: "4\\\"><h3 class=\\\"text-xl\\\">What happened this week</h3><div class=\\\"text-[13px] leading"
+
+data: "-relaxed\\\"><p class=\\\"mb-3\\\">Search demand for \\\"SUV lease deals\\\" climbed 38% ahead"
+
+data: " of Black Friday weekend, allowing us to capture higher intent traffic efficiently.</p><p class=\\\"mb-3\\\">Meta"
+
+data: " lead-form CPL dropped significantly following the launch of new trade-in creative, validating the \\\"Math, not magic\\\" approach to"
+
+data: " visual testing.</p><p>Performance Max cannibalization decreased slightly, though it still occupied 9% of brand search volume—"
+
+data: "monitoring closely for Week 49.</p></div></div><div class=\\\"card h-[220px]\\\"><div class"
+
+data: "=\\\"mono text-[9px] mb-4\\\">Daily Leads by Channel</div><div class=\\\"relative h-[160px]\\\"><"
+
+data: "canvas id=\\\"leadsChart\\\"></canvas></div></div></div><div class=\\\"absolute bottom-[15.24mm] left"
+
+data: "-[15.24mm] right-[15.24mm]\\\"><div class=\\\"flex justify-between items-center pt"
+
+data: "-4 border-t border-[#C1C1C1] text-[10px] text-[#57"
+
+data: "5757]\\\"><div>Math, not magic. — Digital Clicks · London, Ontario</div><div>Sample prepared"
+
+data: " with fictional data · Page 1/2</div></div></div></div><div class=\\\"sheet\\\"><div class=\\\"mb"
+
+data: "-8 text-xs flex items-center gap-2 mb-4\\\"><img src=\\\"https://api."
+
+data: "iconify.design/fa6-solid/table.svg?color=%230741E0"
+
+data: "\\\" width=\\\"12\\\"/><span class=\\\"mono text-[#0741E0]\\\">Campaign Performance</span>"
+
+data: "</div><div class=\\\"card mb-8 p-0 overflow-hidden\\\"><table class=\\\"zebra\\\"><thead class"
+
+data: "=\\\"bg-[#F9F9F9]\\\"><tr><th class=\\\"pl-4 py-3\\\">Campaign</th><"
+
+data: "th class=\\\"text-right\\\">Spend</th><th class=\\\"text-right\\\">Leads</th><th class=\\\"text-right\\\">"
+
+data: "CPL</th><th class=\\\"text-right\\\">Conv. %</th><th class=\\\"pr-4 text-center\\\">"
+
+data: "Change</th></tr></thead><tbody class=\\\"tabular\\\"><tr><td class=\\\"pl-4 font-medium text-[#03012"
+
+data: "6]\\\">Search – New Inventory</td><td class=\\\"text-right\\\">$6,240</td><"
+
+data: "td class=\\\"text-right\\\">128</td><td class=\\\"text-right\\\">$48.7"
+
+data: "5</td><td class=\\\"text-right\\\">9.4%</td><td class=\\\"pr-4 text-"
+
+data: "center text-blue-600\\\">▲</td></tr><tr><td class=\\\"pl-4 font-medium text-[#03"
+
+data: "0126]\\\">Search – Brand</td><td class=\\\"text-right\\\">$1,980"
+
+data: "</td><td class=\\\"text-right\\\">61</td><td class=\\\"text-right\\\">$32."
+
+data: "46</td><td class=\\\"text-right\\\">14.1%</td><td class=\\\"pr-4"
+
+data: " text-center text-orange-600\\\">▼</td></tr><tr><td class=\\\"pl-4 font-"
+
+data: "medium text-[#030126]\\\">PMax – Used</td><td class=\\\"text-right\\\">"
+
+data: "$4,310</td><td class=\\\"text-right\\\">52</td><td class=\\\"text-"
+
+data: "right\\\">$82.88</td><td class=\\\"text-right\\\">4.2%</td><td"
+
+data: " class=\\\"pr-4 text-center text-orange-600\\\">▼</td></tr><tr><td class=\\\""
+
+data: "pl-4 font-medium text-[#030126]\\\">Meta – Trade-in Form</td><td class=\\\"text"
+
+data: "-right\\\">$3,890</td><td class=\\\"text-right\\\">46</td><td class"
+
+data: "=\\\"text-right\\\">$84.57</td><td class=\\\"text-right\\\">6.8%"
+
+data: "</td><td class=\\\"pr-4 text-center text-blue-600\\\">▲</td></tr><tr><"
+
+data: "td class=\\\"pl-4 font-medium text-[#030126]\\\">Meta – Retargeting"
+
+data: "</td><td class=\\\"text-right\\\">$2,000</td><td class=\\\"text-right\\\">"
+
+data: "25</td><td class=\\\"text-right\\\">$80.00</td><td class=\\\"text-"
+
+data: "right\\\">3.1%</td><td class=\\\"pr-4 text-center\\\">–</td></tr><tr class=\\\""
+
+data: "bg-[#030126] text-white\\\"><td class=\\\"pl-4 font-bold\\\">TOTALS</td><"
+
+data: "td class=\\\"text-right font-bold\\\">$18,420</td><td class=\\\"text-right font-bold"
+
+data: "\\\">312</td><td class=\\\"text-right font-bold\\\">$59.04</td><"
+
+data: "td class=\\\"text-right font-bold\\\">1.7%</td><td class=\\\"pr-4\\\"></td></tr></tbody></table></div><"
+
+data: "div class=\\\"mb-8 text-xs flex items-center gap-2 mb-4\\\"><img src=\\\""
+
+data: "https://api.iconify.design/fa6-solid/clock-rotate-left.svg?color=%2"
+
+data: "30741E0\\\" width=\\\"12\\\"/><span class=\\\"mono text-[#0741"
+
+data: "E0]\\\">Step 05 · Disciplined Execution</span></div><div class=\\\"card mb-8\\\"><h3 class=\\\"text"
+
+data: "-sm font-bold mb-4 fraunces\\\">Decisions Log — Every move is documented</h3><table class=\\\"text"
+
+data: "-[11px]\\\"><thead><tr><th class=\\\"w-20\\\">Date</th><th class=\\\"w-48\\\">"
+
+data: "Decision</th><th>Why</th></tr></thead><tbody><tr><td>Nov 24</td><td class=\\\"font-medium\\\">Budget"
+
+data: " Shift ($600/day)</td><td>Shifted from PMax – Used to Search – New Inventory. PMax C"
+
+data: "PL was 70% above target.</td></tr><tr><td>Nov 26</td><td class=\\\"font-"
+
+data: "medium\\\">Keyword Optimization</td><td>Paused 3 low-intent broad keywords in New Inventory campaign to preserve ROAS.</td></tr><tr><td>"
+
+data: "Nov 27</td><td class=\\\"font-medium\\\">Creative Launch</td><td>Launched Black Friday specific lease ad copy across"
+
+data: " Meta and Search.</td></tr><tr><td>Nov 28</td><td class=\\\"font-medium\\\">Exclusion Update"
+
+data: "</td><td>Added primary brand terms as negatives in PMax to protect brand search efficiencies.</td></tr></tbody></table></div><div class=\\\"mb-"
+
+data: "8 text-xs flex items-center gap-2 mb-4\\\"><img src=\\\"https://api.icon"
+
+data: "ify.design/fa6-solid/forward.svg?color=%230741E0\\\" width=\\\"12\\\""
+
+data: "/><span class=\\\"mono text-[#0741E0]\\\">Step 06 · Governance & Scale</span>"
+
+data: "</div><div class=\\\"grid grid-cols-3 gap-4 mb-8\\\"><div class=\\\"card p"
+
+data: "-4\\\"><div class=\\\"w-6 h-6 bg-[#0741E0] text-white flex items-"
+
+data: "center justify-center text-[10px] rounded-md mb-3 font-bold tabular\\\">01</div><div"
+
+data: " class=\\\"text-[12px] font-bold text-[#030126] mb-1 leading"
+
+data: "-tight\\\">Scale Trade-in Ads</div><div class=\\\"text-[11px] leading-snug\\\">Expected impact: +"
+
+data: "15% Lead volume at stable CPL.</div></div><div class=\\\"card p-4\\\"><div class=\\\""
+
+data: "w-6 h-6 bg-[#0741E0] text-white flex items-center justify-"
+
+data: "center text-[10px] rounded-md mb-3 font-bold tabular\\\">02</div><div class"
+
+data: "=\\\"text-[12px] font-bold text-[#030126] mb-1 leading-"
+
+data: "tight\\\">A/B Test VDP Pages</div><div class=\\\"text-[11px] leading-snug\\\">Expected impact"
+
+data: ": +0.5% site-wide conversion rate.</div></div><div class=\\\"card p-4\\\"><div"
+
+data: " class=\\\"w-6 h-6 bg-[#0741E0] text-white flex items-center"
+
+: ping
+
+data: " justify-center text-[10px] rounded-md mb-3 font-bold tabular\\\">03</div><"
+
+data: "div class=\\\"text-[12px] font-bold text-[#030126] mb-1"
+
+data: " leading-tight\\\">Video Refresh</div><div class=\\\"text-[11px] leading-snug\\\">Expected impact:"
+
+data: " Lower CPMs on Meta prospecting.</div></div></div><div class=\\\"absolute bottom-[15.24mm]"
+
+data: " left-[15.24mm] right-[15.24mm]\\\"><div class=\\\"flex justify"
+
+data: "-between items-center pt-4 border-t border-[#C1C1C1] text-[10"
+
+data: "px] text-[#575757]\\\"><div>Math, not magic. — Digital Clicks · London"
+
+data: ", Ontario</div><div>Sample prepared with fictional data · Page 2/2</div></div></div></div></main><button class"
+
+data: "=\\\"no-print shadow-2xl\\\" id=\\\"print-button\\\">Print Brief</button><script>function initChart() { if"
+
+data: " (typeof Chart === 'undefined') { setTimeout(initChart, 100); return; } const ctx = document.getElementById('"
+
+data: "leadsChart'); new Chart(ctx, { type: 'bar', data: { labels: ['Mon', 'Tue', '"
+
+data: "Wed', 'Thu', 'Fri', 'Sat', 'Sun'], datasets: [{ label: 'Google Ads', data"
+
+data: ": [38, 41, 44, 47, 52, 36"
+
+data: ", 28], backgroundColor: '#0741E0', borderRadius: 4 }, { label: '"
+
+data: "Meta', data: [6, 7, 5, 8, 9, 6, 5"
+
+data: "], backgroundColor: '#030126', borderRadius: 4 }] }, options: { responsive: true,"
+
+data: " maintainAspectRatio: false, plugins: { legend: { position: 'top', align: 'end', labels: { box"
+
+data: "Width: 8, usePointStyle: true, font: { family: 'Geist Mono', size: 8"
+
+data: " } } } }, scales: { y: { beginAtZero: true, grid: { color: '#E5E5"
+
+data: "E5' }, border: { display: false }, ticks: { font: { size: 9 } } },"
+
+data: " x: { grid: { display: false }, ticks: { font: { size: 9 } } } }"
+
+data: " } }); } initChart(); document.getElementById('print-button').addEventListener('click', () => window.print());</"
+
+data: "script></body></html>\", \"edits\": [], \"final_message\": \"I've completed the 2-page Weekly"
+
+data: " Decision Brief for Northshore Auto Group. It features a professional, print-ready layout with brand-aligned typography (Fraunces and Inter Tight"
+
+data: "), the Digital Clicks logo, a grouped bar chart for daily performance, and detailed campaign data tables. The document is strictly"
+
+data: " US Letter size with appropriate print settings.\", \"remove\": false}]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"7","prompt":"Create a 2-page print-ready WEEKLY DECISION BRIEF (US Letter) for 'Northshore Auto Group' following Digital Clicks brand guidelines.\n- LOGO: http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png.\n- BRAND: Bg #EDEDED, Cards #FFFFFF (12px radius). Headings #030126. Accent #0741E0. Fonts: Fraunces (titles), Inter Tight (body), Geist Mono (eyebrows).\n- PAGE 1: Header with logo and 'WEEKLY DECISION BRIEF' (Geist Mono). Title 'Northshore Auto Group' (Fraunces 40px). KPI strip (Spend, Leads, CPL, ROAS). 'What happened this week' section with 3 insights. Grouped bar chart (daily leads Mon-Sun) for Google Ads vs Meta.\n- PAGE 2: 'Campaign performance' table with columns: Campaign, Spend, Leads, CPL, Conv. rate, Change. Include rows for Search-New, Search-Brand, PMax, Meta-Trade-in, Meta-Retargeting. Navy totals row. 'Decisions log' table (Date, Decision, Why). 'Decisions for next week' (3 cards). \n- Footer: 'Math, not magic. — Digital Clicks · London, Ontario' and disclaimer.","model":"Cocktail","userPromptId":6,"datetime":"2026-11-30T21:03:05.943Z","output":{"tool":"document_writer_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/353dcb51-c109-4cdf-8d96-c66914c02f6f_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page CLIENT RESULTS HUB for 'Northshore Auto Group' following the Digital Clicks brand. \n- LOGO: http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png (height 28-40px).\n- BRAND: Bg #EDEDED with subtle paper grain (inline SVG feTurbulence 4% opacity). Cards #FFFFFF (12px radius, soft shadow). Headings/Big numbers: #030126. Body: #575757. Accent: #0741E0 (electric blue). Primary button: blue gradient (180deg,#2E5BFF 0%,#0741E0 100%) with right-arrow in dark blue square. Secondary button: white/navy.\n- FONTS: 'Fraunces' (titles), 'Inter Tight' (body), 'Geist Mono' (uppercase eyebrows with laurel sprigs).\n- CONTENT: \n1. Top nav: translucent rounded bar, logo left, links (Overview, Campaigns, Decisions, Reports), 'Book a review call' button right.\n2. Hero: Laurel 'CLIENT RESULTS HUB', Fraunces headline 'Northshore Auto Group. / Every dollar, visible.', subtext about transparency, blue 'Download report' and white 'See decisions' buttons.\n3. KPI Row: Spend $76,900 (+3%), Leads 1,284 (+17%), CPL $59.89 (-12%), Sales 96 (+21%). Each with blue delta pills.\n4. Chart: 'Leads by channel' (8 weeks) using Chart.js. Google Search (#0741E0) vs Meta (#030126). Labels W41-W48.\n5. Decisions Log: Vertical timeline of 4 decisions (Nov 24-28) with reasons/results.\n6. Ownership Strip: 3 cards (Google Ads, Meta BM, GA4) with 'Admin: Northshore' and blue checkmarks.\n7. Footer: Logo, 'Math, not magic.', and disclaimer.","project":"northshore_reporting_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page print-ready WEEKLY DECISION BRIEF (US Letter) for 'Northshore Auto Group' following Digital Clicks brand guidelines.\n- LOGO: http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png.\n- BRAND: Bg #EDEDED, Cards #FFFFFF (12px radius). Headings #030126. Accent #0741E0. Fonts: Fraunces (titles), Inter Tight (body), Geist Mono (eyebrows).\n- PAGE 1: Header with logo and 'WEEKLY DECISION BRIEF' (Geist Mono). Title 'Northshore Auto Group' (Fraunces 40px). KPI strip (Spend, Leads, CPL, ROAS). 'What happened this week' section with 3 insights. Grouped bar chart (daily leads Mon-Sun) for Google Ads vs Meta.\n- PAGE 2: 'Campaign performance' table with columns: Campaign, Spend, Leads, CPL, Conv. rate, Change. Include rows for Search-New, Search-Brand, PMax, Meta-Trade-in, Meta-Retargeting. Navy totals row. 'Decisions log' table (Date, Decision, Why). 'Decisions for next week' (3 cards). \n- Footer: 'Math, not magic. — Digital Clicks · London, Ontario' and disclaimer.","project":"northshore_reporting_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide MONTHLY GROWTH REVIEW (16:9) for 'Northshore Auto Group' in the Digital Clicks brand style.\n- LOGO: http://localhost:3011/local-files/files/1/ea9c882a-ee03-4bf8-94ad-476457cc283d_logo.png.\n- STYLE: Bg #EDEDED, Cards #FFFFFF. Headings #030126 (Fraunces). Body #575757 (Inter Tight). Accent #0741E0.\n- SLIDES:\n1. COVER: Laurel 'MONTHLY GROWTH REVIEW', huge Fraunces title 'November 2026. / Northshore Auto Group.', blue gradient pill 'Engineered, not guessed'.\n2. KPI: 'The month in four numbers' - 4 large cards (Spend, Leads, CPL, Sales) with blue delta pills and notes.\n3. CHART: 'Where the leads came from' - Stacked bar (W45-W48) split Search/PMax/Meta. 3 takeaways on right.\n4. TIMELINE: 'What we changed — and why' - 4 November decisions on white cards with mono date labels.\n5. REALITY CHECK: Problem/Action layout regarding PMax underperformance.\n6. PLAN: 'December plan' - 3 numbered priorities. Close with 'Math, not magic.' and small disclaimer.","project":"northshore_reporting_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":6,"interactionId":26,"_toolMetadata":{"durationMs":17245,"modelVersion":"gemini-3-flash-preview","responseId":"ieQNa6qjL5-euMYPlLe-mQY","promptTokenCount":11405,"candidatesTokenCount":4572,"totalTokenCount":15977,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":15,"type":"documents","project":"northshore_reporting_kit","version":1,"entry":"weekly_decision_brief.html","files":["weekly_decision_brief.html"],"chatId":7,"hasThumbnail":false,"deleted":false,"createdAt":"2026-11-30T21:03:23.318Z","updatedAt":"2026-11-30T21:03:23.318Z"}}
+
+event: end
+data: {}
+

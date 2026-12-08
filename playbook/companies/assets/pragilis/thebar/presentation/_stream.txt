@@ -1,0 +1,309 @@
+data: {"interaction_started":96}
+
+data: "[\n  {"
+
+data: "\n    \"message\": \"Setting up the Pragilis brand styles and fonts\",\n    \"project_name\": \"har"
+
+data: "bourline_change_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Designing the leadership team cover slide\",\n    \"project_name\": \"harbourline"
+
+data: "_change_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \""
+
+data: "code\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {"
+
+data: "\n    \"message\": \"Visualizing the 31% knowledge gap\",\n    \"project_name\": \"harbourline_"
+
+data: "change_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code"
+
+data: "\": \"\",\n    \"edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Building headcount and readiness charts\",\n    \"project_name\": \"harbourline_change_roadmap\",\n    \"version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \""
+
+data: "edits\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \""
+
+data: "Mapping the change timeline from April to November\",\n    \"project_name\": \"harbourline_change_roadmap\",\n    \""
+
+data: "version\": 1,\n    \"file_name\": \"\",\n    \"code\": \"\",\n    \"edits"
+
+data: "\": [],\n    \"final_message\": \"\"\n  },\n  {\n    \"message\": \"Finalizing"
+
+data: " the 6-slide roadmap deck\",\n    \"project_name\": \"harbourline_change_roadmap\",\n    "
+
+data: "\"version\": 1,\n    \"file_name\": \"harbourline_change_roadmap.html\","
+
+data: "\n    \"code\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n  <meta charset=\\\"UTF"
+
+data: "-8\\\">\\n  <meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1"
+
+data: ".0\\\">\\n  <title>Change Roadmap - Harbourline Mutual</title>\\n  <meta name=\\\"description\\\" content=\\\"A "
+
+data: "6-slide change roadmap for Harbourline Mutual Insurance leadership.\\\">\\n  <script src=\\\"https://cdn.tailwindcss"
+
+data: ".com\\\"></script>\\n  <script src=\\\"https://cdn.jsdelivr.net/npm/chart."
+
+data: "js\\\"></script>\\n  <script src=\\\"https://orchestrator-server-cd8au.ond"
+
+data: "igitalocean.app/api/deck/v1/deck.js\\\"></script>\\n  <link"
+
+data: " rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\">\\n  <link rel=\\\"preconnect\\\" href=\\\""
+
+data: "https://fonts.gstatic.com\\\" crossorigin>\\n  <link href=\\\"https://fonts.googleapis.com/"
+
+data: "css2?family=Lora:ital,wght@0,400..700;1,400.."
+
+data: "700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,2"
+
+data: "00..800&display=swap\\\" rel=\\\"stylesheet\\\">\\n  <style>\\n    :root {\\n      --"
+
+data: "pragilis-teal: #335563;\\n      --pragilis-crimson:"
+
+data: " #AB1F2D;\\n      --pragilis-light-teal: #A8C0C"
+
+data: "9;\\n      --pragilis-off-white: #FAFAFA;\\n      --pragilis-white: #FFFFFF"
+
+data: ";\\n    }\\n    body {\\n      font-family: 'Plus Jakarta Sans', sans-serif;\\n      background-color:"
+
+data: " #1a1a1a;\\n      color: var(--pragilis-teal);\\n    }\\n    h1,"
+
+data: " h2, h3 {\\n      font-family: 'Lora', serif;\\n    }\\n    .slide"
+
+data: " {\\n      background-color: var(--pragilis-off-white);\\n      color: var(--pragilis"
+
+data: "-teal);\\n      padding: 60px 80px;\\n      display: flex;\\n      "
+
+data: "flex-direction: column;\\n      position: relative;\\n      overflow: hidden;\\n    }\\n    ."
+
+data: "logo-container {\\n      position: absolute;\\n      top: 40px;\\n      left: 8"
+
+data: "0px;\\n    }\\n    .logo-img {\\n      height: 32px;\\n      "
+
+data: "width: auto;\\n    }\\n    .pill-button {\\n      background-color: var(--prag"
+
+data: "ilis-teal);\\n      color: white;\\n      padding: 12px 32px;\\n      border-radius:"
+
+data: " 9999px;\\n      font-weight: 600;\\n      display: inline-block;\\n"
+
+data: "    }\\n    .footer-line {\\n      position: absolute;\\n      bottom: 20px;\\n      left"
+
+data: ": 80px;\\n      font-size: 20px;\\n      color: #999;\\"
+
+data: "n    }\\n  </style>\\n</head>\\n<body>\\n  <main class=\\\"deck\\\">\\n"
+
+data: "    <!-- SLIDE 1: COVER -->\\n    <section class=\\\"slide flex items-center justify-center text"
+
+data: "-center\\\" id=\\\"slide-1\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\""
+
+data: "http://localhost:3011/local-files/files/1/3210f5dc"
+
+data: "-0926-4cba-b566-90cd69c0f6"
+
+data: "05_logo.png\\\" class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\n      </div>\\"
+
+data: "n      <div class=\\\"max-w-4xl\\\">\\n        <h1 class=\\\"text-8xl"
+
+data: " font-bold mb-8\\\">Change Roadmap</h1>\\n        <p class=\\\"text-4xl text-gray"
+
+data: "-600\\\">Harbourline Mutual &middot; Leadership Team</p>\\n        <div class=\\\"mt-1"
+
+data: "2 w-24 h-1 bg-[#AB1F2D] mx-auto\\\"></div>\\n      </div>\\"
+
+data: "n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\"
+
+data: "n    <!-- SLIDE 2: BIG STAT -->\\n    <section class=\\\"slide flex flex-col justify"
+
+data: "-center\\\" id=\\\"slide-2\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src"
+
+data: "=\\\"http://localhost:3011/local-files/files/1/3210f5"
+
+data: "dc-0926-4cba-b566-90cd69c0f"
+
+data: "605_logo.png\\\" class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\n      </div>"
+
+data: "\\n      <div class=\\\"grid grid-cols-2 gap-12 items-center\\\">\\n        <div>\\n          "
+
+data: "<h2 class=\\\"text-6xl font-bold mb-6 italic\\\">Current Knowledge</h2>\\n          <p class"
+
+data: "=\\\"text-3xl leading-relaxed\\\">\\n            Our recent readiness survey revealed a critical gap in system knowledge across the organization. \\"
+
+data: "n          </p>\\n        </div>\\n        <div class=\\\"flex flex-col items-center\\\">\\n          <span class=\\\""
+
+data: "text-[240px] font-bold text-[#AB1F2D] leading-none\\\">31%</span>"
+
+data: "\\n          <p class=\\\"text-4xl font-semibold tracking-wide uppercase\\\">Knowledge Today</p>\\n        </div>"
+
+data: "\\n      </div>\\n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    "
+
+data: "</section>\\n\\n    <!-- SLIDE 3: HEADCOUNT CHART -->\\n    <section class=\\\"slide\\\""
+
+data: " id=\\\"slide-3\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\"http://"
+
+data: "localhost:3011/local-files/files/1/3210f5dc-0"
+
+data: "926-4cba-b566-90cd69c0f605"
+
+data: "_logo.png\\\" class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\n      </div>\\n      "
+
+data: "<h2 class=\\\"text-5xl font-bold mb-12 mt-12\\\">Who is Affected"
+
+data: "</h2>\\n      <div class=\\\"flex-grow relative\\\">\\n        <canvas id=\\\"headcountChart\\\"></canvas>\\n      "
+
+data: "</div>\\n      <div class=\\\"mt-8\\\">\\n        <p class=\\\"text-2xl\\\">Total staff affected:"
+
+data: " <span class=\\\"font-bold\\\">240 professionals</span> across four key functional groups.</p>\\n      </div>"
+
+data: "\\n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n"
+
+data: "\\n    <!-- SLIDE 4: READINESS COMPARISON -->\\n    <section class=\\\"slide\\\" id"
+
+data: "=\\\"slide-4\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\"http://localhost"
+
+data: ":3011/local-files/files/1/3210f5dc-09"
+
+data: "26-4cba-b566-90cd69c0f605_"
+
+data: "logo.png\\\" class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\n      </div>\\n      <"
+
+data: "h2 class=\\\"text-5xl font-bold mb-12 mt-12\\\">Readiness Assessment</h2>\\n      <div"
+
+data: " class=\\\"flex-grow relative\\\">\\n        <canvas id=\\\"readinessChart\\\"></canvas>\\n      </div>\\"
+
+data: "n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    </section>\\n\\n"
+
+data: "    <!-- SLIDE 5: TIMELINE -->\\n    <section class=\\\"slide\\\" id=\\\"slide-5"
+
+data: "\\\">\\n      <div class=\\\"logo-container\\\">\\n        <img src=\\\"http://localhost:301"
+
+data: "1/local-files/files/1/3210f5dc-0926-4"
+
+data: "cba-b566-90cd69c0f605_logo.png\\\""
+
+data: " class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\n      </div>\\n      <h2 class=\\\""
+
+data: "text-5xl font-bold mb-12 mt-12\\\">The Path to Go-Live</h2>\\"
+
+data: "n      <div class=\\\"grid grid-cols-1 gap-4\\\">\\n        <div class=\\\"flex items"
+
+data: "-center gap-8 border-l-4 border-[#335563] pl-8 py-2"
+
+data: "\\\">\\n          <span class=\\\"text-3xl font-bold w-32\\\">APRIL</span>\\n          <span class=\\\""
+
+data: "text-3xl\\\">Leadership Alignment</span>\\n        </div>\\n        <div class=\\\"flex items-center gap"
+
+data: "-8 border-l-4 border-[#335563] pl-8 py-2\\\">\\n          <span"
+
+data: " class=\\\"text-3xl font-bold w-32\\\">MAY</span>\\n          <span class=\\\"text"
+
+data: "-3xl\\\">Stakeholder Interviews</span>\\n        </div>\\n        <div class=\\\"flex items-center gap"
+
+data: "-8 border-l-4 border-[#335563] pl-8 py-2\\\">\\n"
+
+data: "          <span class=\\\"text-3xl font-bold w-32\\\">JUNE</span>\\n          <span"
+
+data: " class=\\\"text-3xl\\\">Communications Launch</span>\\n        </div>\\n        <div class=\\\"flex items-"
+
+data: "center gap-8 border-l-4 border-[#AB1F2D] pl-8 py-2 bg"
+
+data: "-red-50\\\">\\n          <span class=\\\"text-3xl font-bold w-32\\\">JUL-"
+
+data: "AUG</span>\\n          <span class=\\\"text-3xl\\\">12 Role-based Training Sessions</span>\\n        "
+
+data: "</div>\\n        <div class=\\\"flex items-center gap-8 border-l-4 border-[#33"
+
+data: "5563] pl-8 py-2\\\">\\n          <span class=\\\"text-3xl font-"
+
+data: "bold w-32\\\">SEP 7</span>\\n          <span class=\\\"text-3xl font-bold text"
+
+data: "-[#335563]\\\">GO-LIVE & FLOOR SUPPORT</span>\\n        </div>\\n        <"
+
+data: "div class=\\\"flex items-center gap-8 border-l-4 border-[#A8C0C9]"
+
+data: " pl-8 py-2\\\">\\n          <span class=\\\"text-3xl font-bold w-32"
+
+data: "\\\">NOV</span>\\n          <span class=\\\"text-3xl\\\">Post-Implementation Review</span>\\n        </div>"
+
+data: "\\n      </div>\\n      <div class=\\\"footer-line\\\">Sample prepared with fictional data</div>\\n    "
+
+data: "</section>\\n\\n    <!-- SLIDE 6: CLOSING -->\\n    <section class=\\\"slide"
+
+data: " flex items-center justify-center text-center\\\" id=\\\"slide-6\\\">\\n      <div class=\\\"logo-container\\\">\\n        "
+
+data: "<img src=\\\"http://localhost:3011/local-files/files/1/321"
+
+data: "0f5dc-0926-4cba-b566-90cd69"
+
+data: "c0f605_logo.png\\\" class=\\\"logo-img\\\" alt=\\\"Pragilis Logo\\\">\\"
+
+data: "n      </div>\\n      <div class=\\\"max-w-5xl\\\">\\n        <h2 class=\\\"text-7"
+
+data: "xl font-bold mb-12 leading-tight\\\">Enable and lead change throughout your organization</h2>\\n        <div class=\\\"mt-"
+
+data: "12\\\">\\n          <div class=\\\"pill-button text-3xl px-12 py-6\\\">Ready"
+
+data: " your people for change</div>\\n        </div>\\n      </div>\\n      <div class=\\\"footer-line\\\">"
+
+data: "Sample prepared with fictional data</div>\\n    </section>\\n  </main>\\n\\n  <script>\\"
+
+data: "n    function initCharts() {\\n      if (typeof Chart === 'undefined') {\\n        setTimeout(initCharts"
+
+data: ", 100);\\n        return;\\n      }\\n\\n      Chart.defaults.font.size = 2"
+
+data: "4;\\n      Chart.defaults.font.family = \\\"'Plus Jakarta Sans', sans-serif\\\";\\n"
+
+data: "      Chart.defaults.color = '#335563';\\n\\n      // Headcount Chart"
+
+data: "\\n      new Chart(document.getElementById('headcountChart'), {\\n        type: 'bar',\\n        data: {\\n"
+
+data: "          labels: ['Claims', 'Call Centre', 'Underwriting', 'Finance'],\\n          datasets: [{\\n"
+
+data: "            label: 'Headcount',\\n            data: [110, 70, 40,"
+
+data: " 20],\\n            backgroundColor: '#335563',\\n            borderRadius: 8\\n          }]\\n        },\\"
+
+data: "n        options: {\\n          indexAxis: 'y',\\n          responsive: true,\\n          maintainAspectRatio:"
+
+data: " false,\\n          plugins: {\\n            legend: { display: false }\\n          },\\n          scales: {\\n"
+
+data: "            x: { grid: { display: false }, border: { display: false } },\\n            y: {"
+
+data: " grid: { display: false }, border: { display: false } }\\n          }\\n        }\\n      });"
+
+data: "\\n\\n      // Readiness Chart\\n      new Chart(document.getElementById('readinessChart'), {\\n"
+
+data: "        type: 'bar',\\n        data: {\\n          labels: ['Awareness', 'Desire', '"
+
+data: "Knowledge'],\\n          datasets: [\\n            {\\n              label: 'Current %',\\n              data: ["
+
+data: "58, 44, 31],\\n              backgroundColor: '#335563',\\n"
+
+data: "              borderRadius: 8\\n            },\\n            {\\n              label: 'Target %',\\n              data: ["
+
+data: "85, 85, 85],\\n              backgroundColor: '#A8C0C9',\\n              borderRadius: 8"
+
+data: "\\n            }\\n          ]\\n        },\\n        options: {\\n          responsive: true,\\n          maintain"
+
+data: "AspectRatio: false,\\n          plugins: {\\n            legend: { position: 'top' }\\n          },\\n"
+
+data: "          scales: {\\n            y: {\\n              beginAtZero: true,\\n              max: 100,\\n              ticks"
+
+data: ": { callback: value => value + '%' }\\n            }\\n          }\\n        }\\n      });\\n    }\\n"
+
+data: "\\n    initCharts();\\n  </script>\\n</body>\\n</html>\",\n    \"edits\": [],\n    \""
+
+data: "final_message\": \"\"\n  },\n  {\n    \"message\": \"Final check completed\",\n    \"project_"
+
+data: "name\": \"harbourline_change_roadmap\",\n    \"version\": 1,\n    \"file_"
+
+data: "name\": \"\",\n    \"code\": \"\",\n    \"edits\": [],\n    \"final_message\": \""
+
+data: "I've built the 6-slide 'Change Roadmap' leadership presentation for Harbourline Mutual Insurance. It follows the Pragilis Solutions"
+
+: ping
+
+data: " brand guide, including the Lora/Plus Jakarta fonts, teal-slate and crimson palette, and custom Chart.js visualizations"
+
+data: " for headcount and readiness data. Each slide includes the required logo and fictional data disclaimer.\"\n  }\n]"
+
+data: {"stop_reason":"end_of_stream","message":{"type":"AI","chatId":"25","prompt":"Create a 6-slide 'Change Roadmap' presentation for Harbourline Mutual Insurance. \n- Brand: #FAFAFA background, #335563 headings, Lora/Plus Jakarta Sans fonts. Logo (http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png) on every slide. \n- Slide 1: Cover - 'Change Roadmap', 'Harbourline Mutual · Leadership team'. \n- Slide 2: Large '31%' stat for current knowledge. \n- Slide 3: Bar chart of headcount by group (Claims 110, Call centre 70, Underwriting 40, Finance 20). \n- Slide 4: Readiness Comparison Chart (Awareness, Desire, Knowledge vs 85% Target). \n- Slide 5: Project Timeline (April to November). \n- Slide 6: 'Enable and lead change throughout your organization'.","model":"Cocktail","userPromptId":24,"datetime":"2026-12-02T19:47:05.740Z","output":{"tool":"presentation_maker_tool"},"context":{"browserContext":[],"uploadedFilesUrls":[],"otherToolContext":[],"localFilesPaths":[],"screenShots":[],"currentToolContext":"","userUploadedFiles":[{"name":"logo.png","mimetype":"image/png","url":"http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png"},{"name":"homepage.jpg","mimetype":"image/jpeg","url":"http://localhost:3011/local-files/files/1/bcbd3f72-5465-48cc-86df-6a9550df956a_homepage.jpg"}],"executionPlan":{"TYPE":"SEQUENTIAL","EXECUTION":[{"TYPE":"PARALLEL","TOOLS":[{"name":"website_builder","prompt":"Create a one-page Change Hub website for 'Harbourline Mutual Insurance' in the Pragilis Solutions brand. \n- Brand: Background #FAFAFA, Headings #335563, Accents #AB1F2D. Fonts: Lora (headings) and Plus Jakarta Sans (body). \n- Logo: Use 'http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png' (32px tall). \n- Header: Logo, Nav (Why, Timeline, Training, Questions), Pill button 'Ask a question'. \n- Hero: 'Ready your people for change' with go-live date 7 September 2027. \n- Sections: Headcount cards (Claims 110, Call centre 70, Underwriting 40, Finance 20). A visual timeline (April: Alignment, May: Interviews, June: Comms, July-Aug: Training, Sept: Go-live, Nov: Review). \n- Footer: 'Sample prepared with fictional data'.","project":"harbourline_mutual_change_kit","stream":true,"run_on_server":false},{"name":"document_writer_tool","prompt":"Create a 2-page US Letter Change Impact Assessment for 'Harbourline Mutual Insurance' in the Pragilis brand. \n- Style: Page 1 has logo (http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png) top-left, 'CHANGE IMPACT ASSESSMENT' top-right. \n- Content Page 1: Summary of key numbers (240 staff, 4 groups, 12 sessions). Bar chart of Impact Level (Claims 4.6, Call centre 3.8, Underwriting 2.7, Finance 1.9) using Chart.js or SVG in colors #335563 and #AB1F2D. \n- Content Page 2: Readiness table comparing today (Awareness 58%, Desire 44%, Knowledge 31%) vs 85% target. Risk section: peak season training, role changes, manager involvement. \n- Footer: 'Sample prepared with fictional data'.","project":"harbourline_mutual_change_kit","stream":true,"run_on_server":false},{"name":"presentation_maker_tool","prompt":"Create a 6-slide 'Change Roadmap' presentation for Harbourline Mutual Insurance. \n- Brand: #FAFAFA background, #335563 headings, Lora/Plus Jakarta Sans fonts. Logo (http://localhost:3011/local-files/files/1/3210f5dc-0926-4cba-b566-90cd69c0f605_logo.png) on every slide. \n- Slide 1: Cover - 'Change Roadmap', 'Harbourline Mutual · Leadership team'. \n- Slide 2: Large '31%' stat for current knowledge. \n- Slide 3: Bar chart of headcount by group (Claims 110, Call centre 70, Underwriting 40, Finance 20). \n- Slide 4: Readiness Comparison Chart (Awareness, Desire, Knowledge vs 85% Target). \n- Slide 5: Project Timeline (April to November). \n- Slide 6: 'Enable and lead change throughout your organization'.","project":"harbourline_mutual_change_kit","stream":true,"run_on_server":false}]}]}},"token":"e023f7e9-2184-42a4-acc0-f548963ae0a1","canBrowse":false,"canExport":true,"accountId":1,"_deviceId":1,"_timeZone":null,"_org":null,"extraTools":[],"promptId":24,"interactionId":96,"_toolMetadata":{"durationMs":15215,"modelVersion":"gemini-3-flash-preview","responseId":"uHUQa66QJ4bk5NoP4-DHmQE","promptTokenCount":7688,"candidatesTokenCount":3822,"totalTokenCount":11510,"thoughtsTokenCount":null,"cachedTokenCount":null,"searchQueryCount":null}}}
+
+data: {"creation":{"id":70,"type":"presentations","project":"harbourline_mutual_change_kit","version":1,"entry":"harbourline_change_roadmap.html","files":["harbourline_change_roadmap.html"],"chatId":25,"hasThumbnail":false,"deleted":false,"createdAt":"2026-12-02T19:47:21.039Z","updatedAt":"2026-12-02T19:47:21.039Z"}}
+
+event: end
+data: {}
+

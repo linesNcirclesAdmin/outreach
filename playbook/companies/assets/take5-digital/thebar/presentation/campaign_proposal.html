@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northline Fitness Campaign Proposal</title>
+  <meta name="description" content="Full-funnel campaign proposal for Northline Fitness Q1 2027 by Take5 Digital.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://orchestrator-server-cd8au.ondigitalocean.app/api/deck/v1/deck.js"></script>
+  <style>
+    :root {
+      --bg-dark: #0C0C0C;
+      --bg-black: #000000;
+      --cta-yellow: #F9ED32;
+      --primary-blue: #0095DA;
+      --muted: #A3A3A3;
+      --hairline: rgba(255,255,255,0.12);
+    }
+    body { font-family: 'Montserrat', sans-serif; background: var(--bg-black); color: white; }
+    .slide { position: relative; overflow: hidden; background: var(--bg-dark); }
+    .logo-header { position: absolute; top: 40px; left: 60px; height: 35px; z-index: 10; }
+    .cinematic-frame { aspect-ratio: 2.39 / 1; background: linear-gradient(135deg, #0A2A3F 0%, #000000 100%); position: relative; border: 1px solid var(--hairline); }
+    .glow-amber { position: absolute; width: 40%; height: 40%; background: radial-gradient(circle, rgba(245, 158, 11, 0.2) 0%, transparent 70%); bottom: -10%; right: -10%; }
+    .footer-note { position: absolute; bottom: 30px; left: 60px; color: var(--muted); font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; }
+    .sample-tag { position: absolute; bottom: 30px; right: 60px; color: var(--muted); font-size: 20px; }
+    .letterbox { position: relative; overflow: hidden; background: #000; border: 1px solid var(--hairline); }
+    .funnel-layer { clip-path: polygon(0% 0%, 100% 0%, 80% 100%, 20% 100%); }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide flex flex-col justify-center items-center p-24" id="slide-1">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <div class="cinematic-frame w-full max-w-5xl flex flex-col justify-center items-center shadow-2xl relative overflow-hidden">
+        <div class="glow-amber"></div>
+        <h1 class="text-9xl font-extrabold mb-4 relative z-10">Make Time.</h1>
+        <div class="h-2 w-48 bg-[#F9ED32] mb-8"></div>
+        <p class="text-3xl tracking-wide uppercase font-semibold text-white/80">Q1 2027 full-funnel campaign &middot; Northline Fitness</p>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: LAST TIME -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-2">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <h2 class="text-6xl font-bold mb-20">Last time, it worked.</h2>
+      <div class="grid grid-cols-4 gap-12">
+        <div class="border-l border-white/10 pl-8">
+          <div class="text-7xl font-bold text-[#F9ED32] mb-2">2.4M</div>
+          <div class="text-2xl font-semibold uppercase tracking-widest text-[#A3A3A3]">VIDEO VIEWS</div>
+        </div>
+        <div class="border-l border-white/10 pl-8">
+          <div class="text-7xl font-bold text-[#F9ED32] mb-2">61%</div>
+          <div class="text-2xl font-semibold uppercase tracking-widest text-[#A3A3A3]">VIEW-THROUGH</div>
+        </div>
+        <div class="border-l border-white/10 pl-8">
+          <div class="text-7xl font-bold text-[#F9ED32] mb-2">9,840</div>
+          <div class="text-2xl font-semibold uppercase tracking-widest text-[#A3A3A3]">SIGN-UPS</div>
+        </div>
+        <div class="border-l border-white/10 pl-8">
+          <div class="text-7xl font-bold text-[#F9ED32] mb-2">5.1x</div>
+          <div class="text-2xl font-semibold uppercase tracking-widest text-[#A3A3A3]">ROAS</div>
+        </div>
+      </div>
+      <div class="sample-tag">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 3: FUNNEL -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-3">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <h2 class="text-6xl font-bold mb-12 text-center">We run the whole funnel.</h2>
+      <div class="flex flex-col items-center space-y-2 w-full max-w-4xl mx-auto">
+        <div class="funnel-layer bg-[#0095DA] w-[100%] h-32 flex justify-between items-center px-16">
+          <span class="text-3xl font-bold uppercase tracking-wider">Awareness (45%)</span>
+          <span class="text-3xl font-bold">CAD 108,000</span>
+          <span class="text-xl font-semibold uppercase tracking-widest text-white/70">YT / CTV</span>
+        </div>
+        <div class="funnel-layer bg-[#F9ED32] w-[80%] h-32 flex justify-between items-center px-16">
+          <span class="text-3xl font-bold uppercase tracking-wider text-black">Consideration (35%)</span>
+          <span class="text-3xl font-bold text-black">CAD 84,000</span>
+          <span class="text-xl font-semibold uppercase tracking-widest text-black/70">META / REELS</span>
+        </div>
+        <div class="funnel-layer bg-white w-[60%] h-32 flex justify-between items-center px-16">
+          <span class="text-3xl font-bold uppercase tracking-wider text-black">Conversion (20%)</span>
+          <span class="text-3xl font-bold text-black">CAD 48,000</span>
+          <span class="text-xl font-semibold uppercase tracking-widest text-black/70">SEARCH / RETARGETING</span>
+        </div>
+      </div>
+      <div class="sample-tag">Sample prepared with fictional data</div>
+    </section>
+
+    <!-- SLIDE 4: CREATIVE -->
+    <section class="slide p-24" id="slide-4">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <h2 class="text-5xl font-bold mb-12 mt-12">The Creative</h2>
+      <div class="grid grid-cols-3 gap-8">
+        <div class="space-y-4">
+          <div class="letterbox aspect-[2.39/1] bg-gradient-to-br from-blue-900 to-black flex items-center justify-center relative">
+             <span class="absolute top-4 left-4 font-mono text-xl opacity-60">00:05</span>
+             <svg width="40" height="40" viewBox="0 0 24 24"><path fill="white" d="M8 5.14v14l11-7l-11-7Z"/></svg>
+          </div>
+          <p class="text-2xl font-semibold">Stealing a moment at 5:30 am.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="letterbox aspect-[2.39/1] bg-gradient-to-br from-indigo-900 to-black flex items-center justify-center relative">
+             <span class="absolute top-4 left-4 font-mono text-xl opacity-60">00:15</span>
+             <svg width="40" height="40" viewBox="0 0 24 24"><path fill="white" d="M8 5.14v14l11-7l-11-7Z"/></svg>
+          </div>
+          <p class="text-2xl font-semibold">Quick stretch between meetings.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="letterbox aspect-[2.39/1] bg-gradient-to-br from-amber-900/40 to-black flex items-center justify-center relative">
+             <span class="absolute top-4 left-4 font-mono text-xl opacity-60">00:27</span>
+             <div class="text-3xl font-bold">MAKE TIME.</div>
+          </div>
+          <p class="text-2xl font-semibold">Final call to action & location map.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: TIMELINE -->
+    <section class="slide p-24 flex flex-col justify-center" id="slide-5">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <h2 class="text-5xl font-bold mb-12">Targets & Timeline</h2>
+      
+      <!-- Timeline -->
+      <div class="relative w-full h-24 bg-white/5 mb-20 flex items-center border border-white/10 rounded-lg">
+        <div class="h-full bg-[#0095DA]/20 w-1/4 flex items-center px-6 border-r border-white/10">
+          <span class="text-2xl font-bold uppercase tracking-widest">W 1-2: Launch</span>
+        </div>
+        <div class="h-full bg-[#F9ED32]/20 w-1/2 flex items-center px-6 border-r border-white/10">
+          <span class="text-2xl font-bold uppercase tracking-widest">W 3-6: Scale</span>
+        </div>
+        <div class="h-full bg-white/20 w-1/4 flex items-center px-6">
+          <span class="text-2xl font-bold uppercase tracking-widest">W 7-8: Convert</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-12">
+        <div class="bg-white/5 p-10 rounded-lg border border-white/10">
+          <div class="text-6xl font-bold text-[#F9ED32] mb-2">3.0M</div>
+          <div class="text-xl font-semibold uppercase tracking-widest">TARGET VIEWS</div>
+        </div>
+        <div class="bg-white/5 p-10 rounded-lg border border-white/10">
+          <div class="text-6xl font-bold text-[#F9ED32] mb-2">11,500</div>
+          <div class="text-xl font-semibold uppercase tracking-widest">NEW SIGN-UPS</div>
+        </div>
+        <div class="bg-white/5 p-10 rounded-lg border border-white/10">
+          <div class="text-6xl font-bold text-[#F9ED32] mb-2">&le; $21</div>
+          <div class="text-xl font-semibold uppercase tracking-widest">COST PER SIGN-UP</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: CLOSING -->
+    <section class="slide flex flex-col justify-center p-24 bg-black" id="slide-6">
+      <img src="http://localhost:3011/local-files/files/1/9572f3a0-44f7-4395-8ebe-8ed89f2e0b3e_logo.png" class="logo-header" alt="Take5 Digital">
+      <div class="max-w-4xl">
+        <h2 class="text-7xl font-bold leading-tight mb-8">
+          Creative that performs. <br>
+          Production that stands out.
+        </h2>
+        <p class="text-5xl font-bold text-[#F9ED32]">Let's make January count.</p>
+      </div>
+      <div class="footer-note">TAKE5 DIGITAL &middot; LONDON, ONTARIO &middot; CAMPAIGN PROPOSAL</div>
+      <div class="sample-tag">Sample prepared with fictional data</div>
+    </section>
+  </main>
+</body>
+</html>

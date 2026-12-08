@@ -1,0 +1,188 @@
+{
+  "company_slug": "strategy-inn",
+  "extracted_at": "2026-12-01T14:47:21.748Z",
+  "url": "https://strategyinn.com (bot-protected; design from Wayback 2026-10-23)",
+  "title": "Digital Marketing Agency - Expert Solutions | Strategyinn.com",
+  "site_name": "Strategy Inn Marketing Agency",
+  "description": "Unlock your business potential with our expert digital marketing agency. Elevate your online presence and drive growth. Contact us today!",
+  "logo": {
+    "file": "logo.png",
+    "png": "logo_render.png",
+    "onsite": "logo_wordmark.png",
+    "on_dark_background": false,
+    "kind": "img",
+    "text": "Strategy Inn",
+    "source": "https://web.archive.org/web/20261023124311im_/https://strategyinn.com/wp-content/uploads/2024/03/52495fae-7103-4677-87cf-22f27b1b366c-removebg-preview.png"
+  },
+  "og_image": "https://strategyinn.com/wp-content/uploads/2024/03/cropped-52495fae-7103-4677-87cf-22f27b1b366c-removebg-preview.png",
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://strategyinn.com/wp-content/uploads/2024/03/52495fae-7103-4677-87cf-22f27b1b366c-removebg-preview-150x150.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://strategyinn.com/wp-content/uploads/2024/03/52495fae-7103-4677-87cf-22f27b1b366c-removebg-preview.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "",
+      "href": "https://strategyinn.com/wp-content/uploads/2024/03/52495fae-7103-4677-87cf-22f27b1b366c-removebg-preview.png"
+    }
+  ],
+  "palette": {
+    "background": "#FFFFFF",
+    "text": "#333333",
+    "heading": "#ffffff",
+    "primary": "#0783ff",
+    "secondary": "#cc3366",
+    "button": "#0783ff",
+    "link": "#0783ff",
+    "darkSurface": "#000000",
+    "allAccents": [
+      "#0783ff",
+      "#cc3366"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Poppins",
+    "stacks": {
+      "body": "Poppins, sans-serif",
+      "loaded": [
+        "Happy Icons",
+        "Poppins",
+        "Titillium Web",
+        "xpro-icons"
+      ],
+      "h1": null,
+      "h2": "Poppins, sans-serif",
+      "nav": "\"Titillium Web\", sans-serif",
+      "button": null
+    },
+    "sources": [
+      "https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CTitillium+Web:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap&ver=7.1.3"
+    ]
+  },
+  "button_radius": "3px",
+  "copy": {
+    "h1": [],
+    "h2": [
+      "Lets Talk Marketing",
+      "Services We can help you !",
+      "Introduction To Best Digital Marketing Agency!",
+      "Projects",
+      "Team Members",
+      "Clients",
+      "Get Free Quote",
+      "Blog & News From Us!"
+    ],
+    "nav": [
+      "Home",
+      "About",
+      "Services",
+      "Blog",
+      "Contact"
+    ],
+    "buttons": [
+      "Chat Now",
+      "Send us a DM",
+      "Company Profile",
+      "LEARN MORE",
+      "MAKE APPOINTMENT",
+      "Read more",
+      "Submit Message",
+      "SIGN UP !"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 5898,
+      "roles": [
+        "text",
+        "link",
+        "heading",
+        "border",
+        "page"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 2836,
+      "roles": [
+        "background",
+        "link",
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#333333",
+      "weight": 2518,
+      "roles": [
+        "text",
+        "background"
+      ]
+    },
+    {
+      "hex": "#0783ff",
+      "weight": 1955,
+      "roles": [
+        "link",
+        "background",
+        "button",
+        "border"
+      ]
+    },
+    {
+      "hex": "#fffffe",
+      "weight": 411,
+      "roles": [
+        "background",
+        "button"
+      ]
+    },
+    {
+      "hex": "#131313",
+      "weight": 271,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#292929",
+      "weight": 271,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#cc3366",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#69727d",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#929292",
+      "weight": 21,
+      "roles": [
+        "text"
+      ]
+    }
+  ],
+  "logo_checked": true,
+  "display_name": "Strategy Inn",
+  "grid_slides": "1,3,4"
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Granite Peak Software | Mine Planning Redefined</title>
+    <meta name="description" content="Plan your mine in days, not weeks. Digital enablement for mine operations leaders.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            color: #4B4B55;
+            background-color: #F6F5FA;
+        }
+        .bg-purple-gradient {
+            background: linear-gradient(135deg, #2A0F6B 0%, #6B29D6 100%);
+        }
+        .glass-cube {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            transform: rotate(-12deg) skew(12deg);
+        }
+        .pace-white-tab {
+            background: white;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            padding: 8px 24px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            position: absolute;
+            top: 0;
+            left: 5%;
+            z-index: 50;
+        }
+        .btn-violet {
+            background-color: #6B29D6;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-violet:hover {
+            background-color: #5521ab;
+        }
+        .btn-outline-white {
+            border: 2px solid white;
+            color: white;
+            background: transparent;
+            transition: all 0.3s ease;
+        }
+        .btn-outline-white:hover {
+            background: white;
+            color: #2A0F6B;
+        }
+        .italic-emphasis {
+            font-style: italic;
+            font-weight: 700;
+        }
+        .text-lavender {
+            color: #D7C8F9;
+        }
+        .text-charcoal {
+            color: #2B2B2B;
+        }
+        .text-violet {
+            color: #6B29D6;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <nav class="relative bg-[#2A0F6B] w-full z-40">
+        <div class="pace-white-tab">
+            <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" alt="Pace Creative Logo" class="h-10 w-auto">
+        </div>
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-12 ml-64">
+                <span class="text-white font-bold text-xl tracking-tight uppercase">GRANITE PEAK</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-white text-sm font-semibold uppercase tracking-wider hover:text-lavender transition-colors">Product</a>
+                <a href="#" class="text-white text-sm font-semibold uppercase tracking-wider hover:text-lavender transition-colors">Results</a>
+                <a href="#" class="text-white text-sm font-semibold uppercase tracking-wider hover:text-lavender transition-colors">Customers</a>
+                <a href="#" class="text-white text-sm font-semibold uppercase tracking-wider hover:text-lavender transition-colors">Resources</a>
+                <button class="btn-outline-white px-6 py-2.5 rounded-sm text-xs font-semibold tracking-widest uppercase">
+                    BOOK A DEMO
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-purple-gradient text-white pt-32 pb-48 overflow-hidden">
+        <!-- Glass Cubes Background Decorations -->
+        <div class="absolute top-20 right-[-5%] w-64 h-64 glass-cube opacity-40"></div>
+        <div class="absolute bottom-20 right-[10%] w-48 h-48 glass-cube opacity-20"></div>
+        <div class="absolute top-40 right-[15%] w-32 h-32 glass-cube opacity-30"></div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="z-10">
+                <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                    Plan your mine in <span class="italic-emphasis text-lavender">days</span>, not weeks.
+                </h1>
+                <p class="text-xl text-lavender/90 mb-10 max-w-lg">
+                    For operations leaders who are tired of 10-day planning cycles.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-white text-violet font-semibold uppercase tracking-wider px-8 py-4 rounded-sm text-sm hover:bg-lavender transition-all">
+                        SEE THE 3-DAY PLAN
+                    </button>
+                    <button class="btn-outline-white px-8 py-4 rounded-sm text-sm font-semibold uppercase tracking-wider">
+                        BOOK A DEMO
+                    </button>
+                </div>
+            </div>
+            <div class="relative z-10">
+                <div class="bg-white p-8 rounded-2xl card-shadow transform rotate-1">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-charcoal font-bold text-lg">Granite Peak Planner</h3>
+                        <span class="bg-violet/10 text-violet px-3 py-1 rounded text-xs font-bold">LIVE VIEW</span>
+                    </div>
+                    
+                    <!-- SVG Mine Plan Mockup -->
+                    <div class="w-full bg-slate-50 rounded-lg p-4 mb-6">
+                        <svg viewBox="0 0 400 240" class="w-full h-auto">
+                            <!-- Contour Lines -->
+                            <path d="M20 180 Q 100 150, 200 180 T 380 180" fill="none" stroke="#6B29D6" stroke-width="1" opacity="0.2" />
+                            <path d="M20 160 Q 100 130, 200 160 T 380 160" fill="none" stroke="#6B29D6" stroke-width="1" opacity="0.3" />
+                            <path d="M20 140 Q 100 110, 200 140 T 380 140" fill="none" stroke="#6B29D6" stroke-width="2" opacity="0.4" />
+                            <path d="M50 100 Q 150 70, 250 100 T 350 100" fill="none" stroke="#6B29D6" stroke-width="1" opacity="0.2" />
+                            
+                            <!-- Pit Visual -->
+                            <ellipse cx="200" cy="120" rx="120" ry="60" fill="none" stroke="#248284" stroke-width="2" />
+                            <ellipse cx="200" cy="120" rx="90" ry="45" fill="none" stroke="#248284" stroke-width="1.5" stroke-dasharray="4" />
+                            <ellipse cx="200" cy="120" rx="60" ry="30" fill="none" stroke="#248284" stroke-width="1" />
+                            
+                            <!-- Blocks -->
+                            <rect x="180" y="110" width="40" height="20" fill="#6B29D6" fill-opacity="0.6" rx="2" />
+                            <text x="185" y="125" fill="white" font-size="10" font-family="Outfit">Active</text>
+                        </svg>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 border-t border-slate-100 pt-6">
+                        <div>
+                            <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Cycle Time</p>
+                            <p class="text-xl font-bold text-charcoal">10 <span class="text-violet">→</span> 3 <span class="text-xs font-normal text-slate-500">days</span></p>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Plan Accuracy</p>
+                            <p class="text-xl font-bold text-charcoal">92%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="relative -mt-24 pb-24 z-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12 text-center">
+                <h2 class="text-3xl font-bold text-charcoal">
+                    Proven at <span class="italic-emphasis text-violet">Northern Ridge Mining</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-xl card-shadow border-b-4 border-violet">
+                    <p class="text-4xl font-bold text-violet mb-2">10 → 3</p>
+                    <p class="text-sm font-semibold text-charcoal uppercase tracking-wider">Planning days cut</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl card-shadow border-b-4 border-teal-500">
+                    <p class="text-4xl font-bold text-violet mb-2">−14%</p>
+                    <p class="text-sm font-semibold text-charcoal uppercase tracking-wider">Unplanned idle time</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl card-shadow border-b-4 border-violet">
+                    <p class="text-4xl font-bold text-violet mb-2">92%</p>
+                    <p class="text-sm font-semibold text-charcoal uppercase tracking-wider">Plan accuracy</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl card-shadow border-b-4 border-teal-500">
+                    <p class="text-4xl font-bold text-violet mb-2">7 mo.</p>
+                    <p class="text-sm font-semibold text-charcoal uppercase tracking-wider">Full ROI payback</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audience Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-16">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl font-bold text-charcoal leading-tight">
+                        Built for your <span class="italic-emphasis text-violet">entire</span> team.
+                    </h2>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <button class="btn-violet px-8 py-4 rounded-sm text-sm font-semibold uppercase tracking-wider">
+                        SEE ALL FEATURES
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-10 bg-[#F6F5FA] rounded-2xl group hover:bg-violet transition-all duration-500">
+                    <div class="w-12 h-12 bg-violet/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20">
+                        <img src="https://api.iconify.design/heroicons:user-group.svg" class="w-6 h-6 group-hover:invert" />
+                    </div>
+                    <h4 class="text-xl font-bold text-charcoal mb-4 group-hover:text-white">Mine Planners</h4>
+                    <p class="text-slate-500 leading-relaxed group-hover:text-lavender">Automate data ingestion and generate optimized weekly plans in hours.</p>
+                </div>
+                <div class="p-10 bg-[#F6F5FA] rounded-2xl group hover:bg-violet transition-all duration-500">
+                    <div class="w-12 h-12 bg-violet/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20">
+                        <img src="https://api.iconify.design/heroicons:presentation-chart-bar.svg" class="w-6 h-6 group-hover:invert" />
+                    </div>
+                    <h4 class="text-xl font-bold text-charcoal mb-4 group-hover:text-white">Operations Managers</h4>
+                    <p class="text-slate-500 leading-relaxed group-hover:text-lavender">Reduce truck idle time and align haulage cycles with real-time survey data.</p>
+                </div>
+                <div class="p-10 bg-[#F6F5FA] rounded-2xl group hover:bg-violet transition-all duration-500">
+                    <div class="w-12 h-12 bg-violet/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20">
+                        <img src="https://api.iconify.design/heroicons:currency-dollar.svg" class="w-6 h-6 group-hover:invert" />
+                    </div>
+                    <h4 class="text-xl font-bold text-charcoal mb-4 group-hover:text-white">Finance & Execs</h4>
+                    <p class="text-slate-500 leading-relaxed group-hover:text-lavender">Increase predictable yield and realize software ROI in under one fiscal year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Bottom Section -->
+    <section class="py-24 bg-[#2A0F6B] text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-1/2 h-full glass-cube opacity-10 translate-x-1/2"></div>
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">
+                Ready to start your <span class="italic-emphasis text-lavender">digital enablement</span> journey?
+            </h2>
+            <p class="text-xl text-lavender/80 mb-12">
+                Join the top mining companies moving away from manual spreadsheet planning.
+            </p>
+            <button class="bg-white text-violet font-bold uppercase tracking-widest px-12 py-5 rounded-sm hover:bg-lavender transition-all">
+                REQUEST A 3-DAY PLAN AUDIT
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-6 mb-6 md:mb-0">
+                <p class="text-sm text-slate-400 font-medium">Digital enablement by Pace Creative</p>
+                <img src="http://localhost:3011/local-files/files/1/a3d73471-a6e1-43ef-8ad5-c945c2f8a5e6_logo.png" alt="Pace Creative Logo" class="h-8 w-auto">
+            </div>
+            <div class="text-center md:text-right">
+                <p class="text-xs text-slate-300">Sample prepared with fictional data • &copy; 2026 Granite Peak Software</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

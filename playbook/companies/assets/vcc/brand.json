@@ -1,0 +1,191 @@
+{
+  "company_slug": "vcc",
+  "extracted_at": "2026-12-02T20:27:30.550Z",
+  "url": "https://www.vcc.ca/",
+  "title": "Vancouver Community College (VCC) | Programs, Courses & Admissions",
+  "site_name": "Vancouver Community College",
+  "description": "Explore 150+ career-focused programs at Vancouver Community College in downtown Vancouver. Info sessions, academic advising and admissions support to help you apply.",
+  "logo": {
+    "file": "logo.svg",
+    "png": "logo_render.png",
+    "onsite": "logo_onsite.png",
+    "on_dark_background": false,
+    "kind": "svg",
+    "text": "",
+    "source": "inline svg"
+  },
+  "og_image": "https://www.vcc.ca/wp-content/uploads/2026/04/homepage-hero-student-selfie-lounge-1920x1280-1.jpg",
+  "icons": [
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://www.vcc.ca/wp-content/themes/vcc.ca/assets/favicon/apple-touch-icon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "16x16",
+      "href": "https://www.vcc.ca/wp-content/themes/vcc.ca/assets/favicon/favicon-16x16.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "",
+      "href": "https://www.vcc.ca/wp-content/themes/vcc.ca/assets/favicon/favicon.svg"
+    },
+    {
+      "rel": "shortcut icon",
+      "sizes": "",
+      "href": "https://www.vcc.ca/wp-content/themes/vcc.ca/assets/favicon/favicon.ico"
+    }
+  ],
+  "palette": {
+    "background": "#ffffff",
+    "text": "#3a4150",
+    "heading": "#043d2b",
+    "primary": "#043d2b",
+    "secondary": "#043d2b",
+    "button": "#043d2b",
+    "link": "#043d2b",
+    "darkSurface": "#043d2b",
+    "allAccents": [
+      "#043d2b",
+      "#043d2b"
+    ]
+  },
+  "theme_color": null,
+  "fonts": {
+    "heading": "Prompt",
+    "body": "Noto Sans",
+    "stacks": {
+      "body": "\"Noto Sans\", sans-serif",
+      "loaded": [
+        "Noto Sans",
+        "Prompt",
+        "Font Awesome 6 Brands",
+        "Font Awesome 6 Pro",
+        "Font Awesome 6 Sharp"
+      ],
+      "h1": "Prompt, sans-serif",
+      "h2": null,
+      "nav": "\"Noto Sans\", sans-serif",
+      "button": null
+    },
+    "sources": []
+  },
+  "button_radius": "0px",
+  "copy": {
+    "h1": [
+      "Welcome to real learning, for real change",
+      "Welcome to real learning, for real change",
+      "Welcome to real learning, for real change"
+    ],
+    "h2": [
+      "Learning for career success",
+      "Student satisfaction",
+      "Academic programs",
+      "Student diversity",
+      "Steps in your application process",
+      "This is VCC",
+      "Indigenous Student Support",
+      "News and stories"
+    ],
+    "nav": [
+      "Skip to main content",
+      "myVCC",
+      "Continuing Studies",
+      "News and Events",
+      "Apply",
+      "Give to VCC",
+      "Home page",
+      "Programs and Courses",
+      "Admission",
+      "Student Life"
+    ],
+    "buttons": [
+      "Search",
+      "Explore programs & courses",
+      "Explore programs & courses",
+      "Explore programs & courses",
+      "Explore programs & courses",
+      "Explore programs & courses",
+      "Browse all news",
+      "Browse more events"
+    ]
+  },
+  "raw_colors": [
+    {
+      "hex": "#ffffff",
+      "weight": 8746,
+      "roles": [
+        "background",
+        "link",
+        "heading",
+        "button",
+        "text",
+        "page"
+      ]
+    },
+    {
+      "hex": "#043d2b",
+      "weight": 2852,
+      "roles": [
+        "background",
+        "link",
+        "heading",
+        "text"
+      ]
+    },
+    {
+      "hex": "#adf979",
+      "weight": 2714,
+      "roles": [
+        "background",
+        "text",
+        "button",
+        "link",
+        "heading"
+      ]
+    },
+    {
+      "hex": "#f9f9f9",
+      "weight": 981,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#0d6efd",
+      "weight": 90,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "weight": 60,
+      "roles": [
+        "link"
+      ]
+    },
+    {
+      "hex": "#3a4150",
+      "weight": 48,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#f3f3f3",
+      "weight": 6,
+      "roles": [
+        "border"
+      ]
+    },
+    {
+      "hex": "#dc3545",
+      "weight": 2,
+      "roles": [
+        "border"
+      ]
+    }
+  ]
+}
