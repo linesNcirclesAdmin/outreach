@@ -102,3 +102,12 @@ npm run samples -- <slug> --logo-ok      # after checking the logo
 npm run samples -- <slug> --slides 1,2,5 # after picking slides from shots/deck_sheet.jpg
 ```
 Output: `playbook/companies/assets/<slug>/grid.jpg`. Nothing is ever sent by this command.
+
+## Moving the app to another machine (cloud or PC)
+
+The database travels as `db_snapshot/outreach.db` (made by `tools/db_snapshot.mjs`). Only ONE machine may send at a time.
+
+1. On the machine that has been sending: stop the app, `node --no-warnings tools/db_snapshot.mjs save`, commit, push.
+2. On the other machine: pull, `node --no-warnings tools/db_snapshot.mjs restore` (refuses to overwrite a live DB), add `.env`, start the app, sign in to Microsoft again, then turn sending on.
+
+The snapshot always has sending OFF. `.env` and the Microsoft token cache are never committed. Keep this repository private: the snapshot holds lead emails and reply text.
